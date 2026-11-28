@@ -8,8 +8,8 @@ The security review on 2026-11-28 found that the public API can be scripted into
 
 - The bot check fails closed in production when its secret is missing, and `/api/health` says whether it is configured. (The secret is set today; this stops a silent switch-off later.)
 - Per-visitor limits key on the visitor's network rather than the exact address: IPv6 by /64, and no `x-forwarded-for` or shared `unknown` bucket.
-- Per-visitor limits on `/api/route` and `/api/tick` move from KV read-then-write to Cloudflare's Rate Limiting binding, which is atomic. The global daily AI budget stays in KV as a backstop.
-- When KV fails, `/api/route` still answers with the deterministic route instead of a 500, and the AI path stays closed.
+- Per-visitor AI limits stay in KV, backed by the single-use bot check token on every AI request and the global daily budget. Cloudflare's atomic Rate Limiting binding is not available to Pages Functions, and a firewall rate-limit rule needs a custom domain; that rule is the next step once Onramp has one.
+- When KV fails or its quota runs out, `/api/route` and `/api/stats` still answer instead of returning a 500, and the AI path stays closed.
 - Prompt card links (`/card/$id?v=`) accept only the route's own placeholder keys, with a size cap on the whole value and on each field; anything else is dropped.
 - Opening a link cold never sends text to the model by itself. Only a submit inside the app does.
 - The "report a wrong route" link does not carry the visitor's typed text to GitHub.
@@ -29,9 +29,8 @@ The security review on 2026-11-28 found that the public API can be scripted into
 
 ## Impact
 
-- `functions/api/route.ts`, `functions/api/tick.ts`, `functions/api/health.ts`, `functions/lib/turnstile.ts`, `functions/lib/ratelimit.ts`, `functions/lib/metrics.ts`, `functions/lib/env.ts`, `functions/README.md`.
-- Cloudflare Pages dashboard: two Rate Limiting bindings (owner sets them up; names in `functions/README.md` and `.env.example`).
+- `functions/api/route.ts`, `functions/api/stats.ts`, `functions/api/health.ts`, `functions/lib/turnstile.ts`, `functions/lib/ratelimit.ts`, `functions/lib/metrics.ts`, `functions/lib/env.ts`, `functions/README.md`.
 - `app/src/features/card/`, `app/src/features/intake/`, `app/src/features/route/RouteScreen.tsx`, `app/src/content/footer.ts`, a shared `safeHref` helper used by catalogue links.
 - `pipeline/validate.py`, `pipeline/requirements.txt` and a new `pipeline/requirements.lock`.
 - `.github/workflows/ci.yml` and `.github/workflows/weekly-update.yml` (owner-approved CI change; not done by subagents).
-- No new data is stored: the counters in `DATA.md` stay as they are. Its abuse-control paragraph is updated, because per-visitor counters move out of KV into the Rate Limiting binding.
+- No change to what is stored: the counters in `DATA.md` stay as they are.

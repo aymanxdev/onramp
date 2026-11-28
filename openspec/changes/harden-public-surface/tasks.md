@@ -1,7 +1,6 @@
 ## 1. Check the platform
 
-- [ ] 1.1 Confirm from Cloudflare's docs that the Workers Rate Limiting binding works in Pages Functions on the free plan, and how it is configured without a wrangler file. If it does not, stop and ask the owner to choose the design fallback.
-- [ ] 1.2 Document the two bindings (`ROUTE_LIMITER`, `TICK_LIMITER`, with limits and periods) in `functions/README.md` and `.env.example`, and the dashboard steps for the owner.
+- [x] 1.1 Confirm whether the Workers Rate Limiting binding works in Pages Functions. It does not (it is not in the Pages bindings list), and a WAF rule needs a custom domain. The owner chose to keep KV limits for now (design decision 3).
 
 ## 2. Bot check guard
 
@@ -11,9 +10,9 @@
 ## 3. Per-visitor limits
 
 - [x] 3.1 `functions/lib/ratelimit.ts`: key on `cf-connecting-ip` only, IPv6 masked to /64; no address means no AI allowance. Unit tests: rotating /64 addresses share a key, `x-forwarded-for` is ignored, a missing address returns no allowance.
-- [ ] 3.2 Replace the KV per-IP check in `/api/route` with `ROUTE_LIMITER`; add `TICK_LIMITER` to `/api/tick` before any KV write. Typed `Env` entries. A missing binding means no AI allowance and dropped ticks, so deploying before the dashboard step is safe. Tests with a fake limiter, including a parallel burst and a missing binding.
-- [ ] 3.3 Keep the KV daily budget; wrap every KV call in `/api/route` so failures give the deterministic route and never a model call. Tests with a KV fake that throws on get and on put.
-- [ ] 3.4 Update the abuse-control paragraph in `DATA.md` to match (per-visitor counters live in the Rate Limiting binding, not KV).
+- [ ] 3.2 Keep the KV per-visitor and daily budget checks; wrap every KV call in `/api/route` so failures give the deterministic route and never a model call. Tests with a KV fake that throws on get and on put.
+- [ ] 3.3 `/api/stats`: a KV read failure returns zeros with a success status. Test with a throwing KV fake.
+- [ ] 3.4 Test that a replayed bot check token is rejected (siteverify fake returning `timeout-or-duplicate`).
 
 ## 4. Shared links
 
@@ -29,11 +28,11 @@
 
 ## 6. Python lock (main session only: touches CI)
 
-- [ ] 6.1 Generate `pipeline/requirements.lock` with exact `pyyaml` and wheel hashes; keep `requirements.txt` as the human-readable input.
-- [ ] 6.2 `ci.yml` and `weekly-update.yml`: `pip install --require-hashes --only-binary :all: -r pipeline/requirements.lock`.
-- [ ] 6.3 `.github/dependabot.yml`: `cooldown` of 7 days for the pip ecosystem.
+- [x] 6.1 Generate `pipeline/requirements-lock.txt` (named so Dependabot keeps its hashes updated) with exact `pyyaml` and wheel hashes; keep `requirements.txt` as the human-readable input.
+- [x] 6.2 `ci.yml` and `weekly-update.yml`: `pip install --require-hashes --only-binary :all: -r pipeline/requirements-lock.txt`.
+- [x] 6.3 `.github/dependabot.yml`: `cooldown` of 7 days for the pip ecosystem.
 
 ## 7. Wrap up
 
 - [ ] 7.1 Run `pnpm lint && pnpm typecheck && pnpm test:unit && pnpm catalogue:validate && openspec validate --strict`, plus e2e and a11y.
-- [ ] 7.2 After deploy, owner adds the two Rate Limiting bindings in the Pages dashboard; check `/api/health` shows `botCheck: true`.
+- [ ] 7.2 After deploy, check `/api/health` shows `botCheck: true`.

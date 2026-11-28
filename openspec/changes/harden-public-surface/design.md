@@ -29,11 +29,11 @@
 1. **Bot check guard.** `verifyTurnstile` returns `failed` when the secret is unset and `env.ENVIRONMENT === 'production'`. `/api/health` adds `botCheck: boolean`.
    - Rejected: failing at startup. Pages Functions have no startup hook, and a hard error would also take down the deterministic path.
 2. **Per-visitor key.** Only `cf-connecting-ip` is used. IPv6 is masked to its first four hextets (/64), and IPv4 is used whole. The key is still salted and hashed, as today. With no address, the request skips the AI path.
-3. **Atomic per-visitor limits.** Use the Workers Rate Limiting binding (`env.ROUTE_LIMITER.limit({ key })` and `env.TICK_LIMITER.limit({ key })`), which keeps its counters in Cloudflare and not in KV. The first task checks that the binding is available to Pages Functions on this plan. If it is not, the fallback is a WAF rate limiting rule on `/api/route` and `/api/tick` (this needs the site on a Cloudflare zone; the free plan allows one rule), with the code keeping its KV limit as a second layer. The owner decides before implementation continues, if the fallback is needed.
-   - Rejected: a Durable Object counter. Pages cannot define one, so it would need a separate Worker deployment for a hobby-scale problem.
-4. **Daily budget stays in KV.** It is a global, coarse backstop. Overshoot from races is bounded once per-visitor limits are atomic.
-5. **KV failure handling.** Each KV call in `route.ts` is wrapped:
-   - a read error counts as a cache miss;
+3. **Per-visitor limits stay in KV (owner decision, 2026-11-28).** The Workers Rate Limiting binding is not among the bindings Pages Functions support, and a WAF rate limiting rule needs the site on a Cloudflare zone, but it runs on `getonramp.pages.dev`. So the KV limits stay, with the /64 key from decision 2. Bursts are bounded by the single-use Turnstile token that every AI request already needs (siteverify rejects a reused token), and the total is bounded by the daily budget. When Onramp gets a custom domain, add one free WAF rule on `/api/*` (per IP, 10 s).
+   - Rejected: a Durable Object counter in a separate Worker. It is atomic and free, but it is a second deployment to maintain at this traffic level.
+4. **Daily budget stays in KV.** It is a global, coarse backstop. Overshoot from races is bounded by the single-use bot check token on each AI request.
+5. **KV failure handling.** Each KV call in `route.ts` and `stats.ts` is wrapped:
+   - a read error counts as a cache miss, and `stats.ts` returns zeros;
    - a budget or limit read or write error counts as "no allowance", so no model is called;
    - counter and cache writes stay in `waitUntil`, and their errors are swallowed.
    The response is always the deterministic route at worst.
@@ -44,15 +44,15 @@
    - `validate.py` gains `openUrl` and tightens the check to `https` only.
    - A small `safeHref(url)` in `app/src/lib/` returns the URL only if it parses with protocol `https:`. Every data-driven `href` and `window.open` goes through it.
 10. **Python lock.**
-    - `pipeline/requirements.lock` holds `pyyaml==<version>` with `--hash` lines for the published wheels. It is generated once with `pip download --only-binary :all:` plus `pip hash`, so no new tool is added.
-    - CI and the weekly job run `pip install --require-hashes --only-binary :all: -r pipeline/requirements.lock`.
+    - `pipeline/requirements-lock.txt` (a name Dependabot recognises, so it updates the hashes too) holds `pyyaml==<version>` with `--hash` lines for the published wheels. It is generated once with `pip download --only-binary :all:` plus `pip hash`, so no new tool is added.
+    - CI and the weekly job run `pip install --require-hashes --only-binary :all: -r pipeline/requirements-lock.txt`.
     - `.github/dependabot.yml` gets `cooldown: { default-days: 7 }` for the pip ecosystem, which gives the 7-day release-age wait for Python pins.
     - The CI and workflow edits are made by the main session, not a subagent, per `CLAUDE.md`.
 
 ## Risks / Trade-offs
 
-- **Rate Limiting binding on Pages is unverified.** Task 1 checks it before any limiter code is written. The fallback (decision 3) changes the owner's dashboard work but not the spec.
+- **KV limits can be overshot by concurrent requests** that each hold a valid bot check token. The daily budget caps the total, and a WAF rule closes this once there is a custom domain.
+- **Unlimited ticks** can use up the KV write quota for the day. Only counters are lost, because KV failures degrade safely.
 - **/64 bucketing** can group visitors behind one IPv6 network, such as a household or an office. That is acceptable at a 1 per day AI limit, since they still get deterministic routes.
-- **Rate Limiting binding counters are per Cloudflare location** and approximate across locations. That is still far tighter than KV races, and the daily budget remains the global cap.
 - **Dropping auto-submit** adds one tap for anyone sharing a Type it link. That is intended.
 - **Pinned PyYAML** needs Dependabot PRs to update it. With the cooldown they arrive at most weekly.
