@@ -4,6 +4,7 @@ import { setupProgress, toggleSetupStep } from '@/lib/storage'
 import { route as routeCopy } from '@/content/route'
 import type { RouteStep } from '@/lib/matcher'
 import s from './SetupChecklist.module.css'
+import { safeHref } from '@/lib/safeHref'
 
 export type SetupChecklistProps = {
   routeId: string
@@ -41,7 +42,7 @@ export function SetupChecklist({ routeId, steps }: SetupChecklistProps) {
             done={Boolean(progress[step.id])}
             onToggle={() => onToggle(step.id)}
             note={step.note}
-            href={step.href}
+            href={safeHref(step.href)}
           >
             {step.text}
           </ChecklistItem>

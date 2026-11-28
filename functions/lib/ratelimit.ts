@@ -28,8 +28,36 @@ function readIntEnv(value: string | undefined, fallback: number): number {
   return Number.isFinite(parsed) && parsed > 0 ? parsed : fallback
 }
 
-export function getClientIp(request: Request): string {
-  return request.headers.get('cf-connecting-ip') ?? request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'unknown'
+/**
+ * The per-visitor network key: the address Cloudflare reports for the connection, nothing
+ * client-supplied (so `x-forwarded-for` is ignored). IPv6 is reduced to its /64 prefix (first
+ * four hextets), IPv4 is used whole. Returns null when there is no usable address, in which
+ * case callers must not open the AI path.
+ */
+export function getClientIp(request: Request): string | null {
+  const raw = request.headers.get('cf-connecting-ip')?.trim()
+  if (!raw) return null
+  if (!raw.includes(':')) return raw
+  return ipv6Prefix64(raw)
+}
+
+function ipv6Prefix64(address: string): string | null {
+  // Drop a zone id and any IPv4-mapped tail ("::ffff:1.2.3.4" is treated as IPv4).
+  const withoutZone = address.split('%')[0]?.toLowerCase() ?? ''
+  const mapped = /^::ffff:(\d{1,3}(?:\.\d{1,3}){3})$/.exec(withoutZone)
+  if (mapped?.[1]) return mapped[1]
+  const halves = withoutZone.split('::')
+  if (halves.length > 2) return null
+  const head = halves[0] ? halves[0].split(':') : []
+  const tail = halves.length === 2 && halves[1] ? halves[1].split(':') : []
+  const missing = 8 - head.length - tail.length
+  if (halves.length === 1 ? head.length !== 8 : missing < 1) return null
+  const groups = halves.length === 1 ? head : [...head, ...Array<string>(missing).fill('0'), ...tail]
+  if (!groups.every((group) => /^[0-9a-f]{1,4}$/.test(group))) return null
+  return `${groups
+    .slice(0, 4)
+    .map((group) => group.replace(/^0+(?=.)/, ''))
+    .join(':')}::/64`
 }
 
 /** sha256(ip + sha256(IP_HASH_SALT_SEED + YYYY-MM-DD)). Rotates every UTC day, never stores the IP. */

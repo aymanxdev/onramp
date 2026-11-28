@@ -13,6 +13,9 @@ updates:
     directory: "/pipeline"
     schedule:
       interval: weekly
+    # Wait 7 days after a release before proposing it (dependency-pinning spec).
+    cooldown:
+      default-days: 7
   - package-ecosystem: github-actions
     directory: "/"
     schedule:

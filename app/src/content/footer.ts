@@ -17,8 +17,8 @@ export type FooterLink = { label: string; href: string; external?: boolean }
 export const WRONG_ROUTE_ISSUE_URL = 'https://github.com/aymanxdev/onramp/issues/new?template=wrong-route.yml'
 
 /**
- * The link row. "Report a wrong route" is a GitHub issue template; the Footer
- * component appends `&route=<current URL, encoded>` at render time via `reportWrongRouteHref`.
+ * The link row. "Report a wrong route" is a GitHub issue template; the Route
+ * screen adds the surface and use case ids via `reportWrongRouteHref`; the Footer uses the bare template.
  */
 export const footerLinks: readonly FooterLink[] = [
   { label: 'About', href: '/about' },
@@ -29,12 +29,11 @@ export const footerLinks: readonly FooterLink[] = [
 ] as const
 
 /**
- * The "Report a wrong route" GitHub issue template, prefilled with a route URL.
- * Shared by the Footer link and the Route screen's "Not really" reply so the two
- * never drift apart. Defaults to the current page's URL when none is given.
+ * The "Report a wrong route" GitHub issue template. When the route's surface and use case
+ * ids are known they are added as `surface` and `usecase`. Nothing else is ever added: not
+ * the page URL, which for Type it can encode what the visitor typed.
  */
-export function reportWrongRouteHref(routeUrl?: string): string {
-  const url = routeUrl ?? (typeof window !== 'undefined' ? window.location.href : undefined)
-  if (!url) return WRONG_ROUTE_ISSUE_URL
-  return `${WRONG_ROUTE_ISSUE_URL}&route=${encodeURIComponent(url)}`
+export function reportWrongRouteHref(ids?: { surface: string; usecase: string }): string {
+  if (!ids) return WRONG_ROUTE_ISSUE_URL
+  return `${WRONG_ROUTE_ISSUE_URL}&surface=${encodeURIComponent(ids.surface)}&usecase=${encodeURIComponent(ids.usecase)}`
 }

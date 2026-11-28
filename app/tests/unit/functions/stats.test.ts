@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest'
 import { onRequest, onRequestGet } from '../../../../functions/api/stats'
-import { createTestEnv, fakeContext, SELF_ORIGIN } from './helpers'
+import { createTestEnv, createThrowingKv, fakeContext, SELF_ORIGIN } from './helpers'
 
 function makeGetRequest(init: { origin?: string | null; url?: string } = {}): Request {
   const headers = new Headers()
@@ -60,5 +60,12 @@ describe('GET /api/stats', () => {
     const { env } = createTestEnv()
     const response = await onRequestGet(fakeContext(makeGetRequest(), env))
     expect(response.headers.get('cache-control')).toBe('public, max-age=300')
+  })
+
+  it('returns zeros with a success status when KV reads fail', async () => {
+    const { env } = createTestEnv({ ONRAMP_KV: createThrowingKv({ get: true }) })
+    const response = await onRequestGet(fakeContext(makeGetRequest(), env))
+    expect(response.status).toBe(200)
+    expect(await response.json()).toMatchObject({ routes: 0, copied: 0, helpful: 0 })
   })
 })

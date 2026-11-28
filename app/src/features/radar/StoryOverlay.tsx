@@ -15,6 +15,7 @@ import type { Feature } from '@/features/catalogue/types'
 import { formatFullDate, nextFeatureId, prettyUrl, scoreStoryId, SURFACE_NAME, SURFACE_TINT } from './logic'
 import { tick } from './tick'
 import s from './StoryOverlay.module.css'
+import { safeHref } from '@/lib/safeHref'
 
 export type StoryOverlayProps = {
   features: Feature[]
@@ -225,10 +226,12 @@ export function StoryOverlay({ features, startId, onClose }: StoryOverlayProps) 
     if (!isTestEnvironment()) {
       const firstSurfaceId = currentFeature.surface[0]
       const surface = firstSurfaceId ? catalogue?.surfaces.find((candidate) => candidate.id === firstSurfaceId) : undefined
-      const deepLink = surface?.openUrl ?? currentFeature.officialUrl
-      window.setTimeout(() => {
-        window.open(deepLink, '_blank', 'noopener')
-      }, OPEN_URL_DELAY_MS)
+      const deepLink = safeHref(surface?.openUrl) ?? safeHref(currentFeature.officialUrl)
+      if (deepLink) {
+        window.setTimeout(() => {
+          window.open(deepLink, '_blank', 'noopener')
+        }, OPEN_URL_DELAY_MS)
+      }
     }
   }
 
@@ -326,9 +329,13 @@ export function StoryOverlay({ features, startId, onClose }: StoryOverlayProps) 
 
       <div className={s.footerRow}>
         <span className={s.footerLeft}>
-          <a href={currentFeature.officialUrl} className={s.officialLink}>
-            {prettyUrl(currentFeature.officialUrl)}
-          </a>
+          {safeHref(currentFeature.officialUrl) ? (
+            <a href={safeHref(currentFeature.officialUrl)} className={s.officialLink}>
+              {prettyUrl(currentFeature.officialUrl)}
+            </a>
+          ) : (
+            <span className={s.officialLink}>{prettyUrl(currentFeature.officialUrl)}</span>
+          )}
           <span className={s.hint}>{paused ? COPY.hintPaused : COPY.hintTap}</span>
         </span>
         <button type="button" onClick={goNext} aria-label="Next card" className={s.next}>

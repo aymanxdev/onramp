@@ -56,7 +56,7 @@ export function TypeIt({ search }: TypeItProps) {
   const isHello = text.trim().toLowerCase() === intake.easterEgg
   const submit = () => {
     if (!text.trim()) return
-    navigate({ to: '/start', search: { ...search, mode: 'type', q: text, go: '1' } })
+    navigate({ to: '/start', search: { ...search, mode: 'type', q: text, go: '1' }, state: { submit: true } })
   }
 
   return (

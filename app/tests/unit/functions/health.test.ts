@@ -19,6 +19,18 @@ describe('GET /api/health', () => {
     expect(put).not.toHaveBeenCalled()
   })
 
+  it('reports botCheck as a boolean and never returns the secret', async () => {
+    const secret = 'super-secret-turnstile-value'
+    const withSecret = await onRequestGet(fakeContext(request(), createTestEnv({ TURNSTILE_SECRET_KEY: secret }).env))
+    const text = await withSecret.text()
+    expect(JSON.parse(text)).toMatchObject({ botCheck: true })
+    expect(text).not.toContain(secret)
+    expect(text).not.toContain('super-secret')
+
+    const without = await onRequestGet(fakeContext(request(), createTestEnv().env))
+    expect(((await without.json()) as { botCheck: unknown }).botCheck).toBe(false)
+  })
+
   it('returns 503 when the KV binding is missing', async () => {
     const env = { LLM_PROVIDER: 'none' } as unknown as Env
     const response = await onRequestGet(fakeContext(request(), env))

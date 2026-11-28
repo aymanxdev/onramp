@@ -77,15 +77,16 @@ def is_allowed_host(url: str) -> bool:
     return any(host == root or host.endswith("." + root) for root in ALLOWED_HOSTS)
 
 
-def check_url(problems: Problems, where: str, url: object) -> None:
+def check_url(problems: Problems, where: str, url: object, field: str = "officialUrl") -> None:
+    """Every catalogue URL must be https and on an allowed official host."""
     if not isinstance(url, str) or not url:
-        problems.add(where, "officialUrl is missing or empty")
+        problems.add(where, f"{field} is missing or empty")
         return
-    if not url.startswith("https://") and not url.startswith("http://"):
-        problems.add(where, f"officialUrl is not a URL: {url!r}")
+    if not url.startswith("https://"):
+        problems.add(where, f"{field} must be an https URL: {url!r}")
         return
     if not is_allowed_host(url):
-        problems.add(where, f"officialUrl host not allowed: {url!r}")
+        problems.add(where, f"{field} host not allowed: {url!r}")
 
 
 def check_date(problems: Problems, where: str, field: str, value: object) -> None:
@@ -231,6 +232,8 @@ def validate(cat: dict, require: list[str]) -> Problems:
             if p not in PLAN_IDS:
                 problems.add(where, f"unknown plan id in plans: {p!r}")
         check_url(problems, where, s.get("officialUrl"))
+        if "openUrl" in s:
+            check_url(problems, where, s.get("openUrl"), "openUrl")
         check_date(problems, where, "asOf", s.get("asOf"))
         check_summary(problems, where, s.get("summary"))
         caption = s.get("caption")

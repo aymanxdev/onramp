@@ -44,8 +44,8 @@
    - `validate.py` gains `openUrl` and tightens the check to `https` only.
    - A small `safeHref(url)` in `app/src/lib/` returns the URL only if it parses with protocol `https:`. Every data-driven `href` and `window.open` goes through it.
 10. **Python lock.**
-    - `pipeline/requirements.lock` holds `pyyaml==<version>` with `--hash` lines for the published wheels. It is generated once with `pip download --only-binary :all:` plus `pip hash`, so no new tool is added.
-    - CI and the weekly job run `pip install --require-hashes --only-binary :all: -r pipeline/requirements.lock`.
+    - `pipeline/requirements-lock.txt` (a name Dependabot recognises, so it updates the hashes too) holds `pyyaml==<version>` with `--hash` lines for the published wheels. It is generated once with `pip download --only-binary :all:` plus `pip hash`, so no new tool is added.
+    - CI and the weekly job run `pip install --require-hashes --only-binary :all: -r pipeline/requirements-lock.txt`.
     - `.github/dependabot.yml` gets `cooldown: { default-days: 7 }` for the pip ecosystem, which gives the 7-day release-age wait for Python pins.
     - The CI and workflow edits are made by the main session, not a subagent, per `CLAUDE.md`.
 

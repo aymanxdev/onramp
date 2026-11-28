@@ -26,7 +26,12 @@ function checkGetOrigin(request: Request, env: Env): { ok: true; origin?: string
 }
 
 async function readTotal(env: Env, key: string): Promise<number> {
-  return Number.parseInt((await env.ONRAMP_KV.get(key)) ?? '0', 10) || 0
+  try {
+    return Number.parseInt((await env.ONRAMP_KV.get(key)) ?? '0', 10) || 0
+  } catch {
+    // A KV failure (for example an exhausted quota) shows zeros rather than a 500.
+    return 0
+  }
 }
 
 export const onRequest: PagesFunction<Env> = async () => jsonError('method-not-allowed', { status: 405 })

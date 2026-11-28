@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { onRequest, onRequestPost } from '../../../../functions/api/route'
 import * as llmModule from '../../../../functions/llm'
 import type { LlmAdapter } from '../../../../functions/llm/types'
-import { createTestEnv, fakeContext, makeRequest, SELF_ORIGIN } from './helpers'
+import { createTestEnv, createThrowingKv, fakeContext, makeRequest, SELF_ORIGIN } from './helpers'
 
 const CLEAR_TEXT = 'tidy my inbox every morning'
 // Verified against the real catalogue to produce verdict "none" (see the package report):
@@ -200,6 +200,35 @@ describe('POST /api/route', () => {
     expect(typeof body.resetAt).toBe('string')
   })
 
+  it('fails the bot check closed in production without a secret, and skips it elsewhere', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => {})
+    vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const adapter = nullAdapter()
+    vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(adapter)
+
+    const production = createTestEnv({ ENVIRONMENT: 'production' }).env
+    const rejected = await onRequestPost(fakeContext(makeRequest({ text: CLEAR_TEXT }), production))
+    expect(rejected.status).toBe(403)
+    expect(((await rejected.json()) as { reason: string }).reason).toBe('bot-check')
+    expect(adapter.extractIntent).not.toHaveBeenCalled()
+
+    const preview = createTestEnv({ ENVIRONMENT: 'preview' }).env
+    const allowed = await onRequestPost(fakeContext(makeRequest({ text: CLEAR_TEXT }), preview))
+    expect(allowed.status).toBe(200)
+  })
+
+  it('gives no AI allowance without a Cloudflare address, and ignores x-forwarded-for', async () => {
+    const { env } = createTestEnv()
+    const adapter = nullAdapter()
+    vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(adapter)
+
+    const noIp = makeRequest({ text: `${AMBIGUOUS_TEXT_PREFIX} a` }, { ip: null, headers: { 'x-forwarded-for': '198.51.100.7' } })
+    const response = await onRequestPost(fakeContext(noIp, env))
+    expect(response.status).toBe(200)
+    expect(((await response.json()) as { source: string }).source).toBe('deterministic')
+    expect(adapter.extractIntent).not.toHaveBeenCalled()
+  })
+
   it('falls back to the deterministic result and counts a schema failure on bad LLM JSON', async () => {
     const { env, store } = createTestEnv()
     const adapter: LlmAdapter = {
@@ -259,5 +288,48 @@ describe('POST /api/route', () => {
     const request = makeRequest({ text: withNul })
     const response = await onRequestPost(fakeContext(request, env))
     expect(response.status).toBe(400)
+  })
+
+  describe('KV failures degrade to the deterministic route', () => {
+    for (const mode of ['get', 'put'] as const) {
+      it(`clear match still succeeds when KV ${mode} throws`, async () => {
+        const { env } = createTestEnv({ ONRAMP_KV: createThrowingKv({ [mode]: true }) })
+        const adapter = nullAdapter()
+        vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(adapter)
+        const response = await onRequestPost(fakeContext(makeRequest({ text: CLEAR_TEXT }), env))
+        expect(response.status).toBe(200)
+        const body = (await response.json()) as { ok: boolean; source: string }
+        expect(body.ok).toBe(true)
+        expect(body.source).toBe('deterministic')
+        expect(adapter.extractIntent).not.toHaveBeenCalled()
+      })
+
+      it(`an LLM-eligible request gets the deterministic route and no model call when KV ${mode} throws`, async () => {
+        const { env } = createTestEnv({ ONRAMP_KV: createThrowingKv({ [mode]: true }) })
+        const adapter = nullAdapter()
+        vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(adapter)
+        const response = await onRequestPost(fakeContext(makeRequest({ text: AMBIGUOUS_TEXT_PREFIX }), env))
+        expect(response.status).toBe(200)
+        const body = (await response.json()) as { ok: boolean; source: string }
+        expect(body.ok).toBe(true)
+        expect(body.source).toBe('deterministic')
+        expect(adapter.extractIntent).not.toHaveBeenCalled()
+        expect(adapter.personalisePrompt).not.toHaveBeenCalled()
+      })
+    }
+  })
+
+  it('rejects a replayed bot check token with bot-check 403 and no model call', async () => {
+    const { env } = createTestEnv({ TURNSTILE_SECRET_KEY: 'test-secret' })
+    const adapter = nullAdapter()
+    vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(adapter)
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValue(
+      new Response(JSON.stringify({ success: false, 'error-codes': ['timeout-or-duplicate'] }), { status: 200 }),
+    )
+    const response = await onRequestPost(fakeContext(makeRequest({ text: AMBIGUOUS_TEXT_PREFIX, turnstileToken: 'used-token' }), env))
+    expect(fetchSpy).toHaveBeenCalledOnce()
+    expect(response.status).toBe(403)
+    expect(JSON.stringify(await response.json())).toContain('bot-check')
+    expect(adapter.extractIntent).not.toHaveBeenCalled()
   })
 })

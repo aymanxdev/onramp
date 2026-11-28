@@ -33,7 +33,10 @@ export function PromptCardScreen({ id, v }: PromptCardScreenProps) {
   if (!catalogue) return <p className={s.page}>Loading&hellip;</p>
   if (!route || resolved?.result.verdict === 'none') return <NoMatch />
 
-  const values = decodeValues(v)
+  const values = decodeValues(
+    v,
+    route.placeholders.map((placeholder) => placeholder.key),
+  )
   const prompt = fillPrompt(route.promptTemplate, values, route.placeholders)
   const siteHost = typeof window !== 'undefined' ? window.location.host : 'onramp.guide'
 

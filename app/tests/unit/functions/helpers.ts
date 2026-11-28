@@ -38,6 +38,26 @@ export function createFakeKv(): { kv: KVNamespace; store: Map<string, StoredValu
   return { kv: kv as unknown as KVNamespace, store }
 }
 
+/** A KV namespace whose reads and/or writes reject, as when the daily quota is exhausted. */
+export function createThrowingKv(mode: { get?: boolean; put?: boolean }): KVNamespace {
+  const { kv } = createFakeKv()
+  const real = kv as unknown as { get: (key: string) => Promise<string | null>; put: (...args: unknown[]) => Promise<void> }
+  const wrapped = {
+    ...real,
+    get: mode.get
+      ? async () => {
+          throw new Error('KV get failed')
+        }
+      : real.get,
+    put: mode.put
+      ? async () => {
+          throw new Error('KV put failed')
+        }
+      : real.put,
+  }
+  return wrapped as unknown as KVNamespace
+}
+
 export function createTestEnv(overrides: Partial<Env> = {}): { env: Env; store: Map<string, StoredValue> } {
   const { kv, store } = createFakeKv()
   const env: Env = {
@@ -52,11 +72,15 @@ const SELF_ORIGIN = 'https://onramp.example'
 
 export function makeRequest(
   body: unknown,
-  init: { origin?: string | null; method?: string; contentType?: string | null; url?: string } = {},
+  init: { origin?: string | null; method?: string; contentType?: string | null; url?: string; ip?: string | null; headers?: Record<string, string> } = {},
 ): Request {
   const headers = new Headers()
   if (init.contentType !== null) headers.set('content-type', init.contentType ?? 'application/json')
   if (init.origin !== null) headers.set('origin', init.origin ?? SELF_ORIGIN)
+
+  // Cloudflare always sets this at the edge; null simulates a request without one.
+  if (init.ip !== null) headers.set('cf-connecting-ip', init.ip ?? '203.0.113.9')
+  for (const [name, value] of Object.entries(init.headers ?? {})) headers.set(name, value)
 
   const payload = typeof body === 'string' ? body : JSON.stringify(body)
   if (!headers.has('content-length')) headers.set('content-length', String(new TextEncoder().encode(payload).length))

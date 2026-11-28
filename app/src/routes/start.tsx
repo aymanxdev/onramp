@@ -1,7 +1,7 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, useLocation } from '@tanstack/react-router'
 import { IntakeScreen } from '@/features/intake/IntakeScreen'
 import { Thinking } from '@/features/intake/Thinking'
-import { startSearchSchema } from '@/features/intake/search'
+import { shouldSubmit, startSearchSchema } from '@/features/intake/search'
 
 export const Route = createFileRoute('/start')({
   validateSearch: startSearchSchema,
@@ -10,8 +10,9 @@ export const Route = createFileRoute('/start')({
 
 function StartRoute() {
   const search = Route.useSearch()
+  const historyState = useLocation({ select: (location) => location.state })
 
-  if (search.go === '1') {
+  if (shouldSubmit(search, historyState)) {
     return <Thinking search={search} />
   }
 
