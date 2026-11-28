@@ -38,6 +38,26 @@ export function createFakeKv(): { kv: KVNamespace; store: Map<string, StoredValu
   return { kv: kv as unknown as KVNamespace, store }
 }
 
+/** A KV namespace whose reads and/or writes reject, as when the daily quota is exhausted. */
+export function createThrowingKv(mode: { get?: boolean; put?: boolean }): KVNamespace {
+  const { kv } = createFakeKv()
+  const real = kv as unknown as { get: (key: string) => Promise<string | null>; put: (...args: unknown[]) => Promise<void> }
+  const wrapped = {
+    ...real,
+    get: mode.get
+      ? async () => {
+          throw new Error('KV get failed')
+        }
+      : real.get,
+    put: mode.put
+      ? async () => {
+          throw new Error('KV put failed')
+        }
+      : real.put,
+  }
+  return wrapped as unknown as KVNamespace
+}
+
 export function createTestEnv(overrides: Partial<Env> = {}): { env: Env; store: Map<string, StoredValue> } {
   const { kv, store } = createFakeKv()
   const env: Env = {

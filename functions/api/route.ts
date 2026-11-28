@@ -65,6 +65,15 @@ function outcomeFor(verdict: MatchResult['verdict']): 'clear' | 'question' | 'fa
   return 'fallback'
 }
 
+/** A daily budget read or write error counts as no allowance. */
+async function budgetAllows(env: Env, now: Date): Promise<boolean> {
+  try {
+    return await tryConsumeDailyBudget(env, now)
+  } catch {
+    return false
+  }
+}
+
 /** Every method other than POST. Prevents falling through to a generic 404. */
 export const onRequest: PagesFunction<Env> = async () => jsonError('method-not-allowed', { status: 405 })
 
@@ -113,7 +122,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
 
   // Honeypot: any non-empty value is a bot. Fake a normal success, never reveal it.
   if (body.website && body.website.length > 0) {
-    waitUntil(bumpCounter(env, 'abuse_honeypot', ['website-field']))
+    waitUntil(bumpCounter(env, 'abuse_honeypot', ['website-field']).catch(() => {}))
     const { result, route } = routeFor(catalogue, { mode: 'usecase', usecase: GENERIC_HONEYPOT_USECASE })
     if (route) {
       return json(
@@ -145,7 +154,8 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   if (turnstileOutcome === 'failed') return jsonError('bot-check', { status: 403, origin })
 
   const cacheKey = await cacheKeyFor(normalise(text))
-  const cached = await getCached<CachedRoute>(env, cacheKey)
+  // A cache read error counts as a miss.
+  const cached = await getCached<CachedRoute>(env, cacheKey).catch(() => null)
   if (cached) {
     const intake: Intake = cached.intake ?? { mode: 'type', text }
     return json({ ok: true, intake, source: 'cache', verdict: cached.verdict } satisfies RouteResponseBody, { origin, headers: { 'X-Onramp-Cache': 'hit' } })
@@ -161,30 +171,36 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
 
   // No Cloudflare address means no per-visitor key, so no AI allowance: deterministic route only.
   if (deterministic.result.verdict !== 'clear' && ip !== null) {
-    const ipHash = await dailyIpHash(env, ip, now)
-    const rateLimit = await checkAndIncrementRateLimit(env, ipHash, now)
-    if (rateLimit.limited) {
+    // Any KV error in a limit or budget check means no allowance: deterministic route, no model call.
+    let rateLimit: Awaited<ReturnType<typeof checkAndIncrementRateLimit>> | null = null
+    try {
+      const ipHash = await dailyIpHash(env, ip, now)
+      rateLimit = await checkAndIncrementRateLimit(env, ipHash, now)
+    } catch {
+      rateLimit = null
+    }
+    if (rateLimit?.limited) {
       return jsonError('rate-limited', { status: 429, origin, extra: { resetAt: rateLimit.resetAt } })
     }
 
     const llm = createLlmAdapter(env)
     let extractionAttempted = false
 
-    if (await tryConsumeDailyBudget(env, now)) {
+    if (rateLimit && (await budgetAllows(env, now))) {
       extractionAttempted = true
       const startedAt = Date.now()
       const raw = await withTimeout(llm.extractIntent(text), LLM_TIMEOUT_MS)
       const latencyMs = Date.now() - startedAt
 
-      waitUntil(bumpCounter(env, 'llm_calls', [], { now }))
-      waitUntil(bumpCounter(env, 'llm_latency_bucket', [latencyBucket(latencyMs)], { now }))
+      waitUntil(bumpCounter(env, 'llm_calls', [], { now }).catch(() => {}))
+      waitUntil(bumpCounter(env, 'llm_latency_bucket', [latencyBucket(latencyMs)], { now }).catch(() => {}))
 
       if (raw === null) {
-        waitUntil(bumpCounter(env, 'llm_fallbacks', [], { now }))
+        waitUntil(bumpCounter(env, 'llm_fallbacks', [], { now }).catch(() => {}))
       } else {
         const parsed = ExtractedIntentSchema.safeParse(raw)
         if (!parsed.success) {
-          waitUntil(bumpCounter(env, 'llm_schema_failures', [], { now }))
+          waitUntil(bumpCounter(env, 'llm_schema_failures', [], { now }).catch(() => {}))
         } else {
           const candidateIntake = mapExtractedIntentToIntake(catalogue, parsed.data)
           const candidate = routeFor(catalogue, candidateIntake, now)
@@ -200,7 +216,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
 
     // Personalisation: a second, independent optional call, only worth attempting once
     // we actually spent an LLM call this request and ended up with a route to reword.
-    if (extractionAttempted && finalRoute && (await tryConsumeDailyBudget(env, now))) {
+    if (extractionAttempted && finalRoute && (await budgetAllows(env, now))) {
       const raw = await withTimeout(llm.personalisePrompt(finalRoute, finalIntake), LLM_TIMEOUT_MS)
       if (raw !== null) {
         const parsed = PersonalisedPromptSchema.safeParse(raw)
@@ -216,7 +232,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
     source,
     ...(finalIntake.mode !== 'type' ? { intake: finalIntake } : {}),
   }
-  waitUntil(setCached(env, cacheKey, toCache))
-  waitUntil(bumpCounter(env, 'route_generated', [finalRoute ? finalRoute.surface.id : 'none', 'type-it', outcomeFor(finalVerdict)], { now }))
+  waitUntil(setCached(env, cacheKey, toCache).catch(() => {}))
+  waitUntil(bumpCounter(env, 'route_generated', [finalRoute ? finalRoute.surface.id : 'none', 'type-it', outcomeFor(finalVerdict)], { now }).catch(() => {}))
   return json(response, { origin })
 }
