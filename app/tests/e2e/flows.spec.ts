@@ -113,6 +113,24 @@ test.describe('time to a copied prompt on throttled 4G', () => {
   })
 })
 
+test.describe('cold links never call the model', () => {
+  test('a cold /start?mode=type&q=hi&go=1 pre-fills the box and sends no /api/route request until submit', async ({ page }) => {
+    const routeCalls: string[] = []
+    page.on('request', (request) => {
+      if (new URL(request.url()).pathname === '/api/route') routeCalls.push(request.method())
+    })
+
+    await goto(page, '/start?mode=type&q=hi&go=1')
+    await expect(page.getByLabel(/your goal/i)).toHaveValue('hi')
+    await expect(page.getByRole('button', { name: 'Find my route' })).toBeVisible()
+    await page.waitForTimeout(1000)
+    expect(routeCalls).toEqual([])
+
+    await page.getByRole('button', { name: 'Find my route' }).click()
+    await expect.poll(() => routeCalls.length).toBeGreaterThan(0)
+  })
+})
+
 test.describe('keyboard shortcuts', () => {
   test('"?" opens the shortcut sheet, Escape closes it, "m" opens the map', async ({ page }) => {
     await goto(page, '/')

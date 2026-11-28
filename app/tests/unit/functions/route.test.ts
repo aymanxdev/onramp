@@ -200,6 +200,35 @@ describe('POST /api/route', () => {
     expect(typeof body.resetAt).toBe('string')
   })
 
+  it('fails the bot check closed in production without a secret, and skips it elsewhere', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => {})
+    vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const adapter = nullAdapter()
+    vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(adapter)
+
+    const production = createTestEnv({ ENVIRONMENT: 'production' }).env
+    const rejected = await onRequestPost(fakeContext(makeRequest({ text: CLEAR_TEXT }), production))
+    expect(rejected.status).toBe(403)
+    expect(((await rejected.json()) as { reason: string }).reason).toBe('bot-check')
+    expect(adapter.extractIntent).not.toHaveBeenCalled()
+
+    const preview = createTestEnv({ ENVIRONMENT: 'preview' }).env
+    const allowed = await onRequestPost(fakeContext(makeRequest({ text: CLEAR_TEXT }), preview))
+    expect(allowed.status).toBe(200)
+  })
+
+  it('gives no AI allowance without a Cloudflare address, and ignores x-forwarded-for', async () => {
+    const { env } = createTestEnv()
+    const adapter = nullAdapter()
+    vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(adapter)
+
+    const noIp = makeRequest({ text: `${AMBIGUOUS_TEXT_PREFIX} a` }, { ip: null, headers: { 'x-forwarded-for': '198.51.100.7' } })
+    const response = await onRequestPost(fakeContext(noIp, env))
+    expect(response.status).toBe(200)
+    expect(((await response.json()) as { source: string }).source).toBe('deterministic')
+    expect(adapter.extractIntent).not.toHaveBeenCalled()
+  })
+
   it('falls back to the deterministic result and counts a schema failure on bad LLM JSON', async () => {
     const { env, store } = createTestEnv()
     const adapter: LlmAdapter = {

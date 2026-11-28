@@ -3,9 +3,14 @@ description: Onramp recommended the wrong surface, step or prompt
 labels: [catalogue, wrong-route]
 body:
   - type: input
+    id: surface
+    attributes: { label: Surface, description: Filled in by the report link }
+  - type: input
+    id: usecase
+    attributes: { label: Use case, description: Filled in by the report link }
+  - type: input
     id: url
-    attributes: { label: Route URL, description: Paste the Onramp route link }
-    validations: { required: true }
+    attributes: { label: Route URL (optional), description: "Leave this out if the link holds anything you typed that is personal" }
   - type: textarea
     id: expected
     attributes: { label: What should it have recommended, and why }

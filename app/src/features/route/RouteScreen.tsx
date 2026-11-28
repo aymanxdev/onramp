@@ -113,7 +113,7 @@ export function RouteScreen({ id }: RouteScreenProps) {
         <div className={[s.column, s.right].join(' ')}>
           <StartPrompt template={route.promptTemplate} placeholders={route.placeholders} />
           <ThenTry followUps={route.followUps} />
-          <HelpfulRow routeId={route.id} usecaseId={route.usecase.id} routeUrl={routeUrl} />
+          <HelpfulRow routeId={route.id} usecaseId={route.usecase.id} surfaceId={route.surface.id} />
         </div>
       </div>
 

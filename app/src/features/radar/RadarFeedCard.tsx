@@ -11,6 +11,7 @@ import type { Feature } from '@/features/catalogue/types'
 import type { RadarDepth } from '@/lib/storage'
 import { formatFullDate, isFresh, prettyUrl, SURFACE_TINT } from './logic'
 import s from './RadarFeedCard.module.css'
+import { safeHref } from '@/lib/safeHref'
 
 export type RadarFeedCardProps = {
   feature: Feature
@@ -24,6 +25,12 @@ export type RadarFeedCardProps = {
 
 /** Design line 261: "check the official page, last verified {date}" (11a freshness rule). */
 const staleNote = (iso: string) => `check the official page, last verified ${formatFullDate(iso)}`
+
+/** The official page as a link when it is https, plain text otherwise. */
+function OfficialLink({ url }: { url: string }) {
+  const href = safeHref(url)
+  return href ? <a href={href}>{prettyUrl(url)}</a> : <>{prettyUrl(url)}</>
+}
 
 export function RadarFeedCard({ feature, depth, highlighted, planNames, onWatch }: RadarFeedCardProps) {
   const { copied, copy } = useCopy()
@@ -90,7 +97,7 @@ export function RadarFeedCard({ feature, depth, highlighted, planNames, onWatch 
         )}
 
         <p className={s.link}>
-          <a href={feature.officialUrl}>{prettyUrl(feature.officialUrl)}</a>
+          <OfficialLink url={feature.officialUrl} />
         </p>
       </div>
 
@@ -101,7 +108,7 @@ export function RadarFeedCard({ feature, depth, highlighted, planNames, onWatch 
             Plans: {planNames} as of {formatFullDate(feature.verifiedOn)}.
           </p>
           <p>
-            <a href={feature.officialUrl}>{prettyUrl(feature.officialUrl)}</a>
+            <OfficialLink url={feature.officialUrl} />
           </p>
         </div>
       </Sheet>

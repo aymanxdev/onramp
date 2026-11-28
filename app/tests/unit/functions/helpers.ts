@@ -52,11 +52,15 @@ const SELF_ORIGIN = 'https://onramp.example'
 
 export function makeRequest(
   body: unknown,
-  init: { origin?: string | null; method?: string; contentType?: string | null; url?: string } = {},
+  init: { origin?: string | null; method?: string; contentType?: string | null; url?: string; ip?: string | null; headers?: Record<string, string> } = {},
 ): Request {
   const headers = new Headers()
   if (init.contentType !== null) headers.set('content-type', init.contentType ?? 'application/json')
   if (init.origin !== null) headers.set('origin', init.origin ?? SELF_ORIGIN)
+
+  // Cloudflare always sets this at the edge; null simulates a request without one.
+  if (init.ip !== null) headers.set('cf-connecting-ip', init.ip ?? '203.0.113.9')
+  for (const [name, value] of Object.entries(init.headers ?? {})) headers.set(name, value)
 
   const payload = typeof body === 'string' ? body : JSON.stringify(body)
   if (!headers.has('content-length')) headers.set('content-length', String(new TextEncoder().encode(payload).length))

@@ -6,6 +6,7 @@
  * network or timeout failure and count each on its own metric.
  */
 import { z } from 'zod'
+import { NO_LINK } from '../../app/src/lib/noLink'
 
 export const ExtractedIntentSchema = z
   .object({
@@ -37,7 +38,6 @@ export type PersonalisedPrompt = z.infer<typeof PersonalisedPromptSchema>
  * for them, and any text that contains a link or an em or en dash is rejected outright.
  */
 const NO_DASH = /^[^\u2013\u2014]*$/
-const NO_LINK = /^(?!.*(https?:\/\/|www\.|\b[a-z0-9-]+\.(?:com|org|net|io|dev|ai|co|app)\b)).*$/is
 
 const draftText = (max: number) =>
   z

@@ -11,17 +11,18 @@ export type HelpfulRowProps = {
   routeId: string
   /** The catalogue use-case id: what `/api/tick` actually expects for `found_helpful`. */
   usecaseId: string
-  routeUrl: string
+  /** The route's surface id, for the report link. */
+  surfaceId: string
 }
 
 /**
  * "Was this route helpful?": a small quiet row under "Then try" (BUILD_CONTRACT
  * package E, DEVELOPER_BRIEF 15a running totals). "Yes" ticks `found_helpful` once per
  * tab (sessionStorage `helpful:<routeId>`, `@/lib/storage`); "Not really" opens the
- * existing "Report a wrong route" issue template prefilled with this route's URL and
+ * existing "Report a wrong route" issue template prefilled with the route's surface and use case ids only (never its URL, which can encode typed text) and
  * never ticks anything.
  */
-export function HelpfulRow({ routeId, usecaseId, routeUrl }: HelpfulRowProps) {
+export function HelpfulRow({ routeId, usecaseId, surfaceId }: HelpfulRowProps) {
   const [sent, setSent] = useState(() => helpfulSent(routeId))
 
   const onYes = () => {
@@ -47,7 +48,7 @@ export function HelpfulRow({ routeId, usecaseId, routeUrl }: HelpfulRowProps) {
         <Chip size="sm" onClick={onYes}>
           {routeCopy.helpfulYes}
         </Chip>
-        <Chip size="sm" as="a" href={reportWrongRouteHref(routeUrl)} target="_blank" rel="noopener noreferrer">
+        <Chip size="sm" as="a" href={reportWrongRouteHref({ surface: surfaceId, usecase: usecaseId })} target="_blank" rel="noopener noreferrer">
           {routeCopy.helpfulNo}
         </Chip>
       </div>

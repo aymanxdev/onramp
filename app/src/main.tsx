@@ -16,6 +16,10 @@ declare module '@tanstack/react-router' {
   interface Register {
     router: typeof router
   }
+  /** In-app only marker, kept out of the URL: set when a visitor presses submit in Type it. */
+  interface HistoryState {
+    submit?: boolean
+  }
 }
 
 const rootElement = document.getElementById('root')

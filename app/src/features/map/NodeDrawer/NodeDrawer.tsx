@@ -9,6 +9,7 @@ import type { NodeDetails } from '../graph-data'
 import { mapLocal } from '../content'
 import { TINT_VAR } from '../tint'
 import s from './NodeDrawer.module.css'
+import { safeHref } from '@/lib/safeHref'
 
 export type NodeDrawerProps = {
   node: NodeDetails | null
@@ -24,6 +25,7 @@ export function NodeDrawer({ node, tint, open, onClose, isMobile, routeHref }: N
 
   const badgeStyle = { background: TINT_VAR[tint ?? 'neutral'] }
   const kindLabel = mapLocal.kindLabels[node.kind] ?? node.kind.toUpperCase()
+  const docsHref = safeHref(node.officialUrl)
 
   const content = (
     <div className={s.content}>
@@ -57,8 +59,8 @@ export function NodeDrawer({ node, tint, open, onClose, isMobile, routeHref }: N
             {map.drawer.routeMeHere}
           </Button>
         )}
-        {node.officialUrl && (
-          <Chip as="a" href={node.officialUrl} target="_blank" rel="noopener noreferrer" className={s.docsChip}>
+        {docsHref && (
+          <Chip as="a" href={docsHref} target="_blank" rel="noopener noreferrer" className={s.docsChip}>
             {mapLocal.docsCta}
           </Chip>
         )}

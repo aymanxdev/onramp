@@ -159,7 +159,8 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   let source: RouteResponseBody['source'] = 'deterministic'
   let prompt: string | undefined
 
-  if (deterministic.result.verdict !== 'clear') {
+  // No Cloudflare address means no per-visitor key, so no AI allowance: deterministic route only.
+  if (deterministic.result.verdict !== 'clear' && ip !== null) {
     const ipHash = await dailyIpHash(env, ip, now)
     const rateLimit = await checkAndIncrementRateLimit(env, ipHash, now)
     if (rateLimit.limited) {
