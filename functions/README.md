@@ -47,7 +47,7 @@ so preview must set `LLM_PROVIDER=none` explicitly.
 
 ## KV key scheme (`ONRAMP_KV`)
 
-`cache:<sha256>` (7 days), `rl:<ipHash>:m:<minute>` / `rl:<ipHash>:d` (rate limits),
+`cache:v2:<sha256>` (7 days; verdict and closed-vocabulary intake only), `rl:<ipHash>:m:<minute>` / `rl:<ipHash>:d` (rate limits),
 `budget:<date>` (LLM circuit breaker), `m:<date>:<event>:<dims>` (40-day counters),
 `total:<event>` and `total:<event>:<id>` (running totals, no expiry, read by `/api/stats`).
 No user text is ever a value in any of these keys.

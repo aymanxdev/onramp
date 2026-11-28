@@ -99,6 +99,89 @@ describe('POST /api/route', () => {
     expect(body.source).toBe('cache')
   })
 
+  describe('cache never holds user text', () => {
+    const SECRET = 'my secret text about jane example'
+    // The LLM paths need input the deterministic matcher cannot resolve, so they use gibberish
+    // plus a name; the deterministic path uses the plainer phrase after a clear request.
+    const NOISY_SECRET = 'qqzzxx wwvvbb nnmmkk zorblax janexample'
+    const WORDS = [...SECRET.split(' '), ...NOISY_SECRET.split(' ')].filter((w) => w.length > 4)
+
+    function expectNoUserText(store: Map<string, { value: string }>) {
+      expect(store.size).toBeGreaterThan(0)
+      for (const [key, { value }] of store) {
+        for (const word of WORDS) expect(value.toLowerCase(), key).not.toContain(word)
+        expect(value, key).not.toContain('"prompt"')
+      }
+    }
+
+    async function settle() {
+      await new Promise((resolve) => setTimeout(resolve, 20))
+    }
+
+    it('stores no text on the deterministic path', async () => {
+      const { env, store } = createTestEnv()
+      vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(nullAdapter())
+      await onRequestPost(fakeContext(makeRequest({ text: `${CLEAR_TEXT} ${SECRET}` }), env))
+      await settle()
+      expectNoUserText(store)
+      expect([...store.keys()].some((k) => k.startsWith('cache:v2:'))).toBe(true)
+    })
+
+    it('stores no text when the LLM wins, and drops the prompt', async () => {
+      const { env, store } = createTestEnv()
+      const adapter: LlmAdapter = {
+        extractIntent: vi.fn(async () => ({ usecase: 'tidy-inbox' })),
+        personalisePrompt: vi.fn(async () => ({ prompt: `Help with ${SECRET}` })),
+        draftCatalogueEntry: vi.fn(async () => null),
+      }
+      vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(adapter)
+      const text = NOISY_SECRET
+      const first = await onRequestPost(fakeContext(makeRequest({ text }), env))
+      const firstBody = (await first.json()) as { source: string; intake: unknown }
+      expect(firstBody.source).toBe('api')
+      await settle()
+      expectNoUserText(store)
+
+      const second = await onRequestPost(fakeContext(makeRequest({ text }), env))
+      const secondBody = (await second.json()) as { source: string; intake: unknown; prompt?: string }
+      expect(second.headers.get('X-Onramp-Cache')).toBe('hit')
+      expect(secondBody.source).toBe('cache')
+      expect(secondBody.intake).toEqual(firstBody.intake)
+      expect(secondBody.prompt).toBeUndefined()
+    })
+
+    it('stores no text when the LLM fails, and a hit echoes the same type intake', async () => {
+      const { env, store } = createTestEnv()
+      vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(nullAdapter())
+      const text = NOISY_SECRET
+      const first = await onRequestPost(fakeContext(makeRequest({ text }), env))
+      const firstBody = (await first.json()) as { intake: unknown }
+      await settle()
+      expectNoUserText(store)
+
+      const second = await onRequestPost(fakeContext(makeRequest({ text }), env))
+      const secondBody = (await second.json()) as { intake: unknown }
+      expect(second.headers.get('X-Onramp-Cache')).toBe('hit')
+      expect(secondBody.intake).toEqual(firstBody.intake)
+    })
+
+    it('ignores entries under the old cache: prefix', async () => {
+      const { env, store } = createTestEnv()
+      vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(nullAdapter())
+      const first = await onRequestPost(fakeContext(makeRequest({ text: CLEAR_TEXT }), env))
+      await first.json()
+      await settle()
+      const newKey = [...store.keys()].find((k) => k.startsWith('cache:v2:'))!
+      const stale = { ok: true, intake: { mode: 'type', text: 'LEAKED' }, source: 'api', verdict: 'clear' }
+      store.delete(newKey)
+      store.set(newKey.replace('cache:v2:', 'cache:'), { value: JSON.stringify(stale), expiresAt: null })
+
+      const again = await onRequestPost(fakeContext(makeRequest({ text: CLEAR_TEXT }), env))
+      expect(again.headers.get('X-Onramp-Cache')).toBeNull()
+      expect(JSON.stringify(await again.json())).not.toContain('LEAKED')
+    })
+  })
+
   it('rate limits LLM-backed requests after RATE_LIMIT_PER_MINUTE and returns a resetAt', async () => {
     const { env } = createTestEnv({ RATE_LIMIT_PER_MINUTE: '2', RATE_LIMIT_PER_DAY: '100' })
     vi.spyOn(llmModule, 'createLlmAdapter').mockReturnValue(nullAdapter())
