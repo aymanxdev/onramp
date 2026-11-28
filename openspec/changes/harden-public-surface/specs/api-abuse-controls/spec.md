@@ -39,16 +39,26 @@ Per-visitor limits SHALL key on the address Cloudflare reports for the connectio
 - **WHEN** a request carries an `x-forwarded-for` header
 - **THEN** the header has no effect on which limit the request counts against
 
-### Requirement: Per-visitor limits are enforced atomically
-Per-visitor limits on `POST /api/route` model calls and on `POST /api/tick` SHALL be enforced by a counter that cannot be overshot by concurrent requests. A burst of parallel requests from one visitor SHALL get no more allowance than the same requests sent one at a time.
+### Requirement: Every model call needs a fresh bot check
+In production, a `POST /api/route` request SHALL reach the model only with a bot check token that passes verification and has not been used before. A replayed token SHALL fail the bot check.
 
-#### Scenario: Parallel burst on the AI path
-- **WHEN** one visitor sends 50 ambiguous `POST /api/route` requests at the same moment
-- **THEN** no more of them reach the model than the per-visitor limit allows
+#### Scenario: Replayed token
+- **WHEN** a script sends the same bot check token with several requests
+- **THEN** only the first can pass, and the others get the `bot-check` error
 
-#### Scenario: Scripted ticks
-- **WHEN** one visitor sends `POST /api/tick` requests faster than the per-visitor tick limit
-- **THEN** the excess requests are rejected with a rate-limit error and write nothing to KV
+### Requirement: Per-visitor AI limit is checked before every model call
+`POST /api/route` SHALL check the visitor's per-minute and per-day AI limits before calling the model, and SHALL NOT call it when either is used up. Concurrent requests MAY overshoot these limits slightly, and the daily AI budget bounds the total.
+
+#### Scenario: Limit used up
+- **WHEN** a visitor has used their daily AI limit and sends another ambiguous request
+- **THEN** they get the deterministic route and no model is called
+
+### Requirement: Running out of KV quota does not take the site down
+If scripted `POST /api/tick` calls or anything else use up the KV quota, the site SHALL keep serving pages and deterministic routes, and `GET /api/stats` SHALL answer without a 500. Only counters SHALL be lost for the rest of the day.
+
+#### Scenario: Tick flood
+- **WHEN** a script sends enough ticks to exhaust the daily KV write quota
+- **THEN** `POST /api/route` still returns deterministic routes and `GET /api/stats` returns a success response
 
 ### Requirement: Daily AI budget stays a hard backstop
 The global daily AI budget SHALL remain in force across all visitors. Once it is reached, no further model calls SHALL be made that UTC day, and visitors SHALL still get a deterministic route.
