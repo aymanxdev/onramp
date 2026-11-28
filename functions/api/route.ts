@@ -37,6 +37,19 @@ const BodySchema = z
   })
   .strict()
 
+/**
+ * What the cache may hold: never the visitor's text and never the model's `prompt` (which can
+ * quote it). `intake` is present only when the LLM mapped the input onto a closed vocabulary
+ * (usecase id or Guide-me option labels); otherwise the hit rebuilds a type intake from the
+ * current request's own text.
+ */
+type CachedRoute = {
+  ok: true
+  verdict: MatchResult['verdict']
+  source: RouteResponseBody['source']
+  intake?: Exclude<Intake, { mode: 'type' }>
+}
+
 type RouteResponseBody = {
   ok: true
   intake: Intake
@@ -132,9 +145,10 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   if (turnstileOutcome === 'failed') return jsonError('bot-check', { status: 403, origin })
 
   const cacheKey = await cacheKeyFor(normalise(text))
-  const cached = await getCached<RouteResponseBody>(env, cacheKey)
+  const cached = await getCached<CachedRoute>(env, cacheKey)
   if (cached) {
-    return json({ ...cached, source: 'cache' } satisfies RouteResponseBody, { origin, headers: { 'X-Onramp-Cache': 'hit' } })
+    const intake: Intake = cached.intake ?? { mode: 'type', text }
+    return json({ ok: true, intake, source: 'cache', verdict: cached.verdict } satisfies RouteResponseBody, { origin, headers: { 'X-Onramp-Cache': 'hit' } })
   }
 
   const deterministic = routeFor(catalogue, { mode: 'type', text }, now)
@@ -195,7 +209,13 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   }
 
   const response: RouteResponseBody = { ok: true, intake: finalIntake, source, verdict: finalVerdict, ...(prompt ? { prompt } : {}) }
-  waitUntil(setCached(env, cacheKey, response))
+  const toCache: CachedRoute = {
+    ok: true,
+    verdict: finalVerdict,
+    source,
+    ...(finalIntake.mode !== 'type' ? { intake: finalIntake } : {}),
+  }
+  waitUntil(setCached(env, cacheKey, toCache))
   waitUntil(bumpCounter(env, 'route_generated', [finalRoute ? finalRoute.surface.id : 'none', 'type-it', outcomeFor(finalVerdict)], { now }))
   return json(response, { origin })
 }
