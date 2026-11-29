@@ -4363,7 +4363,7 @@ features:
     see your monthly summary.
   pitfalls:
   - Recaps are based on stored history which you can delete
-  status: published
+  status: draft
   introduces:
   - reflect
   weight: 5
@@ -4399,7 +4399,7 @@ features:
   tryPrompt: Create a simple pomodoro timer app that I can install and use on my desktop.
   pitfalls:
   - Functionality may vary depending on your operating system
-  status: published
+  status: draft
   introduces:
   - artifacts
   - interactive-apps
@@ -4437,7 +4437,7 @@ features:
   tryPrompt: Send the summary of our conversation as a text file to my connected workspace app.
   pitfalls:
   - Requires connected apps to be set up first
-  status: published
+  status: draft
   introduces:
   - connectors
   weight: 5
