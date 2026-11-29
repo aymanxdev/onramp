@@ -84,25 +84,42 @@ class ClaudeDevTests(unittest.TestCase):
 
 
 class AnthropicNewsTests(unittest.TestCase):
+    BASE = "https://www.anthropic.com/news"
+
     def setUp(self):
-        self.items = S.parse_anthropic_news(fixture("anthropic-news.html"), "https://www.anthropic.com/news")
+        self.items = S.parse_anthropic_news(fixture("anthropic-news.html"), self.BASE)
 
-    def test_featured_side_and_list_items_are_all_found(self):
+    def test_featured_tile_and_expander_items_are_found_once_each(self):
         titles = [i["title"] for i in self.items]
-        self.assertIn("Expanding the Cyber Verification Program", titles)
-        self.assertIn("Introducing Claude Haiku 5.5", titles)
-        self.assertIn("2026 Usage Policy update", titles)
-        self.assertEqual(len(self.items), 7)
+        self.assertEqual(len(titles), 4)
+        self.assertIn("Introducing Claude Fable 5.2 and Claude Mythos 5.2", titles)
+        self.assertIn("Investing in the public benefit", titles)
+        self.assertIn("Anthropic announces closing of initial public offering", titles)
 
-    def test_links_are_absolute_and_dated(self):
-        haiku = next(i for i in self.items if "Haiku" in i["title"])
+    def test_links_are_absolute_dated_and_keys_are_urls(self):
+        item = next(i for i in self.items if "Investing" in i["title"])
+        self.assertEqual(item["url"], "https://www.anthropic.com/news/public-benefit-fund")
+        self.assertEqual(item["key"], item["url"])
+        self.assertEqual(item["date"], "2026-10-18")
+        self.assertIn("public benefit fund", item["text"])
+        featured = next(i for i in self.items if "Fable" in i["title"])
+        self.assertEqual(featured["url"], "https://www.anthropic.com/claude-fable-and-mythos-5-2")
+        self.assertEqual(featured["date"], "2026-11-09")
+
+    def test_off_site_links_are_ignored(self):
+        self.assertFalse(any("example.com" in i["url"] for i in self.items))
+
+    def test_legacy_layout_with_time_inside_the_link_still_parses(self):
+        items = S.parse_anthropic_news(fixture("anthropic-news-legacy.html"), self.BASE)
+        self.assertEqual(len(items), 7)
+        haiku = next(i for i in items if "Haiku" in i["title"])
         self.assertEqual(haiku["url"], "https://www.anthropic.com/claude-haiku-5-5")
         self.assertEqual(haiku["date"], "2026-10-07")
         self.assertIn("small model", haiku["text"])
 
     def test_no_news_is_a_parse_error(self):
         with self.assertRaises(S.ParseError):
-            S.parse_anthropic_news("<html></html>", "https://www.anthropic.com/news")
+            S.parse_anthropic_news("<html></html>", self.BASE)
 
 
 class ChangelogTests(unittest.TestCase):

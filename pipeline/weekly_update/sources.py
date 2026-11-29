@@ -257,30 +257,59 @@ def parse_claude_dev(html: str, base_url: str) -> list[Item]:
 
 
 # ---------------------------------------------------------------------------
-# anthropic.com/news: every post is an <a> that contains a <time>.
+# anthropic.com/news: each post has a <time> and a link with a heading. The date sits
+# beside the link (in a header), or inside it on older layouts, so start from each
+# <time> and climb to the smallest container that holds exactly one post link.
 # ---------------------------------------------------------------------------
+
+_HEADINGS = ("h1", "h2", "h3", "h4", "h5", "h6")
+
+
+def _news_title_node(a: Node) -> Node | None:
+    return a.find(lambda n: n.tag in _HEADINGS) or a.find(
+        lambda n: n.has_class_containing("title") or n.has_class_containing("Title")
+    )
+
+
+def _news_links(container: Node) -> list[Node]:
+    """Same-site anchors with a heading or title inside, including the container itself."""
+    nodes = [container, *container.iter()]
+    return [
+        n for n in nodes
+        if n.tag == "a" and (n.attrs.get("href") or "").startswith("/")
+        and not (n.attrs.get("href") or "").startswith("//")
+        and _news_title_node(n) is not None
+    ]
+
 
 def parse_anthropic_news(html: str, base_url: str) -> list[Item]:
     root = parse_html(html)
     items: list[Item] = []
     seen: set[str] = set()
-    for a in root.find_all(lambda n: n.tag == "a" and n.attrs.get("href", "").startswith("/")):
-        time_node = a.find(lambda n: n.tag == "time")
-        if time_node is None:
+    for time_node in root.find_all(lambda n: n.tag == "time"):
+        date = parse_date(time_node.inline_text())
+        container = time_node
+        links: list[Node] = []
+        while container.parent is not None:
+            container = container.parent
+            links = _news_links(container)
+            if len({a.attrs["href"] for a in links}) >= 1:
+                break
+        hrefs = {a.attrs["href"] for a in links}
+        if len(hrefs) != 1:
             continue
-        url = urljoin(base_url, a.attrs["href"])
+        href = next(iter(hrefs))
+        url = urljoin(base_url, href)
         if url in seen:
             continue
-        title_node = a.find(lambda n: n.tag in ("h1", "h2", "h3", "h4", "h5", "h6")) or a.find(
-            lambda n: n.has_class_containing("title") or n.has_class_containing("Title")
-        )
-        if title_node is None:
-            continue
         seen.add(url)
-        summary = a.find(lambda n: n.tag == "p")
+        main = links[0]
+        title_node = _news_title_node(main)
+        assert title_node is not None
         title = title_node.inline_text()
+        summary = next((p for a in links for p in a.find_all(lambda n: n.tag == "p")), None)
         text = f"{title}\n{summary.inline_text()}" if summary is not None else title
-        items.append(_item(url, title, parse_date(time_node.inline_text()), url, text))
+        items.append(_item(url, title, date, url, text))
     if not items:
         raise ParseError("no dated news items found")
     return items
