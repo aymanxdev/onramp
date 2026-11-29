@@ -78,12 +78,13 @@ describe('draftItems: facts come from the item, wording from the model', () => {
     expect(d.changelog).toEqual({ date: '2026-10-07', text: 'Item number 1', url: item(1).url })
   })
 
-  it('defaults plans from the guessed surface and flags them for the owner', async () => {
+  it('leaves plans empty, publishes, and flags only availability for the owner', async () => {
     const { adapter } = adapterReturning(goodDraft)
     const [d] = (await draftItems([item(1)], known, adapter, { date: RUN_DATE })).drafts
     expect(d.feature?.surface).toEqual(['cowork'])
-    expect(d.feature?.plans).toEqual(['pro', 'max', 'team', 'enterprise'])
-    expect(d.featureComments.plans).toEqual(['OWNER: confirm plans'])
+    expect(d.feature?.plans).toEqual([])
+    expect(d.feature?.status).toBe('published')
+    expect(d.featureComments.plans).toBeUndefined()
     expect(d.featureComments._top).toContain('OWNER: confirm availability on the official page')
   })
 

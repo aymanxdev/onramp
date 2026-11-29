@@ -2,8 +2,8 @@
  * Builds catalogue entries for the weekly update job (openspec change weekly-catalogue-update).
  *
  * Facts come from the source item, never from the model: `shippedOn`, the changelog `date` and
- * both links are copied from the item; `verifiedOn` is the run date; `plans` default to the
- * guessed surface's plans. The model only supplies wording, a surface guess and capability
+ * both links are copied from the item; `verifiedOn` is the run date; `plans` stay empty (only
+ * the owner sets them). The model only supplies wording, a surface guess and capability
  * ids, and all of it passes through CatalogueDraftSchema first. Anything that does not match
  * an existing id is dropped. A missing adapter, a failed call, a schema rejection or the call
  * cap all fall back to a plain stub, so a run never fails because of the model.
@@ -143,7 +143,6 @@ function stubFeature(item: SourceItem, runDate: string, taken: Set<string>) {
       'OWNER: confirm availability on the official page',
     ],
     surface: ['OWNER: choose surface'],
-    plans: ['OWNER: confirm plans'],
   }
   const title = cleanText(item.title)
   const facts = featureFacts(item, runDate, comments)
@@ -180,12 +179,7 @@ function modelFeature(
   const facts = featureFacts(item, runDate, comments)
 
   const surface = known.surfaces.find((s) => s.id === draft.surface)
-  if (surface) {
-    comments.plans = ['OWNER: confirm plans']
-  } else {
-    comments.surface = ['OWNER: choose surface']
-    comments.plans = ['OWNER: confirm plans']
-  }
+  if (!surface) comments.surface = ['OWNER: choose surface']
 
   const chips = draft.forChips.map(cleanText)
   const bullets = draft.bullets.map(cleanText)
@@ -212,7 +206,8 @@ function modelFeature(
     bullets,
     shippedOn: facts.shippedOn,
     verifiedOn: facts.verifiedOn,
-    plans: surface ? [...surface.plans] : [],
+    // Plans are never guessed: only the owner sets them, and the app links to the official page.
+    plans: [] as string[],
     officialUrl: facts.officialUrl,
     tryPrompt: cleanText(draft.tryPrompt),
     pitfalls: draft.pitfalls.map(cleanText),

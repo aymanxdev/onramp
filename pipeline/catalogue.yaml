@@ -4059,62 +4059,6 @@ features:
   status: published
   introduces: []
   weight: 6
-# OWNER: confirm availability on the official page
-- id: public-benefit-investment
-  name: Public Benefit Investment
-  # OWNER: choose surface
-  surface: []
-  plainWords: Claude is now investing in projects that benefit the public
-  whatItIs: Claude is now investing in projects that benefit the public, such as open-source software
-    and community initiatives
-  whoItIsFor: For people who want to contribute to the greater good
-  forChips:
-  - public
-  - benefit
-  - philanthropy
-  bullets:
-  - Supports open-source projects
-  - Fosters community development
-  - Promotes public good
-  shippedOn: '2026-10-18'
-  verifiedOn: '2026-10-19'
-  # OWNER: confirm plans
-  plans: []
-  officialUrl: https://www.anthropic.com/news/public-benefit-fund
-  tryPrompt: Try investing in a public benefit project using Claude's new feature
-  pitfalls:
-  - May have limited availability
-  - Requires careful consideration of public impact
-  status: draft
-  introduces: []
-  weight: 5
-# OWNER: confirm availability on the official page
-- id: independent-evaluators
-  name: Independent Evaluators
-  # OWNER: choose surface
-  surface: []
-  plainWords: Claude can now be evaluated by independent experts.
-  whatItIs: Claude can be evaluated by independent experts to assess its performance and capabilities.
-  whoItIsFor: For people who want to assess Claude's performance and capabilities.
-  forChips:
-  - evaluation
-  - assessments
-  - experts
-  bullets:
-  - Get unbiased assessments of Claude's performance
-  - Expert evaluation of Claude's capabilities
-  - Independent assessment of Claude's strengths and weaknesses
-  shippedOn: '2026-10-15'
-  verifiedOn: '2026-10-19'
-  # OWNER: confirm plans
-  plans: []
-  officialUrl: https://www.anthropic.com/news/an-update-on-independent-evaluators
-  tryPrompt: Use the independent evaluator to assess Claude's performance and capabilities.
-  pitfalls:
-  - Evaluations may vary depending on the expert's criteria
-  status: draft
-  introduces: []
-  weight: 5
 # OWNER: stub with no drafted wording. Write it from the official page, then set status to published
 # OWNER: confirm availability on the official page
 - id: a-refreshed-look-for-claude-mobile
@@ -4351,19 +4295,13 @@ features:
   - Manage and delete stored recaps
   shippedOn: '2026-11-24'
   verifiedOn: '2026-11-28'
-  # OWNER: confirm plans
-  plans:
-  - free
-  - pro
-  - max
-  - team
-  - enterprise
+  plans: []
   officialUrl: https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886
   tryPrompt: I cannot trigger this via a prompt, but you can find it in your settings under Reflect to
     see your monthly summary.
   pitfalls:
   - Recaps are based on stored history which you can delete
-  status: draft
+  status: published
   introduces:
   - reflect
   weight: 5
@@ -4388,18 +4326,12 @@ features:
   - Enable interaction with your operating system
   shippedOn: '2026-11-24'
   verifiedOn: '2026-11-28'
-  # OWNER: confirm plans
-  plans:
-  - free
-  - pro
-  - max
-  - team
-  - enterprise
+  plans: []
   officialUrl: https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886
   tryPrompt: Create a simple pomodoro timer app that I can install and use on my desktop.
   pitfalls:
   - Functionality may vary depending on your operating system
-  status: draft
+  status: published
   introduces:
   - artifacts
   - interactive-apps
@@ -4426,18 +4358,12 @@ features:
   - See the official page for the details.
   shippedOn: '2026-11-24'
   verifiedOn: '2026-11-28'
-  # OWNER: confirm plans
-  plans:
-  - free
-  - pro
-  - max
-  - team
-  - enterprise
+  plans: []
   officialUrl: https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886
   tryPrompt: Send the summary of our conversation as a text file to my connected workspace app.
   pitfalls:
   - Requires connected apps to be set up first
-  status: draft
+  status: published
   introduces:
   - connectors
   weight: 5
