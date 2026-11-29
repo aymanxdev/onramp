@@ -2,6 +2,61 @@
  "source": "anthropic-news",
  "items": [
   {
+   "key": "https://www.anthropic.com/news/ipo-close",
+   "date": "2026-11-20",
+   "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"
+  },
+  {
+   "key": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "date": "2026-11-18",
+   "title": "Anthropic prices initial public offering"
+  },
+  {
+   "key": "https://www.anthropic.com/news/roadshow-launch",
+   "date": "2026-11-10",
+   "title": "Anthropic launches roadshow for proposed initial public offering"
+  },
+  {
+   "key": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "date": "2026-11-09",
+   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2"
+  },
+  {
+   "key": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+   "date": "2026-10-28",
+   "title": "AI for Science expands to foundations and research institutions"
+  },
+  {
+   "key": "https://www.anthropic.com/research/early-progress-drug-development",
+   "date": "2026-10-27",
+   "title": "Early progress on accelerating drug development with Claude"
+  },
+  {
+   "key": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "date": "2026-10-27",
+   "title": "Expanding our partnership with GSA to bring Claude to all levels of government"
+  },
+  {
+   "key": "https://www.anthropic.com/news/s1-sec",
+   "date": "2026-10-26",
+   "title": "Anthropic files S-1 with the SEC for proposed initial public offering"
+  },
+  {
+   "key": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+   "date": "2026-10-22",
+   "title": "Open call for guest investigators in the life sciences"
+  },
+  {
+   "key": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+   "date": "2026-10-22",
+   "title": "Donating Agent Skills to the Agentic AI Foundation"
+  },
+  {
+   "key": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+   "date": "2026-10-21",
+   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust"
+  },
+  {
    "key": "https://www.anthropic.com/news/public-benefit-fund",
    "date": "2026-10-18",
    "title": "Investing in the public benefit"
@@ -20,6 +75,11 @@
    "key": "https://www.anthropic.com/news/2026-us-midterms",
    "date": "2026-10-14",
    "title": "Preparing for the 2026 US midterms"
+  },
+  {
+   "key": "https://www.anthropic.com/news/distillation-defenses",
+   "date": "2026-10-12",
+   "title": "Strengthening our defenses against distillation attacks"
   },
   {
    "key": "https://www.anthropic.com/news/genesis-mission-commitment",
@@ -72,6 +132,11 @@
    "title": "Introducing Claude Opus 5.5"
   },
   {
+   "key": "https://www.anthropic.com/features/ebola-response",
+   "date": "2026-09-21",
+   "title": "The Situation Report"
+  },
+  {
    "key": "https://www.anthropic.com/news/accenture-embedded-evaluation",
    "date": "2026-09-18",
    "title": "Partnering with Accenture on embedded evaluation"
@@ -82,9 +147,29 @@
    "title": "Introducing the Life Sciences Verification Program"
   },
   {
+   "key": "https://www.anthropic.com/institute/econ-scenarios",
+   "date": "2026-09-09",
+   "title": "Scenarios for our economic future"
+  },
+  {
    "key": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
    "date": "2026-09-01",
    "title": "Developing Enterprise Frontier Safeguards with our customers"
+  },
+  {
+   "key": "https://www.anthropic.com/features/project-deal",
+   "date": "2026-04-21",
+   "title": "Project Deal: our Claude-run marketplace experiment"
+  },
+  {
+   "key": "https://www.anthropic.com/features/making-of-claude-code",
+   "date": "2026-02-23",
+   "title": "The making of Claude Code"
+  },
+  {
+   "key": "https://www.anthropic.com/features/claude-on-mars",
+   "date": "2026-01-24",
+   "title": "The first AI-planned drive on Mars"
   }
  ]
 }
