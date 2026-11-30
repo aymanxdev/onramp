@@ -68,11 +68,15 @@ Model output SHALL only fill wording fields (`name`, `plainWords`, `whatItIs`, `
 - **THEN** the entry gets no surface and an `# OWNER: choose surface` comment
 
 ### Requirement: Owner-confirmed facts are flagged
-`plans` SHALL default to the plans of the guessed surface, with a `# OWNER: confirm plans` comment above it. Every drafted entry SHALL carry a `# OWNER: confirm availability` comment.
+A drafted entry SHALL have no `plans`; plans are only ever set by the owner. Every drafted entry SHALL carry a `# OWNER: confirm availability` comment. A model-drafted entry with a surface SHALL be published; a stub entry SHALL stay a draft.
 
 #### Scenario: Plans defaulted
 - **WHEN** an entry is drafted for a feature on the Cowork surface
-- **THEN** its `plans` equal the Cowork surface plans, with a `# OWNER: confirm plans` comment above them
+- **THEN** its `plans` list is empty and it is published
+
+#### Scenario: Stub stays hidden
+- **WHEN** an item gets a stub entry because the model failed or the cap was reached
+- **THEN** the entry stays a draft
 
 ### Requirement: Untrusted source text
 Fetched page text SHALL be treated as untrusted data. Model output SHALL be validated against a strict schema, with length limits on every field, before use. It SHALL be written through a YAML serialiser, never by string concatenation, and SHALL NOT contain em or en dashes.
@@ -116,3 +120,10 @@ The weekly pull request body SHALL mark every changelog line that came from a `n
 #### Scenario: Off-topic news post
 - **WHEN** a run includes a news post about an office opening
 - **THEN** its row in the pull request says it is a news changelog line to delete if it is not about Claude
+
+### Requirement: Unconfirmed plans are never shown
+Wherever the app shows a feature's plans, a feature with no plans SHALL show "Check plans on the official page" linking to its `officialUrl` instead of any plan names.
+
+#### Scenario: Feature without plans on the Radar
+- **WHEN** a published feature has an empty `plans` list
+- **THEN** the Radar shows "Check plans on the official page" with the official link and no plan names
