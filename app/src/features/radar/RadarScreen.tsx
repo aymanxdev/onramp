@@ -41,9 +41,9 @@ const COPY = {
   addToCalendar: 'Add to calendar',
 }
 
-function planNamesFor(feature: Feature, catalogue: ReturnType<typeof useCatalogue>): string {
-  if (!catalogue) return ''
-  return feature.plans.map((id) => catalogue.plans.find((p) => p.id === id)?.name ?? id).join(', ')
+function planNamesFor(feature: Feature, catalogue: ReturnType<typeof useCatalogue>): string[] {
+  if (!catalogue) return []
+  return feature.plans.map((id) => catalogue.plans.find((p) => p.id === id)?.name ?? id)
 }
 
 export function RadarScreen({ search }: RadarScreenProps) {

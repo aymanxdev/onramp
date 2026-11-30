@@ -10,6 +10,7 @@ import { radar as radarContent } from '@/content/radar'
 import type { Feature } from '@/features/catalogue/types'
 import type { RadarDepth } from '@/lib/storage'
 import { formatFullDate, isFresh, prettyUrl, SURFACE_TINT } from './logic'
+import { FeaturePlans } from './FeaturePlans'
 import s from './RadarFeedCard.module.css'
 import { safeHref } from '@/lib/safeHref'
 
@@ -19,7 +20,7 @@ export type RadarFeedCardProps = {
   /** This week's top three by weight: the rail dot lights up lime. */
   highlighted: boolean
   /** Plan names already resolved by the parent, which holds the catalogue. */
-  planNames: string
+  planNames: string[]
   onWatch: () => void
 }
 
@@ -105,7 +106,7 @@ export function RadarFeedCard({ feature, depth, highlighted, planNames, onWatch 
         <div className={s.sheetBody}>
           <p>{feature.whatItIs}</p>
           <p>
-            Plans: {planNames} as of {formatFullDate(feature.verifiedOn)}.
+            <FeaturePlans planNames={planNames} verifiedOn={feature.verifiedOn} officialUrl={feature.officialUrl} />
           </p>
           <p>
             <OfficialLink url={feature.officialUrl} />

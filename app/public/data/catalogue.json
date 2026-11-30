@@ -1184,65 +1184,6 @@
     },
     {
       "bullets": [
-        "Supports open-source projects",
-        "Fosters community development",
-        "Promotes public good"
-      ],
-      "forChips": [
-        "public",
-        "benefit",
-        "philanthropy"
-      ],
-      "id": "public-benefit-investment",
-      "introduces": [],
-      "name": "Public Benefit Investment",
-      "officialUrl": "https://www.anthropic.com/news/public-benefit-fund",
-      "pitfalls": [
-        "May have limited availability",
-        "Requires careful consideration of public impact"
-      ],
-      "plainWords": "Claude is now investing in projects that benefit the public",
-      "plans": [],
-      "shippedOn": "2026-10-18",
-      "status": "draft",
-      "surface": [],
-      "tryPrompt": "Try investing in a public benefit project using Claude's new feature",
-      "verifiedOn": "2026-10-19",
-      "weight": 5,
-      "whatItIs": "Claude is now investing in projects that benefit the public, such as open-source software and community initiatives",
-      "whoItIsFor": "For people who want to contribute to the greater good"
-    },
-    {
-      "bullets": [
-        "Get unbiased assessments of Claude's performance",
-        "Expert evaluation of Claude's capabilities",
-        "Independent assessment of Claude's strengths and weaknesses"
-      ],
-      "forChips": [
-        "evaluation",
-        "assessments",
-        "experts"
-      ],
-      "id": "independent-evaluators",
-      "introduces": [],
-      "name": "Independent Evaluators",
-      "officialUrl": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-      "pitfalls": [
-        "Evaluations may vary depending on the expert's criteria"
-      ],
-      "plainWords": "Claude can now be evaluated by independent experts.",
-      "plans": [],
-      "shippedOn": "2026-10-15",
-      "status": "draft",
-      "surface": [],
-      "tryPrompt": "Use the independent evaluator to assess Claude's performance and capabilities.",
-      "verifiedOn": "2026-10-19",
-      "weight": 5,
-      "whatItIs": "Claude can be evaluated by independent experts to assess its performance and capabilities.",
-      "whoItIsFor": "For people who want to assess Claude's performance and capabilities."
-    },
-    {
-      "bullets": [
         "To be written.",
         "To be written.",
         "To be written."
@@ -1478,15 +1419,9 @@
         "Recaps are based on stored history which you can delete"
       ],
       "plainWords": "Get a summary of your interactions and progress with Claude over the past month.",
-      "plans": [
-        "free",
-        "pro",
-        "max",
-        "team",
-        "enterprise"
-      ],
+      "plans": [],
       "shippedOn": "2026-11-24",
-      "status": "draft",
+      "status": "published",
       "surface": [
         "chat"
       ],
@@ -1518,15 +1453,9 @@
         "Functionality may vary depending on your operating system"
       ],
       "plainWords": "Turn the code or tools Claude creates into standalone applications on your computer.",
-      "plans": [
-        "free",
-        "pro",
-        "max",
-        "team",
-        "enterprise"
-      ],
+      "plans": [],
       "shippedOn": "2026-11-24",
-      "status": "draft",
+      "status": "published",
       "surface": [
         "chat"
       ],
@@ -1557,15 +1486,9 @@
         "Requires connected apps to be set up first"
       ],
       "plainWords": "You can now send files to connected applications and save files directly from them.",
-      "plans": [
-        "free",
-        "pro",
-        "max",
-        "team",
-        "enterprise"
-      ],
+      "plans": [],
       "shippedOn": "2026-11-24",
-      "status": "draft",
+      "status": "published",
       "surface": [
         "chat"
       ],

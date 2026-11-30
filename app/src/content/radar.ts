@@ -19,6 +19,7 @@ export const radar = {
     watchOutFor: 'Watch out for',
     verifiedOn: 'verified',
     officialLink: 'Official page',
+    checkPlans: 'Check plans on the official page',
     markTried: 'Mark as tried',
     tried: 'Tried',
   },
