@@ -35,7 +35,7 @@
     "@tanstack/react-router": "^1.130.0",
     "html-to-image": "^1.11.13",
     "minisearch": "^7.1.2",
-    "motion": "^12.23.0",
+    "motion": "^14.14.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-force-graph-2d": "^1.27.0",
