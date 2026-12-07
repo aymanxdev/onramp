@@ -2,6 +2,21 @@
  "source": "anthropic-news",
  "items": [
   {
+   "key": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "date": "2026-12-05",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+  },
+  {
+   "key": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "date": "2026-12-04",
+   "title": "Measuring model capabilities for pacing the frontier"
+  },
+  {
+   "key": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "date": "2026-12-02",
+   "title": "Joint statement on transition to post-quantum cryptography"
+  },
+  {
    "key": "https://www.anthropic.com/news/ipo-close",
    "date": "2026-11-20",
    "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"

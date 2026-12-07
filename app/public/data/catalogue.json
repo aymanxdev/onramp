@@ -515,6 +515,26 @@
       "date": "2026-11-25",
       "text": "Claude Code 2.1.331 to 2.1.332",
       "url": "https://code.claude.com/docs/en/changelog#2-1-332"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "date": "2026-12-05",
+      "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Claude Code 2.1.333 to 2.1.337",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-337"
     }
   ],
   "connectors": [
