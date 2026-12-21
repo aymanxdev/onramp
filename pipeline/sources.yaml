@@ -14,6 +14,7 @@ sources:
   url: https://claude.com/changelog
   parser: claude-changelog
   kind: release-notes
+  pages: 8
 - id: claude-dev
   name: claude.dev blog
   url: https://claude.dev

@@ -22,7 +22,7 @@ import yaml
 
 # Parser names live next to the parsers themselves; importing them keeps the two in step.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from weekly_update.sources import PARSER_NAMES  # noqa: E402
+from weekly_update.sources import MAX_PAGES, PARSER_NAMES, valid_pages  # noqa: E402
 
 # Resolved relative to this file, not the caller's cwd, so `image.src` existence
 # checks work whether validate.py is run from the repo root or from pipeline/.
@@ -462,6 +462,8 @@ def validate_sources(data: object) -> Problems:
             problems.add(where, f"unknown parser {src.get('parser')!r}, expected one of {sorted(PARSER_NAMES)}")
         if src.get("kind") not in SOURCE_KINDS:
             problems.add(where, f"kind must be one of {list(SOURCE_KINDS)}, got {src.get('kind')!r}")
+        if "pages" in src and not valid_pages(src["pages"]):
+            problems.add(where, f"pages must be a whole number from 1 to {MAX_PAGES}, got {src['pages']!r}")
     return problems
 
 

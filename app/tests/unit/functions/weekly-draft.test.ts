@@ -130,13 +130,13 @@ describe('draftItems: facts come from the item, wording from the model', () => {
 })
 
 describe('draftItems: the call cap', () => {
-  it('makes at most 20 model calls and stubs the rest', async () => {
+  it('makes at most 120 model calls and stubs the rest', async () => {
     const { adapter, draftCatalogueEntry } = adapterReturning(goodDraft)
-    const items = Array.from({ length: 25 }, (_, i) => item(i + 1))
+    const items = Array.from({ length: 125 }, (_, i) => item(i + 1))
     const result = await draftItems(items, known, adapter, { date: RUN_DATE })
     expect(draftCatalogueEntry).toHaveBeenCalledTimes(MODEL_CALL_CAP)
-    expect(result.modelCalls).toBe(20)
-    expect(result.drafts.filter((d) => d.mode === 'model')).toHaveLength(20)
+    expect(result.modelCalls).toBe(120)
+    expect(result.drafts.filter((d) => d.mode === 'model')).toHaveLength(120)
     const stubs = result.drafts.filter((d) => d.mode === 'stub')
     expect(stubs).toHaveLength(5)
     expect(stubs.every((d) => d.reason?.includes('cap'))).toBe(true)

@@ -222,6 +222,68 @@ class FetchSourceTests(unittest.TestCase):
         self.assertGreater(len(items), 1)
 
 
+class PagingTests(unittest.TestCase):
+    def src(self, pages):
+        return S.Source(id="x", name="X", url="https://claude.com/changelog", parser="claude-changelog",
+                        kind="release-notes", pages=pages)
+
+    def test_page_url_merges_into_the_query(self):
+        self.assertEqual(S.page_url("https://claude.com/changelog", 1), "https://claude.com/changelog")
+        self.assertEqual(S.page_url("https://claude.com/changelog", 3), "https://claude.com/changelog?page=3")
+        self.assertEqual(S.page_url("https://claude.com/changelog?a=1", 2), "https://claude.com/changelog?a=1&page=2")
+
+    def test_default_is_one_page(self):
+        urls = []
+        src = S.Source(id="x", name="X", url="https://claude.com/changelog", parser="claude-changelog",
+                       kind="release-notes")
+        items, error = S.fetch_source(src, lambda url: urls.append(url) or fixture("claude-changelog.html"))
+        self.assertIsNone(error)
+        self.assertEqual(urls, ["https://claude.com/changelog"])
+        self.assertGreater(len(items), 0)
+
+    def test_pages_are_merged_and_deduplicated(self):
+        urls = []
+        one, _ = S.fetch_source(self.src(1), lambda url: fixture("claude-changelog.html"))
+        items, error = S.fetch_source(self.src(3), lambda url: urls.append(url) or fixture("claude-changelog.html"))
+        self.assertIsNone(error)
+        self.assertEqual(urls, ["https://claude.com/changelog", "https://claude.com/changelog?page=2",
+                                "https://claude.com/changelog?page=3"])
+        self.assertEqual([i["key"] for i in items], [i["key"] for i in one])
+
+    def test_distinct_pages_add_items(self):
+        html = fixture("claude-changelog.html")
+        pages = {"https://claude.com/changelog": html,
+                 "https://claude.com/changelog?page=2": html.replace("/changelog/", "/changelog-two/")}
+        one, _ = S.fetch_source(self.src(1), lambda url: pages[url])
+        items, error = S.fetch_source(self.src(2), lambda url: pages[url])
+        self.assertIsNone(error)
+        self.assertGreater(len(items), len(one))
+
+    def test_a_failing_page_fails_the_source(self):
+        def flaky(url):
+            if "page=3" in url:
+                raise S.FetchError("HTTP 503")
+            return fixture("claude-changelog.html")
+
+        items, error = S.fetch_source(self.src(3), flaky)
+        self.assertEqual(items, [])
+        self.assertIn("HTTP 503", error)
+
+    def test_an_unparseable_page_fails_the_source(self):
+        html = fixture("claude-changelog.html")
+        items, error = S.fetch_source(
+            self.src(2), lambda url: "<html><body>x</body></html>" if "page=2" in url else html)
+        self.assertEqual(items, [])
+        self.assertIn("parse failed", error)
+
+    def test_invalid_pages_are_rejected(self):
+        for bad in (0, 11, -1, "3", 2.5, True):
+            self.assertFalse(S.valid_pages(bad), bad)
+        items, error = S.fetch_source(self.src(0), lambda url: "")
+        self.assertEqual(items, [])
+        self.assertIn("invalid pages", error)
+
+
 class HtmlTreeTests(unittest.TestCase):
     def test_text_skips_script_aria_hidden_and_keeps_block_lines(self):
         root = parse_html('<div><p>One</p><script>x()</script><span aria-hidden="true">ghost</span><p>Two <b>bold</b></p></div>')
@@ -248,6 +310,19 @@ class SourcesYamlTests(unittest.TestCase):
         data = yaml.safe_load((PIPELINE / "sources.yaml").read_text(encoding="utf-8"))
         self.assertFalse(self.validate.validate_sources(data), self.validate.validate_sources(data).items)
         self.assertEqual(len(S.load_sources(PIPELINE / "sources.yaml")), 4)
+
+    def test_pages_must_be_one_to_ten(self):
+        for bad in (0, 11, "3", 1.5):
+            data = self.good()
+            data["sources"][0]["pages"] = bad
+            self.assertIn("pages must be", "\n".join(self.validate.validate_sources(data).items), bad)
+        data = self.good()
+        data["sources"][0]["pages"] = 10
+        self.assertFalse(self.validate.validate_sources(data))
+
+    def test_release_notes_source_reads_eight_pages(self):
+        srcs = {s.id: s for s in S.load_sources(PIPELINE / "sources.yaml")}
+        self.assertEqual(srcs["support-release-notes"].pages, 8)
 
     def test_disallowed_host(self):
         data = self.good()

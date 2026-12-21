@@ -29,7 +29,8 @@ PAGES = {
 
 
 def fake_fetch(url):
-    return (FIXTURES / PAGES[url]).read_text(encoding="utf-8")
+    # Paged sources add ?page=N; every page serves the same fixture (duplicates are merged).
+    return (FIXTURES / PAGES[url.split("?")[0]]).read_text(encoding="utf-8")
 
 
 def digest(path: Path) -> str:
