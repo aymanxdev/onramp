@@ -3,6 +3,48 @@
   "home_page_url": "https://onramp.example/new",
   "items": [
     {
+      "content_text": "Claude Sonnet 5.6 now uses internal reasoning by default for every response.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "id": "always-on-thinking-in-claude-sonnet-5-6",
+      "title": "Always-on thinking in Claude Sonnet 5.6",
+      "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on"
+    },
+    {
+      "content_text": "New model versions no longer guarantee that outputs will perfectly match a provided schema.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "id": "structured-output-changes",
+      "title": "Structured output changes",
+      "url": "https://claude.com/changelog/structured-outputs-v2"
+    },
+    {
+      "content_text": "Summaries of Claude's internal reasoning process now appear all at once instead of streaming bit by bit.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "id": "instant-thinking-summaries",
+      "title": "Instant thinking summaries",
+      "url": "https://claude.com/changelog/thinking-summaries-no-longer-stream"
+    },
+    {
+      "content_text": "Create and refine three dimensional models using text descriptions.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "id": "claude-3d-builds",
+      "title": "Claude 3D Builds",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+    },
+    {
+      "content_text": "The newest Claude models. Opus 5.6 handles long, complex jobs; Sonnet 5.6 handles everyday coding and work.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "id": "claude-5-6-models",
+      "title": "Claude Opus 5.6 and Sonnet 5.6",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "content_text": "Administrators can now track Claude Academy course progress through the Admin API.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "id": "claude-academy-admin-api-integration",
+      "title": "Claude Academy Admin API integration",
+      "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
+    },
+    {
       "content_text": "Claude can now view images provided by tools through the Model Context Protocol.",
       "date_published": "2026-12-18T00:00:00Z",
       "id": "mcp-image-support",

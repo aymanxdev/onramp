@@ -5,6 +5,48 @@
     <link>https://onramp.example/new</link>
     <description>Everything Claude shipped, in plain words, newest first.</description>
     <item>
+      <title>Always-on thinking in Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on</link>
+      <guid isPermaLink="false">always-on-thinking-in-claude-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude Sonnet 5.6 now uses internal reasoning by default for every response.</description>
+    </item>
+    <item>
+      <title>Structured output changes</title>
+      <link>https://claude.com/changelog/structured-outputs-v2</link>
+      <guid isPermaLink="false">structured-output-changes</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New model versions no longer guarantee that outputs will perfectly match a provided schema.</description>
+    </item>
+    <item>
+      <title>Instant thinking summaries</title>
+      <link>https://claude.com/changelog/thinking-summaries-no-longer-stream</link>
+      <guid isPermaLink="false">instant-thinking-summaries</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Summaries of Claude's internal reasoning process now appear all at once instead of streaming bit by bit.</description>
+    </item>
+    <item>
+      <title>Claude 3D Builds</title>
+      <link>https://claude.com/changelog/design-3d-parts-in-claude</link>
+      <guid isPermaLink="false">claude-3d-builds</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Create and refine three dimensional models using text descriptions.</description>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 and Sonnet 5.6</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="false">claude-5-6-models</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The newest Claude models. Opus 5.6 handles long, complex jobs; Sonnet 5.6 handles everyday coding and work.</description>
+    </item>
+    <item>
+      <title>Claude Academy Admin API integration</title>
+      <link>https://claude.com/changelog/academy-enrollments-in-the-admin-api</link>
+      <guid isPermaLink="false">claude-academy-admin-api-integration</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now track Claude Academy course progress through the Admin API.</description>
+    </item>
+    <item>
       <title>MCP Image Support</title>
       <link>https://claude.com/changelog/mcp-tool-images-on-the-messages-api</link>
       <guid isPermaLink="false">mcp-image-support</guid>

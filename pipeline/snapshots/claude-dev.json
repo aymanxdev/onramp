@@ -2,6 +2,11 @@
  "source": "claude-dev",
  "items": [
   {
+   "key": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+   "date": "2026-12-21",
+   "title": "Getting the most out of Opus 5.6"
+  },
+  {
    "key": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
    "date": "2026-12-16",
    "title": "Rethinking Claude Code best practices"

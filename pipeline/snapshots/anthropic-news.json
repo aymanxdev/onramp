@@ -2,6 +2,21 @@
  "source": "anthropic-news",
  "items": [
   {
+   "key": "https://www.anthropic.com/research/aligning-claude",
+   "date": "2026-12-21",
+   "title": "Sharing our current approach to aligning Claude"
+  },
+  {
+   "key": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21",
+   "title": "Updating Claude’s constitution"
+  },
+  {
+   "key": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+  },
+  {
    "key": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "date": "2026-12-18",
    "title": "Expanding our safeguards on AI research"
