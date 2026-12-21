@@ -110,9 +110,64 @@
     "url": "https://www.anthropic.com/conjectures"
   },
   {
+    "date": "2026-12-17",
+    "text": "More voice and dictation languages",
+    "url": "https://claude.com/changelog/more-voice-and-dictation-languages"
+  },
+  {
     "date": "2026-12-16",
     "text": "Rethinking Claude Code best practices",
     "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Sign in to plugins with your Claude account",
+    "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "OpenTelemetry for the Claude Platform is generally available",
+    "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Connect multiple Google accounts",
+    "url": "https://claude.com/changelog/connect-multiple-google-accounts"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Rust SDK for the Claude API is now available",
+    "url": "https://claude.com/changelog/rust-sdk-for-claude-api"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Claude for PowerPoint now builds slides in parallel",
+    "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Security center now covers Claude for Microsoft 365",
+    "url": "https://claude.com/changelog/security-center-covers-microsoft-365"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "MCP tunnels are now generally available on Claude Enterprise",
+    "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Claude for Word now lists its redlines in one place",
+    "url": "https://claude.com/changelog/claude-for-word-redlining"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "You can now send and save files with managed MCP servers",
+    "url": "https://claude.com/changelog/desktop-3p-mcp-file-transfers"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Web search turns on by default",
+    "url": "https://claude.com/changelog/web-search-on-by-default"
   },
   {
     "date": "2026-12-15",
@@ -120,9 +175,209 @@
     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
   },
   {
+    "date": "2026-12-15",
+    "text": "Design and Slides are now generally available in Claude Desktop on 3P",
+    "url": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "Voice conversations in Claude Code",
+    "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "Claude profiles now available on Max plans",
+    "url": "https://claude.com/changelog/claude-profiles-on-max-plans"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "/buddy is back",
+    "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "Salesforce in Claude is now generally available",
+    "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "SSH sessions in Claude Desktop are now generally available",
+    "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "MCP events are now in beta in Claude Code",
+    "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+  },
+  {
     "date": "2026-12-14",
     "text": "Claude Code 2.1.333 to 2.1.347",
     "url": "https://code.claude.com/docs/en/changelog#2-1-347"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "Claude Design is now built into Claude",
+    "url": "https://claude.com/changelog/claude-design-built-into-claude"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "Home is now available in Organization settings",
+    "url": "https://claude.com/changelog/home-in-organization-settings"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "Plugins API is now generally available",
+    "url": "https://claude.com/changelog/plugins-api-is-generally-available"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "Move chats into projects",
+    "url": "https://claude.com/changelog/move-chats-into-projects"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "Ask Claude for a Home Screen widget",
+    "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "Model router now available in beta",
+    "url": "https://claude.com/changelog/auto-model-router-beta"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "Claude Docs links can now open without an account",
+    "url": "https://claude.com/changelog/claude-docs-links-open-without-an-account"
+  },
+  {
+    "date": "2026-12-14",
+    "text": "Your library is now available",
+    "url": "https://claude.com/changelog/your-library"
+  },
+  {
+    "date": "2026-12-13",
+    "text": "Ask about your VS Code terminal",
+    "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
+  },
+  {
+    "date": "2026-12-12",
+    "text": "Also shipped this week: December 7-11",
+    "url": "https://claude.com/changelog/also-shipped-december-7-2026"
+  },
+  {
+    "date": "2026-12-11",
+    "text": "Dispatch in Claude Cowork is now retired",
+    "url": "https://claude.com/changelog/dispatch-is-now-retired"
+  },
+  {
+    "date": "2026-12-11",
+    "text": "Claude status page uptime now measured by successful requests",
+    "url": "https://claude.com/changelog/status-page-uptime-from-requests"
+  },
+  {
+    "date": "2026-12-11",
+    "text": "Request full Microsoft 365 files",
+    "url": "https://claude.com/changelog/request-full-microsoft-365-files"
+  },
+  {
+    "date": "2026-12-11",
+    "text": "Give Claude tasks in voice mode",
+    "url": "https://claude.com/changelog/request-work-in-voice-mode"
+  },
+  {
+    "date": "2026-12-11",
+    "text": "Tags on chats and sessions are now in beta",
+    "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Accept artifact invites with your existing Claude account",
+    "url": "https://claude.com/changelog/accept-artifact-invites-existing-account"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Claude Duet is out of research preview",
+    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Organization settings has a new menu",
+    "url": "https://claude.com/changelog/new-menu-in-organization-settings"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "SharePoint lists and OneNote now in Claude Desktop on third-party (3P)",
+    "url": "https://claude.com/changelog/desktop-sharepoint-onenote"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Memory controls for Claude Desktop on third-party (3P)",
+    "url": "https://claude.com/changelog/desktop-turn-off-memory"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Claude Desktop adds new AWS and Google Cloud providers",
+    "url": "https://claude.com/changelog/desktop-two-new-inference-providers"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Admin API for project tags is now available",
+    "url": "https://claude.com/changelog/project-tags-admin-api-beta"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Unified Claude now works with your own encryption keys",
+    "url": "https://claude.com/changelog/unified-claude-works-with-cmek"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Async tools let Claude keep working while tools run",
+    "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Auto mode for custom tools in Claude Managed Agents",
+    "url": "https://claude.com/changelog/auto-mode-for-custom-tools"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "IP Allowlist API is now available in beta",
+    "url": "https://claude.com/changelog/ip-allowlist-api-beta"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Explore is now in beta",
+    "url": "https://claude.com/changelog/explore-is-now-in-beta"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Manage connector requests through the APIs",
+    "url": "https://claude.com/changelog/admins-can-now-audit-connectors"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Security Center is now generally available",
+    "url": "https://claude.com/changelog/security-center-is-generally-available"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Compliance API now shows Microsoft Purview sensitivity labels in beta",
+    "url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Microsoft 365 connector write tools turning on by default",
+    "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "MCP Tasks is now available in beta on Claude Managed Agents",
+    "url": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents"
+  },
+  {
+    "date": "2026-12-09",
+    "text": "Mobile restrictions cover browsers, notifications, and calls",
+    "url": "https://claude.com/changelog/mobile-restrictions-cover-browsers"
   },
   {
     "date": "2026-12-08",
@@ -133,6 +388,181 @@
     "date": "2026-12-08",
     "text": "Unhobbling agent harnesses",
     "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Claude Tag in Slack is now generally available",
+    "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Workload Authorization Grant is now available in beta",
+    "url": "https://claude.com/changelog/workload-authorization-grant-beta"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Centralized management is now generally available",
+    "url": "https://claude.com/changelog/centralized-management-is-generally-available"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Intuit QuickBooks in Claude is now available",
+    "url": "https://claude.com/changelog/intuit-quickbooks-in-claude"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Cowork usage tags are now in beta on third-party clouds",
+    "url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Admins can now lock effort level in Claude Code",
+    "url": "https://claude.com/changelog/lock-effort-level"
+  },
+  {
+    "date": "2026-12-08",
+    "text": "Custom data retention now covers most Cowork scheduled task runs",
+    "url": "https://claude.com/changelog/retention-covers-scheduled-task-runs"
+  },
+  {
+    "date": "2026-12-07",
+    "text": "The Plugins page is now available on Enterprise plans",
+    "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans"
+  },
+  {
+    "date": "2026-12-07",
+    "text": "Claude Tag now supports read-only GitHub access",
+    "url": "https://claude.com/changelog/claude-tag-read-only-github-access"
+  },
+  {
+    "date": "2026-12-07",
+    "text": "Bringing QuickBooks Financial Platform into Claude",
+    "url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude"
+  },
+  {
+    "date": "2026-12-07",
+    "text": "New Look is now available in Claude Code for VS Code",
+    "url": "https://claude.com/changelog/vs-code-new-look"
+  },
+  {
+    "date": "2026-12-04",
+    "text": "Inference hooks can now check uploaded files",
+    "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+  },
+  {
+    "date": "2026-12-04",
+    "text": "Computer use in Claude Code is now in beta on Team and Enterprise",
+    "url": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise"
+  },
+  {
+    "date": "2026-12-04",
+    "text": "Enterprise organizations can now delete Claude Tag sessions",
+    "url": "https://claude.com/changelog/delete-claude-tag-sessions"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Manage the Claude Platform with Terraform",
+    "url": "https://claude.com/changelog/manage-claude-platform-with-terraform"
+  },
+  {
+    "date": "2026-12-03",
+    "text": "Add connectors from your terminal",
+    "url": "https://claude.com/changelog/add-connectors-from-your-terminal"
+  },
+  {
+    "date": "2026-12-02",
+    "text": "Control mobile app access for your organization",
+    "url": "https://claude.com/changelog/control-claude-mobile-access"
+  },
+  {
+    "date": "2026-12-02",
+    "text": "Block files and email by sensitivity label, now generally available",
+    "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available"
+  },
+  {
+    "date": "2026-12-02",
+    "text": "Access to Claude Science is moving into Claude",
+    "url": "https://claude.com/changelog/claude-science-moving-into-claude"
+  },
+  {
+    "date": "2026-12-02",
+    "text": "Claude via AWS AI Factories is now available",
+    "url": "https://claude.com/changelog/claude-via-aws-ai-factories"
+  },
+  {
+    "date": "2026-12-02",
+    "text": "People you share Claude Docs with can now export them",
+    "url": "https://claude.com/changelog/docs-export-any-access"
+  },
+  {
+    "date": "2026-12-02",
+    "text": "Claude now saves files to SharePoint and OneDrive faster",
+    "url": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Claude Design has moved into Claude",
+    "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Claude Managed Agents for Amazon Bedrock is now available in beta",
+    "url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Claude is now available on Apple Watch",
+    "url": "https://claude.com/changelog/claude-comes-to-apple-watch"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Claude auto-connect is now generally available",
+    "url": "https://claude.com/changelog/claude-auto-connect-is-generally-available"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Owners can now limit linked GitHub accounts in Claude Code on the web",
+    "url": "https://claude.com/changelog/github-org-link-limits"
+  },
+  {
+    "date": "2026-11-30",
+    "text": "Plugins page starts rolling out to Team plans",
+    "url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise"
+  },
+  {
+    "date": "2026-11-30",
+    "text": "Claude Sonnet 4.5 is now retired",
+    "url": "https://claude.com/changelog/claude-sonnet-4-5-retired"
+  },
+  {
+    "date": "2026-11-30",
+    "text": "Projects is now in beta on Team and Enterprise",
+    "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+  },
+  {
+    "date": "2026-11-30",
+    "text": "Claude Mythos 5.2 is now available in AWS GovCloud (US)",
+    "url": "https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud"
+  },
+  {
+    "date": "2026-11-30",
+    "text": "Ask Claude from inside an artifact, now in beta",
+    "url": "https://claude.com/changelog/ask-claude-inside-artifacts-beta"
+  },
+  {
+    "date": "2026-11-30",
+    "text": "Local tools are now available in Claude Code cloud sessions",
+    "url": "https://claude.com/changelog/local-folders-in-cloud-sessions"
+  },
+  {
+    "date": "2026-11-30",
+    "text": "Local code reviews in Claude Code now follow REVIEW.md",
+    "url": "https://claude.com/changelog/code-review-follows-review-md"
   },
   {
     "date": "2026-11-25",

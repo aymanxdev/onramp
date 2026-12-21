@@ -82,6 +82,454 @@
       <description>Organisation owners can now track how Claude is being used and estimate costs.</description>
     </item>
     <item>
+      <title>Expanded voice and dictation languages</title>
+      <link>https://claude.com/changelog/more-voice-and-dictation-languages</link>
+      <guid isPermaLink="false">expanded-voice-and-dictation-languages</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now use your voice to talk to Claude or dictate text in more languages.</description>
+    </item>
+    <item>
+      <title>Claude account plugin sign-in</title>
+      <link>https://claude.com/changelog/sign-in-with-claude-is-now-available</link>
+      <guid isPermaLink="false">claude-account-plugin-sign-in</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Use your existing Claude account to log in to supported plugins.</description>
+    </item>
+    <item>
+      <title>OpenTelemetry support</title>
+      <link>https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available</link>
+      <guid isPermaLink="false">opentelemetry-support</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Track and monitor your Claude API requests using your existing observability tools.</description>
+    </item>
+    <item>
+      <title>Multiple Google account connections</title>
+      <link>https://claude.com/changelog/connect-multiple-google-accounts</link>
+      <guid isPermaLink="false">multiple-google-account-connections</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Link several Google accounts to search across different Gmail, Calendar, and Drive profiles at once.</description>
+    </item>
+    <item>
+      <title>Rust SDK for Claude API</title>
+      <link>https://claude.com/changelog/rust-sdk-for-claude-api</link>
+      <guid isPermaLink="false">rust-sdk-for-claude-api</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A new software development kit for building with Claude using the Rust programming language.</description>
+    </item>
+    <item>
+      <title>Parallel slide generation for PowerPoint</title>
+      <link>https://claude.com/changelog/claude-for-powerpoint-parallel-slides</link>
+      <guid isPermaLink="false">parallel-slide-generation-for-powerpoint</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can now create multiple PowerPoint slides at the same time.</description>
+    </item>
+    <item>
+      <title>Security center for Microsoft 365 integration</title>
+      <link>https://claude.com/changelog/security-center-covers-microsoft-365</link>
+      <guid isPermaLink="false">security-center-for-microsoft-365</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now manage security settings for Claude within Microsoft 365 apps.</description>
+    </item>
+    <item>
+      <title>Tracked changes in Claude for Word</title>
+      <link>https://claude.com/changelog/claude-for-word-redlining</link>
+      <guid isPermaLink="false">tracked-changes-in-claude-for-word</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Review and manage Claude's suggested edits to documents in a single list.</description>
+    </item>
+    <item>
+      <title>File support for managed MCP servers</title>
+      <link>https://claude.com/changelog/desktop-3p-mcp-file-transfers</link>
+      <guid isPermaLink="false">file-support-for-managed-mcp-servers</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now send files to and save files from managed MCP servers in Claude Desktop.</description>
+    </item>
+    <item>
+      <title>Default web search</title>
+      <link>https://claude.com/changelog/web-search-on-by-default</link>
+      <guid isPermaLink="false">default-web-search</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude now automatically searches the internet to provide up to date information.</description>
+    </item>
+    <item>
+      <title>Design and Slides availability</title>
+      <link>https://claude.com/changelog/design-and-slides-desktop-3p-generally-available</link>
+      <guid isPermaLink="false">design-and-slides-availability</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now create designs and slide decks using Claude Desktop on third-party platforms.</description>
+    </item>
+    <item>
+      <title>Voice conversations in Claude Code</title>
+      <link>https://claude.com/changelog/voice-conversations-in-claude-code</link>
+      <guid isPermaLink="false">voice-conversations-in-claude-code</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now talk to Claude using your voice while using Claude Code.</description>
+    </item>
+    <item>
+      <title>Claude profiles</title>
+      <link>https://claude.com/changelog/claude-profiles-on-max-plans</link>
+      <guid isPermaLink="false">claude-profiles</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Create a personal profile and username for your Claude account.</description>
+    </item>
+    <item>
+      <title>SSH sessions in Claude Desktop</title>
+      <link>https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available</link>
+      <guid isPermaLink="false">ssh-sessions-in-claude-desktop</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now run Claude Code on remote machines via SSH.</description>
+    </item>
+    <item>
+      <title>MCP event support in Claude Code</title>
+      <link>https://claude.com/changelog/mcp-event-subscriptions-in-claude-code</link>
+      <guid isPermaLink="false">mcp-event-support-in-claude-code</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude Code can now respond to real-time events from MCP servers.</description>
+    </item>
+    <item>
+      <title>Integrated Claude Design</title>
+      <link>https://claude.com/changelog/claude-design-built-into-claude</link>
+      <guid isPermaLink="false">integrated-claude-design</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now create designs directly within your Claude conversations.</description>
+    </item>
+    <item>
+      <title>Organisation Home</title>
+      <link>https://claude.com/changelog/home-in-organization-settings</link>
+      <guid isPermaLink="false">organisation-home</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A central dashboard for managing your organisation's next steps.</description>
+    </item>
+    <item>
+      <title>Plugins API</title>
+      <link>https://claude.com/changelog/plugins-api-is-generally-available</link>
+      <guid isPermaLink="false">plugins-api</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now manage organization plugins using their own tools and pipelines.</description>
+    </item>
+    <item>
+      <title>Move chats into projects</title>
+      <link>https://claude.com/changelog/move-chats-into-projects</link>
+      <guid isPermaLink="false">move-chats-into-projects</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now organise your existing conversations by moving them into specific projects.</description>
+    </item>
+    <item>
+      <title>Home Screen widgets</title>
+      <link>https://claude.com/changelog/home-screen-widgets-from-claude</link>
+      <guid isPermaLink="false">home-screen-widgets</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now ask Claude to create custom widgets for your mobile device home screen.</description>
+    </item>
+    <item>
+      <title>Model router</title>
+      <link>https://claude.com/changelog/auto-model-router-beta</link>
+      <guid isPermaLink="false">model-router</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can now automatically select the best model and effort level for each new conversation.</description>
+    </item>
+    <item>
+      <title>Public Claude Docs access</title>
+      <link>https://claude.com/changelog/claude-docs-links-open-without-an-account</link>
+      <guid isPermaLink="false">public-claude-docs-access</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>People can view shared Claude Docs without needing a Claude account.</description>
+    </item>
+    <item>
+      <title>Claude Library</title>
+      <link>https://claude.com/changelog/your-library</link>
+      <guid isPermaLink="false">claude-library</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A central place to find and manage your previous chats and artifacts.</description>
+    </item>
+    <item>
+      <title>VS Code terminal integration</title>
+      <link>https://claude.com/changelog/vs-code-reads-terminal-and-tabs</link>
+      <guid isPermaLink="false">vs-code-terminal-integration</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Ask Claude questions about your VS Code terminal output directly.</description>
+    </item>
+    <item>
+      <title>Microsoft 365 file access</title>
+      <link>https://claude.com/changelog/request-full-microsoft-365-files</link>
+      <guid isPermaLink="false">microsoft-365-file-access</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can now request entire Microsoft 365 files instead of just the text content.</description>
+    </item>
+    <item>
+      <title>Voice mode task execution</title>
+      <link>https://claude.com/changelog/request-work-in-voice-mode</link>
+      <guid isPermaLink="false">voice-mode-task-execution</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now give Claude instructions to create or edit documents and spreadsheets using your voice.</description>
+    </item>
+    <item>
+      <title>Chat and session tagging</title>
+      <link>https://claude.com/changelog/tags-on-chats-and-sessions-beta</link>
+      <guid isPermaLink="false">chat-and-session-tagging</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Assign cost codes to your chats, sessions, and tasks to help with organisation.</description>
+    </item>
+    <item>
+      <title>Artifact invite acceptance</title>
+      <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
+      <guid isPermaLink="false">artifact-invite-acceptance</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now accept invitations to view artifacts using your existing Claude account.</description>
+    </item>
+    <item>
+      <title>Claude Duet</title>
+      <link>https://claude.com/changelog/claude-duet-out-of-research-preview</link>
+      <guid isPermaLink="false">claude-duet</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>An agent that proactively manages tasks by checking your connected email and calendar.</description>
+    </item>
+    <item>
+      <title>Microsoft 365 connector expansion</title>
+      <link>https://claude.com/changelog/desktop-sharepoint-onenote</link>
+      <guid isPermaLink="false">microsoft-365-connector-expansion</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude Desktop can now access SharePoint lists, OneNote, and HTML pages via third-party providers.</description>
+    </item>
+    <item>
+      <title>Memory controls for third-party Claude Desktop</title>
+      <link>https://claude.com/changelog/desktop-turn-off-memory</link>
+      <guid isPermaLink="false">memory-controls-for-third-party-claude</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now disable Claude's memory feature when using third-party providers.</description>
+    </item>
+    <item>
+      <title>AWS and Google Cloud providers for Claude Desktop</title>
+      <link>https://claude.com/changelog/desktop-two-new-inference-providers</link>
+      <guid isPermaLink="false">aws-and-google-cloud-providers-for</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude Desktop users can now connect to Claude via AWS or Google Cloud infrastructure.</description>
+    </item>
+    <item>
+      <title>Admin API for project tags</title>
+      <link>https://claude.com/changelog/project-tags-admin-api-beta</link>
+      <guid isPermaLink="false">admin-api-for-project-tags</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Enterprise administrators can now manage project tags through their own systems.</description>
+    </item>
+    <item>
+      <title>Asynchronous tool execution</title>
+      <link>https://claude.com/changelog/async-tools-keep-claude-working</link>
+      <guid isPermaLink="false">asynchronous-tool-execution</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can continue with other tasks while waiting for a tool to finish its work.</description>
+    </item>
+    <item>
+      <title>IP Allowlist API</title>
+      <link>https://claude.com/changelog/ip-allowlist-api-beta</link>
+      <guid isPermaLink="false">ip-allowlist-api</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now manage network access restrictions through the Admin API.</description>
+    </item>
+    <item>
+      <title>Explore page</title>
+      <link>https://claude.com/changelog/explore-is-now-in-beta</link>
+      <guid isPermaLink="false">explore-page</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A new way to find and use artifacts created by your colleagues.</description>
+    </item>
+    <item>
+      <title>Admin API connector management</title>
+      <link>https://claude.com/changelog/admins-can-now-audit-connectors</link>
+      <guid isPermaLink="false">admin-api-connector-management</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now manage and list connector requests using the Admin API.</description>
+    </item>
+    <item>
+      <title>Security Center</title>
+      <link>https://claude.com/changelog/security-center-is-generally-available</link>
+      <guid isPermaLink="false">security-center</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A central hub for managing security settings across Claude Enterprise.</description>
+    </item>
+    <item>
+      <title>Microsoft Purview sensitivity labels in Compliance API</title>
+      <link>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</link>
+      <guid isPermaLink="false">microsoft-purview-sensitivity-labels-in</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can now identify Microsoft Purview sensitivity labels on uploaded files via the Compliance API.</description>
+    </item>
+    <item>
+      <title>Claude Tag in Slack</title>
+      <link>https://claude.com/changelog/claude-tag-in-slack-is-generally-available</link>
+      <guid isPermaLink="false">claude-tag-in-slack</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now mention Claude directly in Slack channels to assign it tasks.</description>
+    </item>
+    <item>
+      <title>Workload Authorization Grant</title>
+      <link>https://claude.com/changelog/workload-authorization-grant-beta</link>
+      <guid isPermaLink="false">workload-authorization-grant</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Give individual Claude agents their own temporary credentials for your systems.</description>
+    </item>
+    <item>
+      <title>Intuit QuickBooks integration</title>
+      <link>https://claude.com/changelog/intuit-quickbooks-in-claude</link>
+      <guid isPermaLink="false">intuit-quickbooks-integration</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Connect your QuickBooks account to Claude to manage finances directly in chat.</description>
+    </item>
+    <item>
+      <title>Cowork usage tags for third-party clouds</title>
+      <link>https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta</link>
+      <guid isPermaLink="false">cowork-usage-tags-for-third-party-clouds</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now track Claude usage by specific project tags on third-party cloud platforms.</description>
+    </item>
+    <item>
+      <title>Locked effort levels in Claude Code</title>
+      <link>https://claude.com/changelog/lock-effort-level</link>
+      <guid isPermaLink="false">locked-effort-levels-in-claude-code</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now set a fixed effort level for all users in their organisation.</description>
+    </item>
+    <item>
+      <title>Custom data retention for Cowork tasks</title>
+      <link>https://claude.com/changelog/retention-covers-scheduled-task-runs</link>
+      <guid isPermaLink="false">custom-data-retention-for-cowork-tasks</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Scheduled task data in Cowork now respects your chosen data retention settings.</description>
+    </item>
+    <item>
+      <title>Enterprise Plugins page</title>
+      <link>https://claude.com/changelog/plugins-page-on-enterprise-plans</link>
+      <guid isPermaLink="false">enterprise-plugins-page</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Enterprise users can now manage all their added plugins from a single central page.</description>
+    </item>
+    <item>
+      <title>Read-only GitHub access for Claude Tag</title>
+      <link>https://claude.com/changelog/claude-tag-read-only-github-access</link>
+      <guid isPermaLink="false">read-only-github-access-for-claude-tag</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Users can now ask Claude questions about GitHub repositories directly within Slack.</description>
+    </item>
+    <item>
+      <title>Redesigned Claude Code for VS Code</title>
+      <link>https://claude.com/changelog/vs-code-new-look</link>
+      <guid isPermaLink="false">redesigned-claude-code-for-vs-code</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Claude Code extension in VS Code has a refreshed chat panel and session list.</description>
+    </item>
+    <item>
+      <title>Inference hooks for file uploads</title>
+      <link>https://claude.com/changelog/inference-hooks-check-uploaded-files</link>
+      <guid isPermaLink="false">inference-hooks-for-file-uploads</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisations can now automatically block specific files from being uploaded to Claude.</description>
+    </item>
+    <item>
+      <title>Computer use in Claude Code</title>
+      <link>https://claude.com/changelog/computer-use-in-claude-code-team-enterprise</link>
+      <guid isPermaLink="false">computer-use-in-claude-code</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can now interact with desktop applications by clicking and typing on your behalf.</description>
+    </item>
+    <item>
+      <title>Claude Tag session deletion</title>
+      <link>https://claude.com/changelog/delete-claude-tag-sessions</link>
+      <guid isPermaLink="false">claude-tag-session-deletion</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Enterprise users can now manage and delete Tag sessions automatically or manually.</description>
+    </item>
+    <item>
+      <title>Terraform provider for Claude Platform</title>
+      <link>https://claude.com/changelog/manage-claude-platform-with-terraform</link>
+      <guid isPermaLink="false">terraform-provider-for-claude-platform</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Manage your Claude Platform resources using infrastructure as code.</description>
+    </item>
+    <item>
+      <title>Mobile app access control</title>
+      <link>https://claude.com/changelog/control-claude-mobile-access</link>
+      <guid isPermaLink="false">mobile-app-access-control</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now restrict or block mobile app access for their organisation.</description>
+    </item>
+    <item>
+      <title>Sensitivity label blocking</title>
+      <link>https://claude.com/changelog/sensitivity-label-blocking-generally-available</link>
+      <guid isPermaLink="false">sensitivity-label-blocking</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude respects your organisation's Microsoft Purview sensitivity labels to prevent reading restricted content.</description>
+    </item>
+    <item>
+      <title>Claude Science integration</title>
+      <link>https://claude.com/changelog/claude-science-moving-into-claude</link>
+      <guid isPermaLink="false">claude-science-integration</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Scientific reasoning capabilities are now available directly within the main Claude interface.</description>
+    </item>
+    <item>
+      <title>Claude Docs Export</title>
+      <link>https://claude.com/changelog/docs-export-any-access</link>
+      <guid isPermaLink="false">claude-docs-export</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>People you share Claude Docs with can now download and export them.</description>
+    </item>
+    <item>
+      <title>Faster SharePoint and OneDrive saving</title>
+      <link>https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster</link>
+      <guid isPermaLink="false">faster-sharepoint-and-onedrive-saving</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude saves files to SharePoint and OneDrive more quickly by uploading content directly.</description>
+    </item>
+    <item>
+      <title>Claude for Apple Watch</title>
+      <link>https://claude.com/changelog/claude-comes-to-apple-watch</link>
+      <guid isPermaLink="false">claude-for-apple-watch</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now access Claude directly from your Apple Watch.</description>
+    </item>
+    <item>
+      <title>GitHub account linking restrictions</title>
+      <link>https://claude.com/changelog/github-org-link-limits</link>
+      <guid isPermaLink="false">github-account-linking-restrictions</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Administrators can now control which GitHub accounts connect to their Claude organisation.</description>
+    </item>
+    <item>
+      <title>Plugins management for Team plans</title>
+      <link>https://claude.com/changelog/plugins-page-reaches-team-enterprise</link>
+      <guid isPermaLink="false">plugins-management-for-team-plans</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Team plan users can now access a central page to find and manage plugins.</description>
+    </item>
+    <item>
+      <title>Projects</title>
+      <link>https://claude.com/changelog/claude-projects-beta-team-enterprise</link>
+      <guid isPermaLink="false">projects</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Organise related chats and documents into dedicated workspaces.</description>
+    </item>
+    <item>
+      <title>In-artifact prompting</title>
+      <link>https://claude.com/changelog/ask-claude-inside-artifacts-beta</link>
+      <guid isPermaLink="false">in-artifact-prompting</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Request updates to your artifacts directly from within the artifact view.</description>
+    </item>
+    <item>
+      <title>Local tools for Claude Code cloud sessions</title>
+      <link>https://claude.com/changelog/local-folders-in-cloud-sessions</link>
+      <guid isPermaLink="false">local-tools-for-claude-code-cloud</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Claude Code can now run commands directly on your computer during cloud sessions.</description>
+    </item>
+    <item>
+      <title>Customised code reviews in Claude Code</title>
+      <link>https://claude.com/changelog/code-review-follows-review-md</link>
+      <guid isPermaLink="false">customised-code-reviews-in-claude-code</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Claude Code now follows your team's specific review guidelines found in a REVIEW.md file.</description>
+    </item>
+    <item>
       <title>Monthly recap</title>
       <link>https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886</link>
       <guid isPermaLink="false">monthly-recap</guid>

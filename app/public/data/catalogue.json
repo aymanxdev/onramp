@@ -650,6 +650,436 @@
       "date": "2026-12-18",
       "text": "Claude Code 2.1.348 to 2.1.353",
       "url": "https://code.claude.com/docs/en/changelog#2-1-353"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "More voice and dictation languages",
+      "url": "https://claude.com/changelog/more-voice-and-dictation-languages"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Sign in to plugins with your Claude account",
+      "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "OpenTelemetry for the Claude Platform is generally available",
+      "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Connect multiple Google accounts",
+      "url": "https://claude.com/changelog/connect-multiple-google-accounts"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Rust SDK for the Claude API is now available",
+      "url": "https://claude.com/changelog/rust-sdk-for-claude-api"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Claude for PowerPoint now builds slides in parallel",
+      "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Security center now covers Claude for Microsoft 365",
+      "url": "https://claude.com/changelog/security-center-covers-microsoft-365"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "MCP tunnels are now generally available on Claude Enterprise",
+      "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Claude for Word now lists its redlines in one place",
+      "url": "https://claude.com/changelog/claude-for-word-redlining"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "You can now send and save files with managed MCP servers",
+      "url": "https://claude.com/changelog/desktop-3p-mcp-file-transfers"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Web search turns on by default",
+      "url": "https://claude.com/changelog/web-search-on-by-default"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Design and Slides are now generally available in Claude Desktop on 3P",
+      "url": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Voice conversations in Claude Code",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Claude profiles now available on Max plans",
+      "url": "https://claude.com/changelog/claude-profiles-on-max-plans"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "/buddy is back",
+      "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Salesforce in Claude is now generally available",
+      "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "SSH sessions in Claude Desktop are now generally available",
+      "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "MCP events are now in beta in Claude Code",
+      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Claude Design is now built into Claude",
+      "url": "https://claude.com/changelog/claude-design-built-into-claude"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Home is now available in Organization settings",
+      "url": "https://claude.com/changelog/home-in-organization-settings"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Plugins API is now generally available",
+      "url": "https://claude.com/changelog/plugins-api-is-generally-available"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Move chats into projects",
+      "url": "https://claude.com/changelog/move-chats-into-projects"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Ask Claude for a Home Screen widget",
+      "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Model router now available in beta",
+      "url": "https://claude.com/changelog/auto-model-router-beta"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Claude Docs links can now open without an account",
+      "url": "https://claude.com/changelog/claude-docs-links-open-without-an-account"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Your library is now available",
+      "url": "https://claude.com/changelog/your-library"
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Ask about your VS Code terminal",
+      "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Also shipped this week: December 7-11",
+      "url": "https://claude.com/changelog/also-shipped-december-7-2026"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Dispatch in Claude Cowork is now retired",
+      "url": "https://claude.com/changelog/dispatch-is-now-retired"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Claude status page uptime now measured by successful requests",
+      "url": "https://claude.com/changelog/status-page-uptime-from-requests"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Request full Microsoft 365 files",
+      "url": "https://claude.com/changelog/request-full-microsoft-365-files"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Give Claude tasks in voice mode",
+      "url": "https://claude.com/changelog/request-work-in-voice-mode"
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Tags on chats and sessions are now in beta",
+      "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Accept artifact invites with your existing Claude account",
+      "url": "https://claude.com/changelog/accept-artifact-invites-existing-account"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Claude Duet is out of research preview",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Organization settings has a new menu",
+      "url": "https://claude.com/changelog/new-menu-in-organization-settings"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "SharePoint lists and OneNote now in Claude Desktop on third-party (3P)",
+      "url": "https://claude.com/changelog/desktop-sharepoint-onenote"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Memory controls for Claude Desktop on third-party (3P)",
+      "url": "https://claude.com/changelog/desktop-turn-off-memory"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Claude Desktop adds new AWS and Google Cloud providers",
+      "url": "https://claude.com/changelog/desktop-two-new-inference-providers"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Admin API for project tags is now available",
+      "url": "https://claude.com/changelog/project-tags-admin-api-beta"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Unified Claude now works with your own encryption keys",
+      "url": "https://claude.com/changelog/unified-claude-works-with-cmek"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Async tools let Claude keep working while tools run",
+      "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Auto mode for custom tools in Claude Managed Agents",
+      "url": "https://claude.com/changelog/auto-mode-for-custom-tools"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "IP Allowlist API is now available in beta",
+      "url": "https://claude.com/changelog/ip-allowlist-api-beta"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Explore is now in beta",
+      "url": "https://claude.com/changelog/explore-is-now-in-beta"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Manage connector requests through the APIs",
+      "url": "https://claude.com/changelog/admins-can-now-audit-connectors"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Security Center is now generally available",
+      "url": "https://claude.com/changelog/security-center-is-generally-available"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Compliance API now shows Microsoft Purview sensitivity labels in beta",
+      "url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Microsoft 365 connector write tools turning on by default",
+      "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "MCP Tasks is now available in beta on Claude Managed Agents",
+      "url": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Mobile restrictions cover browsers, notifications, and calls",
+      "url": "https://claude.com/changelog/mobile-restrictions-cover-browsers"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Claude Tag in Slack is now generally available",
+      "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Workload Authorization Grant is now available in beta",
+      "url": "https://claude.com/changelog/workload-authorization-grant-beta"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Centralized management is now generally available",
+      "url": "https://claude.com/changelog/centralized-management-is-generally-available"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Intuit QuickBooks in Claude is now available",
+      "url": "https://claude.com/changelog/intuit-quickbooks-in-claude"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Cowork usage tags are now in beta on third-party clouds",
+      "url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Admins can now lock effort level in Claude Code",
+      "url": "https://claude.com/changelog/lock-effort-level"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Custom data retention now covers most Cowork scheduled task runs",
+      "url": "https://claude.com/changelog/retention-covers-scheduled-task-runs"
+    },
+    {
+      "date": "2026-12-07",
+      "text": "The Plugins page is now available on Enterprise plans",
+      "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans"
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Claude Tag now supports read-only GitHub access",
+      "url": "https://claude.com/changelog/claude-tag-read-only-github-access"
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Bringing QuickBooks Financial Platform into Claude",
+      "url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude"
+    },
+    {
+      "date": "2026-12-07",
+      "text": "New Look is now available in Claude Code for VS Code",
+      "url": "https://claude.com/changelog/vs-code-new-look"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Inference hooks can now check uploaded files",
+      "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Computer use in Claude Code is now in beta on Team and Enterprise",
+      "url": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Enterprise organizations can now delete Claude Tag sessions",
+      "url": "https://claude.com/changelog/delete-claude-tag-sessions"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Manage the Claude Platform with Terraform",
+      "url": "https://claude.com/changelog/manage-claude-platform-with-terraform"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Add connectors from your terminal",
+      "url": "https://claude.com/changelog/add-connectors-from-your-terminal"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Control mobile app access for your organization",
+      "url": "https://claude.com/changelog/control-claude-mobile-access"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Block files and email by sensitivity label, now generally available",
+      "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Access to Claude Science is moving into Claude",
+      "url": "https://claude.com/changelog/claude-science-moving-into-claude"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Claude via AWS AI Factories is now available",
+      "url": "https://claude.com/changelog/claude-via-aws-ai-factories"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "People you share Claude Docs with can now export them",
+      "url": "https://claude.com/changelog/docs-export-any-access"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Claude now saves files to SharePoint and OneDrive faster",
+      "url": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Claude Design has moved into Claude",
+      "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Claude Managed Agents for Amazon Bedrock is now available in beta",
+      "url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Claude is now available on Apple Watch",
+      "url": "https://claude.com/changelog/claude-comes-to-apple-watch"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Claude auto-connect is now generally available",
+      "url": "https://claude.com/changelog/claude-auto-connect-is-generally-available"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Owners can now limit linked GitHub accounts in Claude Code on the web",
+      "url": "https://claude.com/changelog/github-org-link-limits"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Plugins page starts rolling out to Team plans",
+      "url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Claude Sonnet 4.5 is now retired",
+      "url": "https://claude.com/changelog/claude-sonnet-4-5-retired"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Projects is now in beta on Team and Enterprise",
+      "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Claude Mythos 5.2 is now available in AWS GovCloud (US)",
+      "url": "https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Ask Claude from inside an artifact, now in beta",
+      "url": "https://claude.com/changelog/ask-claude-inside-artifacts-beta"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Local tools are now available in Claude Code cloud sessions",
+      "url": "https://claude.com/changelog/local-folders-in-cloud-sessions"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Local code reviews in Claude Code now follow REVIEW.md",
+      "url": "https://claude.com/changelog/code-review-follows-review-md"
     }
   ],
   "connectors": [
@@ -2249,6 +2679,2642 @@
       "weight": 5,
       "whatItIs": "New dashboard views and API access that allow administrators to monitor usage patterns and view estimated expenditure within government accounts.",
       "whoItIsFor": "For people who manage budgets and monitor tool adoption within government organisations."
+    },
+    {
+      "bullets": [
+        "Communicate with Claude using spoken language",
+        "Dictate text for faster input",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "Voice mode",
+        "Dictation",
+        "New"
+      ],
+      "id": "expanded-voice-and-dictation-languages",
+      "introduces": [],
+      "name": "Expanded voice and dictation languages",
+      "officialUrl": "https://claude.com/changelog/more-voice-and-dictation-languages",
+      "pitfalls": [
+        "Accuracy may vary depending on the specific language and accent"
+      ],
+      "plainWords": "You can now use your voice to talk to Claude or dictate text in more languages.",
+      "plans": [],
+      "shippedOn": "2026-12-17",
+      "status": "published",
+      "surface": [
+        "mobile"
+      ],
+      "tryPrompt": "Can we have a conversation in Spanish about my travel plans?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An update to the voice interaction features that increases the number of supported languages for both spoken conversations and speech to text dictation.",
+      "whoItIsFor": "For people who prefer speaking to Claude rather than typing in different languages."
+    },
+    {
+      "bullets": [
+        "Reduces the number of passwords to manage",
+        "Streamlines access to external tools",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "account management",
+        "plugins",
+        "New"
+      ],
+      "id": "claude-account-plugin-sign-in",
+      "introduces": [
+        "plugins"
+      ],
+      "name": "Claude account plugin sign-in",
+      "officialUrl": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+      "pitfalls": [
+        "Only works with supported plugins"
+      ],
+      "plainWords": "Use your existing Claude account to log in to supported plugins.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "I want to use a plugin with my Claude account to help with my workflow.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A way to authenticate with compatible plugins using your Claude credentials, reducing the need for separate accounts.",
+      "whoItIsFor": "For people who want to simplify their login process when using plugins."
+    },
+    {
+      "bullets": [
+        "Trace requests in existing platforms",
+        "Improve debugging and monitoring",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "observability",
+        "developer tools",
+        "monitoring"
+      ],
+      "id": "opentelemetry-support",
+      "introduces": [],
+      "name": "OpenTelemetry support",
+      "officialUrl": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+      "pitfalls": [
+        "Requires an existing OpenTelemetry setup"
+      ],
+      "plainWords": "Track and monitor your Claude API requests using your existing observability tools.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "Not applicable for this technical integration.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Integration with OpenTelemetry allows developers to trace Claude platform requests through their preferred monitoring and observability stacks.",
+      "whoItIsFor": "For people who want to monitor and debug their Claude API integrations."
+    },
+    {
+      "bullets": [
+        "Search across multiple Gmail inboxes",
+        "Find availability across different calendars",
+        "Access files from various Google Drive accounts"
+      ],
+      "forChips": [
+        "Google integration",
+        "Multi-account",
+        "New"
+      ],
+      "id": "multiple-google-account-connections",
+      "introduces": [
+        "connectors"
+      ],
+      "name": "Multiple Google account connections",
+      "officialUrl": "https://claude.com/changelog/connect-multiple-google-accounts",
+      "pitfalls": [
+        "Requires individual authorisation for each connected account"
+      ],
+      "plainWords": "Link several Google accounts to search across different Gmail, Calendar, and Drive profiles at once.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Check my calendars across all my connected Google accounts and find a free hour next Tuesday.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "This feature allows you to connect more than one Google account to Claude, enabling you to search multiple inboxes, check various calendars, and access different Drive folders within a single conversation.",
+      "whoItIsFor": "For people who manage multiple professional or personal Google accounts."
+    },
+    {
+      "bullets": [
+        "Integrate Claude into Rust applications",
+        "Use typed requests and responses",
+        "Improve development safety and speed"
+      ],
+      "forChips": [
+        "developer tools",
+        "software development",
+        "New"
+      ],
+      "id": "rust-sdk-for-claude-api",
+      "introduces": [],
+      "name": "Rust SDK for Claude API",
+      "officialUrl": "https://claude.com/changelog/rust-sdk-for-claude-api",
+      "pitfalls": [
+        "Requires knowledge of Rust programming"
+      ],
+      "plainWords": "A new software development kit for building with Claude using the Rust programming language.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "Not applicable for this developer tool.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A dedicated SDK that allows developers to integrate Claude into their applications using Rust, providing typed requests and responses for better type safety and performance.",
+      "whoItIsFor": "For people who develop software using the Rust programming language."
+    },
+    {
+      "bullets": [
+        "Reduces the time spent waiting for slide generation",
+        "Enables faster creation of full presentation decks",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "PowerPoint",
+        "productivity",
+        "New"
+      ],
+      "id": "parallel-slide-generation-for-powerpoint",
+      "introduces": [
+        "file-creation"
+      ],
+      "name": "Parallel slide generation for PowerPoint",
+      "officialUrl": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+      "pitfalls": [
+        "Complex decks with many custom elements may still take time to process"
+      ],
+      "plainWords": "Claude can now create multiple PowerPoint slides at the same time.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "published",
+      "surface": [
+        "powerpoint"
+      ],
+      "tryPrompt": "Create a five slide presentation about the history of space exploration.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An update to the Claude for PowerPoint integration that allows the model to build several slides simultaneously rather than one by one.",
+      "whoItIsFor": "For people who want to generate complete presentation decks more quickly."
+    },
+    {
+      "bullets": [
+        "Centralised security oversight",
+        "Control Claude in Microsoft apps",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "security",
+        "enterprise",
+        "microsoft 365"
+      ],
+      "id": "security-center-for-microsoft-365",
+      "introduces": [],
+      "name": "Security center for Microsoft 365 integration",
+      "officialUrl": "https://claude.com/changelog/security-center-covers-microsoft-365",
+      "pitfalls": [],
+      "plainWords": "Administrators can now manage security settings for Claude within Microsoft 365 apps.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "published",
+      "surface": [
+        "cowork"
+      ],
+      "tryPrompt": "Not applicable for this administrative feature.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "The security center has been expanded to include oversight of Claude's functionality across Excel, Word, PowerPoint, and Outlook, allowing for better control of security settings.",
+      "whoItIsFor": "For people who manage security and compliance for enterprise Claude users."
+    },
+    {
+      "bullets": [
+        "Securely access private network resources",
+        "Bridge the gap between Claude and internal tools",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "enterprise",
+        "connectivity",
+        "networking"
+      ],
+      "id": "mcp-tunnels",
+      "introduces": [
+        "mcp-local"
+      ],
+      "name": "MCP tunnels",
+      "officialUrl": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+      "pitfalls": [
+        "Requires existing MCP server infrastructure"
+      ],
+      "plainWords": "Connect Claude to servers located within your private network.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "Use my internal MCP server to retrieve the latest project status from our private database.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A way to securely link Claude to Model Context Protocol servers that are hosted behind a private firewall or inside a company network.",
+      "whoItIsFor": "For people who need Claude to access internal data or tools stored on private servers."
+    },
+    {
+      "bullets": [
+        "View all suggested edits in one location",
+        "Accept or reject changes individually",
+        "Streamline the document redlining process"
+      ],
+      "forChips": [
+        "document review",
+        "editing",
+        "productivity"
+      ],
+      "id": "tracked-changes-in-claude-for-word",
+      "introduces": [],
+      "name": "Tracked changes in Claude for Word",
+      "officialUrl": "https://claude.com/changelog/claude-for-word-redlining",
+      "pitfalls": [
+        "Requires the Claude for Word integration to be active"
+      ],
+      "plainWords": "Review and manage Claude's suggested edits to documents in a single list.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "published",
+      "surface": [
+        "word"
+      ],
+      "tryPrompt": "Review the attached document and suggest edits to the counterparty's recent markups.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new feature in the Claude for Word integration that compiles all of Claude's responses to counterparty markups into a central list of tracked changes.",
+      "whoItIsFor": "For people who use Claude to review and edit legal or professional documents in Microsoft Word."
+    },
+    {
+      "bullets": [
+        "Send files directly to HTTP MCP servers",
+        "Save files returned by your servers",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "MCP",
+        "File management",
+        "New"
+      ],
+      "id": "file-support-for-managed-mcp-servers",
+      "introduces": [
+        "mcp-local"
+      ],
+      "name": "File support for managed MCP servers",
+      "officialUrl": "https://claude.com/changelog/desktop-3p-mcp-file-transfers",
+      "pitfalls": [
+        "Only works with HTTP-based managed MCP servers"
+      ],
+      "plainWords": "You can now send files to and save files from managed MCP servers in Claude Desktop.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Use my managed MCP server to read the attached data file and save the processed results as a new CSV.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "This update allows Claude Desktop users to exchange files with HTTP-based Model Context Protocol servers, enabling the model to receive files as input and save files generated by the server.",
+      "whoItIsFor": "For people who use managed MCP servers to automate workflows involving file transfers."
+    },
+    {
+      "bullets": [
+        "Accesses live information from the internet",
+        "Provides more current answers to queries",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "web search",
+        "enterprise",
+        "New"
+      ],
+      "id": "default-web-search",
+      "introduces": [
+        "web-search"
+      ],
+      "name": "Default web search",
+      "officialUrl": "https://claude.com/changelog/web-search-on-by-default",
+      "pitfalls": [
+        "Search results depend on the quality of available web content"
+      ],
+      "plainWords": "Claude now automatically searches the internet to provide up to date information.",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "What are the latest developments in renewable energy technology this week?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Web search is now enabled by default for Enterprise organisations, allowing the model to access live information from the internet to supplement its training data.",
+      "whoItIsFor": "For people who need Claude to provide information on current events or real time data."
+    },
+    {
+      "bullets": [
+        "Create slide decks quickly",
+        "Generate visual designs",
+        "Available on desktop"
+      ],
+      "forChips": [
+        "Design",
+        "Presentations",
+        "New"
+      ],
+      "id": "design-and-slides-availability",
+      "introduces": [
+        "custom-visuals"
+      ],
+      "name": "Design and Slides availability",
+      "officialUrl": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
+      "pitfalls": [],
+      "plainWords": "You can now create designs and slide decks using Claude Desktop on third-party platforms.",
+      "plans": [],
+      "shippedOn": "2026-12-15",
+      "status": "published",
+      "surface": [
+        "design"
+      ],
+      "tryPrompt": "Create a five slide presentation outline about the history of space exploration.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "The Design and Slides features are now fully available within the Claude Desktop application on third-party integrations, allowing for the generation of visual layouts and presentation decks.",
+      "whoItIsFor": "For people who want to create visual content and presentations directly within their desktop environment."
+    },
+    {
+      "bullets": [
+        "Communicate with Claude using speech",
+        "Available on web and desktop",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "voice interaction",
+        "coding",
+        "New"
+      ],
+      "id": "voice-conversations-in-claude-code",
+      "introduces": [],
+      "name": "Voice conversations in Claude Code",
+      "officialUrl": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "pitfalls": [],
+      "plainWords": "You can now talk to Claude using your voice while using Claude Code.",
+      "plans": [],
+      "shippedOn": "2026-12-15",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Can we talk through the logic of this function using voice?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new way to interact with Claude Code through spoken language on web and desktop platforms, allowing for hands-free or verbal communication during coding tasks.",
+      "whoItIsFor": "For people who want to use voice commands or verbal dialogue while working in Claude Code."
+    },
+    {
+      "bullets": [
+        "Set a custom username",
+        "Create a unique profile",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "personalisation",
+        "account settings",
+        "New"
+      ],
+      "id": "claude-profiles",
+      "introduces": [],
+      "name": "Claude profiles",
+      "officialUrl": "https://claude.com/changelog/claude-profiles-on-max-plans",
+      "pitfalls": [],
+      "plainWords": "Create a personal profile and username for your Claude account.",
+      "plans": [],
+      "shippedOn": "2026-12-15",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "How do I set up my new profile and change my username?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new feature that allows users to set up a distinct profile and username, providing a more personalised identity within the interface.",
+      "whoItIsFor": "For people who want a customisable identity and profile settings when using Claude."
+    },
+    {
+      "bullets": [
+        "Tailored assistance for specific needs",
+        "Streamlined task management",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "assistant",
+        "productivity",
+        "New"
+      ],
+      "id": "buddy",
+      "introduces": [],
+      "name": "Buddy",
+      "officialUrl": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
+      "pitfalls": [],
+      "plainWords": "A dedicated assistant feature designed to help you with specific tasks.",
+      "plans": [],
+      "shippedOn": "2026-12-15",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "/buddy help me plan my weekly schedule and suggest some healthy meal ideas.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A specialized interaction mode or persona that assists users with focused workflows and task management.",
+      "whoItIsFor": "For people who want a more tailored and helpful assistant experience."
+    },
+    {
+      "bullets": [
+        "Access Salesforce data within your conversations",
+        "Automate tasks across marketing and revenue clouds",
+        "Streamline B2B commerce workflows"
+      ],
+      "forChips": [
+        "Salesforce",
+        "Business tools",
+        "Data integration"
+      ],
+      "id": "salesforce-integration",
+      "introduces": [
+        "connectors",
+        "skills"
+      ],
+      "name": "Salesforce integration",
+      "officialUrl": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
+      "pitfalls": [
+        "Requires specific enterprise or team plan access"
+      ],
+      "plainWords": "Connect Claude to your Salesforce data to manage business tasks directly in chat.",
+      "plans": [],
+      "shippedOn": "2026-12-15",
+      "status": "draft",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Summarise my recent opportunities in Salesforce and suggest follow up actions for my marketing team.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A connector that allows Claude to access and interact with Salesforce information, including new capabilities for marketing, revenue cloud, and B2B commerce workflows.",
+      "whoItIsFor": "For people who use Salesforce to manage marketing, sales, or commerce operations."
+    },
+    {
+      "bullets": [
+        "Run Claude Code on remote servers",
+        "Manage remote machines directly from the desktop app",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "remote access",
+        "coding",
+        "devops"
+      ],
+      "id": "ssh-sessions-in-claude-desktop",
+      "introduces": [],
+      "name": "SSH sessions in Claude Desktop",
+      "officialUrl": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available",
+      "pitfalls": [
+        "Requires existing SSH access and a managed remote machine"
+      ],
+      "plainWords": "You can now run Claude Code on remote machines via SSH.",
+      "plans": [],
+      "shippedOn": "2026-12-15",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Connect to my remote server via SSH and help me debug the running process.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "This feature allows Claude Desktop users to establish SSH sessions within the Code tab, enabling the execution of Claude Code on remote servers or managed machines.",
+      "whoItIsFor": "For people who need to run coding tasks and commands on remote infrastructure."
+    },
+    {
+      "bullets": [
+        "Enables reactive workflows",
+        "Better integration with MCP servers",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "developer tools",
+        "automation",
+        "New"
+      ],
+      "id": "mcp-event-support-in-claude-code",
+      "introduces": [
+        "mcp-local"
+      ],
+      "name": "MCP event support in Claude Code",
+      "officialUrl": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+      "pitfalls": [
+        "Currently in beta and may be unstable"
+      ],
+      "plainWords": "Claude Code can now respond to real-time events from MCP servers.",
+      "plans": [],
+      "shippedOn": "2026-12-15",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Monitor my local MCP server events and let me know when a new file is detected.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new capability for Claude Code that allows it to react to specific signals and events triggered by Model Context Protocol servers during a session.",
+      "whoItIsFor": "For people who use Claude Code and want more reactive automation via MCP."
+    },
+    {
+      "bullets": [
+        "Move from ideas to designs in one place",
+        "Streamlined workflow within a single conversation",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "design",
+        "visuals",
+        "New"
+      ],
+      "id": "integrated-claude-design",
+      "introduces": [
+        "custom-visuals"
+      ],
+      "name": "Integrated Claude Design",
+      "officialUrl": "https://claude.com/changelog/claude-design-built-into-claude",
+      "pitfalls": [],
+      "plainWords": "You can now create designs directly within your Claude conversations.",
+      "plans": [],
+      "shippedOn": "2026-12-14",
+      "status": "published",
+      "surface": [
+        "design"
+      ],
+      "tryPrompt": "Help me design a minimalist logo for a new sustainable coffee brand.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "The design capabilities previously hosted on a separate site are now integrated into the main Claude interface, allowing for a seamless transition from conceptual ideas to visual designs.",
+      "whoItIsFor": "For people who want to generate and iterate on visual designs without leaving their chat."
+    },
+    {
+      "bullets": [
+        "View all necessary next steps in one place",
+        "Streamline organisational setup",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "administration",
+        "management",
+        "New"
+      ],
+      "id": "organisation-home",
+      "introduces": [],
+      "name": "Organisation Home",
+      "officialUrl": "https://claude.com/changelog/home-in-organization-settings",
+      "pitfalls": [],
+      "plainWords": "A central dashboard for managing your organisation's next steps.",
+      "plans": [],
+      "shippedOn": "2026-12-14",
+      "status": "published",
+      "surface": [
+        "cowork"
+      ],
+      "tryPrompt": "I cannot provide a prompt for this feature as it is a management interface rather than a chat capability.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new landing page within organisation settings that consolidates important tasks and updates into a single view.",
+      "whoItIsFor": "For people who manage Claude settings and workflows for their entire team."
+    },
+    {
+      "bullets": [
+        "Integrate plugin management into existing release pipelines",
+        "Automate plugin deployment across the organisation",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "enterprise",
+        "automation",
+        "administration"
+      ],
+      "id": "plugins-api",
+      "introduces": [
+        "plugins"
+      ],
+      "name": "Plugins API",
+      "officialUrl": "https://claude.com/changelog/plugins-api-is-generally-available",
+      "pitfalls": [
+        "Requires technical knowledge of APIs and deployment pipelines"
+      ],
+      "plainWords": "Administrators can now manage organization plugins using their own tools and pipelines.",
+      "plans": [],
+      "shippedOn": "2026-12-14",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "Not applicable for this API feature.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A general availability release of the API that allows Enterprise admins to automate and control how plugins are deployed and managed across their entire organisation.",
+      "whoItIsFor": "For people who manage enterprise software deployments and Claude plugin configurations."
+    },
+    {
+      "bullets": [
+        "Keep related conversations grouped together",
+        "Improve project context and structure",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "organisation",
+        "workflow",
+        "New"
+      ],
+      "id": "move-chats-into-projects",
+      "introduces": [
+        "projects"
+      ],
+      "name": "Move chats into projects",
+      "officialUrl": "https://claude.com/changelog/move-chats-into-projects",
+      "pitfalls": [],
+      "plainWords": "You can now organise your existing conversations by moving them into specific projects.",
+      "plans": [],
+      "shippedOn": "2026-12-14",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "I have several chats about my marketing campaign. How can I move them into my Marketing Project to keep everything organised?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "This feature allows users to transfer individual chat threads into private projects to keep related discussions and context together in one place.",
+      "whoItIsFor": "For people who want to organise their chat history and group related work within projects."
+    },
+    {
+      "bullets": [
+        "Quickly access key information",
+        "Personalised mobile interface",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "mobile",
+        "customisation",
+        "New"
+      ],
+      "id": "home-screen-widgets",
+      "introduces": [],
+      "name": "Home Screen widgets",
+      "officialUrl": "https://claude.com/changelog/home-screen-widgets-from-claude",
+      "pitfalls": [
+        "Requires a mobile device to use"
+      ],
+      "plainWords": "You can now ask Claude to create custom widgets for your mobile device home screen.",
+      "plans": [],
+      "shippedOn": "2026-12-14",
+      "status": "published",
+      "surface": [
+        "mobile"
+      ],
+      "tryPrompt": "Create a home screen widget that shows my daily reading list and summary.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A feature for the mobile app that allows users to request and generate personalised widgets to display information directly on their iPhone, iPad, or Android home screens.",
+      "whoItIsFor": "For people who want quick access to Claude information on their mobile device."
+    },
+    {
+      "bullets": [
+        "Optimises model selection for every chat",
+        "Balances effort and performance automatically",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "automation",
+        "efficiency",
+        "New"
+      ],
+      "id": "model-router",
+      "introduces": [],
+      "name": "Model router",
+      "officialUrl": "https://claude.com/changelog/auto-model-router-beta",
+      "pitfalls": [
+        "Requires administrator activation",
+        "Automatic selection may vary in consistency"
+      ],
+      "plainWords": "Claude can now automatically select the best model and effort level for each new conversation.",
+      "plans": [],
+      "shippedOn": "2026-12-14",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "I am starting a new project. Please use the most appropriate model to help me brainstorm ideas and then switch to a more precise model for technical implementation.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An automated routing system for Enterprise administrators that chooses the most appropriate model and processing intensity for every new chat session.",
+      "whoItIsFor": "For people who want Claude to automatically select the most efficient model for different tasks."
+    },
+    {
+      "bullets": [
+        "Easier sharing with non-users",
+        "Reduced friction for viewing docs",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "sharing",
+        "documentation",
+        "New"
+      ],
+      "id": "public-claude-docs-access",
+      "introduces": [],
+      "name": "Public Claude Docs access",
+      "officialUrl": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
+      "pitfalls": [],
+      "plainWords": "People can view shared Claude Docs without needing a Claude account.",
+      "plans": [],
+      "shippedOn": "2026-12-14",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "N/A",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A change to how shared documentation links work, allowing recipients to view the content even if they are not logged into a Claude account.",
+      "whoItIsFor": "For people who want to share Claude Docs with colleagues or clients who do not use Claude."
+    },
+    {
+      "bullets": [
+        "Access chats and artifacts in one place",
+        "Easily locate previous work",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "organisation",
+        "productivity",
+        "New"
+      ],
+      "id": "claude-library",
+      "introduces": [
+        "artifacts"
+      ],
+      "name": "Claude Library",
+      "officialUrl": "https://claude.com/changelog/your-library",
+      "pitfalls": [],
+      "plainWords": "A central place to find and manage your previous chats and artifacts.",
+      "plans": [],
+      "shippedOn": "2026-12-14",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Show me my recent work from the library.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new unified view that brings your conversation history and created artifacts together in one location.",
+      "whoItIsFor": "For people who want to quickly access and organise their past work and discussions."
+    },
+    {
+      "bullets": [
+        "Diagnose build failures instantly",
+        "Eliminate manual copy and paste",
+        "Get context aware terminal help"
+      ],
+      "forChips": [
+        "VS Code",
+        "debugging",
+        "developer tools"
+      ],
+      "id": "vs-code-terminal-integration",
+      "introduces": [],
+      "name": "VS Code terminal integration",
+      "officialUrl": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+      "pitfalls": [
+        "Requires the VS Code extension to be active"
+      ],
+      "plainWords": "Ask Claude questions about your VS Code terminal output directly.",
+      "plans": [],
+      "shippedOn": "2026-12-13",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Why did my last build command fail in the terminal?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A feature that allows Claude to access and analyse your VS Code terminal content, helping you diagnose build errors or command failures without manual copying.",
+      "whoItIsFor": "For people who use VS Code and want faster debugging of terminal errors."
+    },
+    {
+      "bullets": [
+        "Resume interrupted coding sessions",
+        "Enhanced administrative oversight",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "developer tools",
+        "admin controls",
+        "New"
+      ],
+      "id": "claude-code-session-persistence-and",
+      "introduces": [],
+      "name": "Claude Code session persistence and admin controls",
+      "officialUrl": "https://claude.com/changelog/also-shipped-december-7-2026",
+      "pitfalls": [],
+      "plainWords": "Developers can resume previous coding sessions and admins gain better management tools.",
+      "plans": [],
+      "shippedOn": "2026-12-12",
+      "status": "draft",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "I am working on a complex refactoring task in Claude Code. Can you help me pick up from my last session?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Claude Code now supports session continuity, allowing developers to continue work from where they stopped. Additionally, administrators have new management controls for Claude Code and Claude Desktop on third-party platforms.",
+      "whoItIsFor": "For developers using Claude Code and administrators managing team software."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "dispatch-in-claude-cowork-is-now-retired",
+      "introduces": [],
+      "name": "Dispatch in Claude Cowork is now retired",
+      "officialUrl": "https://claude.com/changelog/dispatch-is-now-retired",
+      "pitfalls": [],
+      "plainWords": "Dispatch in Claude Cowork is now retired",
+      "plans": [],
+      "shippedOn": "2026-12-11",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "claude-status-page-uptime-now-measured",
+      "introduces": [],
+      "name": "Claude status page uptime now measured by successful...",
+      "officialUrl": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "pitfalls": [],
+      "plainWords": "Claude status page uptime now measured by successful requests",
+      "plans": [],
+      "shippedOn": "2026-12-11",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "Access full file data",
+        "Improved document processing",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "Microsoft 365",
+        "File access",
+        "New"
+      ],
+      "id": "microsoft-365-file-access",
+      "introduces": [
+        "connectors"
+      ],
+      "name": "Microsoft 365 file access",
+      "officialUrl": "https://claude.com/changelog/request-full-microsoft-365-files",
+      "pitfalls": [],
+      "plainWords": "Claude can now request entire Microsoft 365 files instead of just the text content.",
+      "plans": [],
+      "shippedOn": "2026-12-11",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Can you access my full Microsoft 365 document to help me format the entire file?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "When using Claude apps with file saving capabilities, the model can request the complete file from Microsoft 365 to better understand and process the full document structure.",
+      "whoItIsFor": "For people who use Microsoft 365 documents within their Claude workflow."
+    },
+    {
+      "bullets": [
+        "Create documents and spreadsheets via voice",
+        "Update existing files while continuing to talk",
+        "Multitask during document generation"
+      ],
+      "forChips": [
+        "voice mode",
+        "productivity",
+        "New"
+      ],
+      "id": "voice-mode-task-execution",
+      "introduces": [
+        "file-creation"
+      ],
+      "name": "Voice mode task execution",
+      "officialUrl": "https://claude.com/changelog/request-work-in-voice-mode",
+      "pitfalls": [
+        "Complex formatting requests may be harder to specify via voice"
+      ],
+      "plainWords": "You can now give Claude instructions to create or edit documents and spreadsheets using your voice.",
+      "plans": [],
+      "shippedOn": "2026-12-11",
+      "status": "published",
+      "surface": [
+        "mobile"
+      ],
+      "tryPrompt": "Can you create a spreadsheet for my weekly budget and then add a column for savings goals?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "While using voice mode, you can request that Claude generates or updates files like presentations, spreadsheets, and documents, allowing you to continue the conversation while the work is being completed.",
+      "whoItIsFor": "For people who want to manage document creation and editing hands-free."
+    },
+    {
+      "bullets": [
+        "Easily categorise different work sessions",
+        "Assign cost codes to specific tasks",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "organisation",
+        "tracking",
+        "New"
+      ],
+      "id": "chat-and-session-tagging",
+      "introduces": [],
+      "name": "Chat and session tagging",
+      "officialUrl": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+      "pitfalls": [],
+      "plainWords": "Assign cost codes to your chats, sessions, and tasks to help with organisation.",
+      "plans": [],
+      "shippedOn": "2026-12-11",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "How can I use tags to organise my project expenses?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A way to label specific Claude chats, Claude Code sessions, or Cowork tasks with custom cost codes for better tracking.",
+      "whoItIsFor": "For people who need to categorise their work for budget or project tracking."
+    },
+    {
+      "bullets": [
+        "Easier access to shared content",
+        "Seamless account integration",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "collaboration",
+        "sharing",
+        "New"
+      ],
+      "id": "artifact-invite-acceptance",
+      "introduces": [
+        "artifacts"
+      ],
+      "name": "Artifact invite acceptance",
+      "officialUrl": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+      "pitfalls": [],
+      "plainWords": "You can now accept invitations to view artifacts using your existing Claude account.",
+      "plans": [],
+      "shippedOn": "2026-12-10",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "I cannot provide a prompt for this feature as it is a functional update to how invitations are handled.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "This update allows users to access shared artifacts even if the invitation was originally sent to an email address not currently linked to their Claude account.",
+      "whoItIsFor": "For people who receive shared Claude artifacts via email addresses different from their main account."
+    },
+    {
+      "bullets": [
+        "Monitors email and calendar for upcoming tasks",
+        "Acts on information without waiting for prompts",
+        "Streamlines daily workflow management"
+      ],
+      "forChips": [
+        "proactive agent",
+        "task automation",
+        "productivity"
+      ],
+      "id": "claude-duet",
+      "introduces": [
+        "scheduled-tasks",
+        "skills"
+      ],
+      "name": "Claude Duet",
+      "officialUrl": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "pitfalls": [
+        "Requires access to personal tools to function"
+      ],
+      "plainWords": "An agent that proactively manages tasks by checking your connected email and calendar.",
+      "plans": [],
+      "shippedOn": "2026-12-10",
+      "status": "published",
+      "surface": [
+        "cowork"
+      ],
+      "tryPrompt": "Check my calendar for any conflicts tomorrow and draft replies to any urgent emails from this morning.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A proactive agent capable of monitoring connected tools like your calendar and email to identify and execute tasks without needing a direct prompt for every action.",
+      "whoItIsFor": "For people who want an assistant to manage their schedule and communications automatically."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "organization-settings-has-a-new-menu",
+      "introduces": [],
+      "name": "Organization settings has a new menu",
+      "officialUrl": "https://claude.com/changelog/new-menu-in-organization-settings",
+      "pitfalls": [],
+      "plainWords": "Organization settings has a new menu",
+      "plans": [],
+      "shippedOn": "2026-12-10",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "Access SharePoint list data directly",
+        "Retrieve information from OneNote",
+        "Read content from HTML pages"
+      ],
+      "forChips": [
+        "Microsoft 365",
+        "Productivity",
+        "New"
+      ],
+      "id": "microsoft-365-connector-expansion",
+      "introduces": [
+        "connectors"
+      ],
+      "name": "Microsoft 365 connector expansion",
+      "officialUrl": "https://claude.com/changelog/desktop-sharepoint-onenote",
+      "pitfalls": [
+        "Access is limited by your organisation's existing permission settings"
+      ],
+      "plainWords": "Claude Desktop can now access SharePoint lists, OneNote, and HTML pages via third-party providers.",
+      "plans": [],
+      "shippedOn": "2026-12-10",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Summarise the key action items from my recent OneNote notebook regarding the project update.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An update to the Microsoft 365 connector that enables Claude Desktop to interact with SharePoint lists, OneNote notebooks, and specific web pages when used through an organisation's own inference provider.",
+      "whoItIsFor": "For people using Claude Desktop through an organisation's custom inference setup."
+    },
+    {
+      "bullets": [
+        "Provides granular control over memory usage",
+        "Allows organisations to manage data retention via third-party providers",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "admin tools",
+        "privacy control",
+        "New"
+      ],
+      "id": "memory-controls-for-third-party-claude",
+      "introduces": [
+        "memory"
+      ],
+      "name": "Memory controls for third-party Claude Desktop",
+      "officialUrl": "https://claude.com/changelog/desktop-turn-off-memory",
+      "pitfalls": [
+        "Only applies when using a configured third-party provider"
+      ],
+      "plainWords": "Administrators can now disable Claude's memory feature when using third-party providers.",
+      "plans": [],
+      "shippedOn": "2026-12-10",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "How do I manage memory settings for my organisation's Claude Desktop deployment?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new administrative setting that allows organisations to turn off the memory capability for Claude Desktop when inference is routed through a configured third-party provider.",
+      "whoItIsFor": "For people who manage Claude Desktop deployments through third-party providers."
+    },
+    {
+      "bullets": [
+        "Use AWS for Claude inference",
+        "Use Google Cloud for Claude models",
+        "Flexible cloud provider options"
+      ],
+      "forChips": [
+        "cloud integration",
+        "enterprise",
+        "infrastructure"
+      ],
+      "id": "aws-and-google-cloud-providers-for",
+      "introduces": [],
+      "name": "AWS and Google Cloud providers for Claude Desktop",
+      "officialUrl": "https://claude.com/changelog/desktop-two-new-inference-providers",
+      "pitfalls": [
+        "Requires existing cloud platform setup"
+      ],
+      "plainWords": "Claude Desktop users can now connect to Claude via AWS or Google Cloud infrastructure.",
+      "plans": [],
+      "shippedOn": "2026-12-10",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "I cannot provide a prompt for this feature as it is a configuration change for cloud infrastructure rather than a conversational capability.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Organizations using Claude Desktop on third-party platforms can select Claude Platform on AWS or Claude Models on Google Cloud as their inference provider.",
+      "whoItIsFor": "For people who need to manage Claude through specific cloud infrastructure providers."
+    },
+    {
+      "bullets": [
+        "Automate project tagging via external systems",
+        "Improve cost and usage reporting accuracy",
+        "Align Claude usage with internal tracking codes"
+      ],
+      "forChips": [
+        "enterprise",
+        "administration",
+        "api"
+      ],
+      "id": "admin-api-for-project-tags",
+      "introduces": [
+        "projects"
+      ],
+      "name": "Admin API for project tags",
+      "officialUrl": "https://claude.com/changelog/project-tags-admin-api-beta",
+      "pitfalls": [
+        "Requires technical implementation via the API"
+      ],
+      "plainWords": "Enterprise administrators can now manage project tags through their own systems.",
+      "plans": [],
+      "shippedOn": "2026-12-10",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "Not applicable for API-based administrative features.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An administrative API that allows organisations to programmatically assign tags to projects, enabling better alignment between Claude usage and internal tracking systems.",
+      "whoItIsFor": "For people who manage large Claude Enterprise organisations and need to track costs."
+    },
+    {
+      "bullets": [
+        "Enhanced control over data security",
+        "Alignment with enterprise security standards",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "Data security",
+        "Encryption",
+        "Compliance"
+      ],
+      "id": "customer-managed-encryption-keys",
+      "introduces": [],
+      "name": "Customer-managed encryption keys",
+      "officialUrl": "https://claude.com/changelog/unified-claude-works-with-cmek",
+      "pitfalls": [
+        "Requires existing encryption key management infrastructure"
+      ],
+      "plainWords": "You can now use your own encryption keys to secure your data within Claude.",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "How do I set up and manage my own encryption keys for my Claude account?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "This feature allows organisations to use their own customer-managed encryption keys (CMEK) to provide an extra layer of control and security over how their data is encrypted and protected.",
+      "whoItIsFor": "For people who require advanced data security and control over encryption protocols."
+    },
+    {
+      "bullets": [
+        "Reduces idle time during long running tasks",
+        "Allows for more complex multi-step workflows",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "developer tools",
+        "api updates",
+        "New"
+      ],
+      "id": "asynchronous-tool-execution",
+      "introduces": [],
+      "name": "Asynchronous tool execution",
+      "officialUrl": "https://claude.com/changelog/async-tools-keep-claude-working",
+      "pitfalls": [
+        "Requires application logic to manage state and delayed responses"
+      ],
+      "plainWords": "Claude can continue with other tasks while waiting for a tool to finish its work.",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "I am setting up an async tool for data processing. How should I structure my API calls to handle a tool that takes several minutes to return a result?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new way for applications to handle tool calls by notifying Claude that a process is ongoing and providing the result at a later time, preventing the model from idling.",
+      "whoItIsFor": "For people who build applications using the Claude API."
+    },
+    {
+      "bullets": [
+        "Simplifies tool permission management",
+        "Enables more autonomous agent workflows",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "automation",
+        "agents",
+        "New"
+      ],
+      "id": "auto-mode-for-custom-tools",
+      "introduces": [],
+      "name": "Auto mode for custom tools",
+      "officialUrl": "https://claude.com/changelog/auto-mode-for-custom-tools",
+      "pitfalls": [],
+      "plainWords": "Custom tools in Claude Managed Agents can now operate with automated permission policies.",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "Set up a managed agent with a custom tool and enable auto mode for its permission policy to see how it handles tasks.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "This update allows custom tools within Managed Agents to use automated permission settings, streamlining how agents interact with external functions and data.",
+      "whoItIsFor": "For people building autonomous agents with custom tool integrations."
+    },
+    {
+      "bullets": [
+        "Automate network access management",
+        "Enhance organisational security controls",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "security",
+        "administration",
+        "api"
+      ],
+      "id": "ip-allowlist-api",
+      "introduces": [],
+      "name": "IP Allowlist API",
+      "officialUrl": "https://claude.com/changelog/ip-allowlist-api-beta",
+      "pitfalls": [
+        "Requires technical knowledge of the Admin API to implement"
+      ],
+      "plainWords": "Administrators can now manage network access restrictions through the Admin API.",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "Not applicable for API-based administrative tools.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new API capability for Enterprise and Console organisations that allows for the programmatic management of IP allowlists to control which network addresses can access their Claude environment.",
+      "whoItIsFor": "For people who need to automate network security and access controls for their organisation."
+    },
+    {
+      "bullets": [
+        "Easily find shared artifacts",
+        "Build on existing team work",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "collaboration",
+        "discovery",
+        "New"
+      ],
+      "id": "explore-page",
+      "introduces": [
+        "artifacts"
+      ],
+      "name": "Explore page",
+      "officialUrl": "https://claude.com/changelog/explore-is-now-in-beta",
+      "pitfalls": [],
+      "plainWords": "A new way to find and use artifacts created by your colleagues.",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Show me the most useful artifacts shared by my team this week.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A dedicated space on web and desktop that allows users to browse, discover, and build upon artifacts shared within their organisation.",
+      "whoItIsFor": "For people who want to reuse and build on work created by their teammates."
+    },
+    {
+      "bullets": [
+        "List all organisation connectors",
+        "Manage connector requests via API",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "Admin tools",
+        "API management",
+        "New"
+      ],
+      "id": "admin-api-connector-management",
+      "introduces": [
+        "connectors"
+      ],
+      "name": "Admin API connector management",
+      "officialUrl": "https://claude.com/changelog/admins-can-now-audit-connectors",
+      "pitfalls": [
+        "Requires Enterprise plan access"
+      ],
+      "plainWords": "Administrators can now manage and list connector requests using the Admin API.",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "Not applicable for API-based administrative tasks.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new capability for Enterprise administrators to oversee and list all connectors used within their organisation through API calls.",
+      "whoItIsFor": "For people who manage enterprise-level Claude deployments and connector integrations."
+    },
+    {
+      "bullets": [
+        "Centralised control of security settings",
+        "Reviewable settings for chat and code",
+        "Granular oversight for enterprise owners"
+      ],
+      "forChips": [
+        "security",
+        "enterprise",
+        "management"
+      ],
+      "id": "security-center",
+      "introduces": [],
+      "name": "Security Center",
+      "officialUrl": "https://claude.com/changelog/security-center-is-generally-available",
+      "pitfalls": [
+        "Access is limited to enterprise owners and specifically chosen members"
+      ],
+      "plainWords": "A central hub for managing security settings across Claude Enterprise.",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "I am an enterprise administrator. How can I access the Security Center to review our current chat and Claude Code settings?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A management interface that allows enterprise owners and designated members to review and control security configurations for chat, Cowork, and Claude Code.",
+      "whoItIsFor": "For people who manage security and compliance within an enterprise organisation."
+    },
+    {
+      "bullets": [
+        "Automate data governance for uploaded files",
+        "Maintain visibility of sensitivity labels",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "compliance",
+        "enterprise",
+        "data security"
+      ],
+      "id": "microsoft-purview-sensitivity-labels-in",
+      "introduces": [],
+      "name": "Microsoft Purview sensitivity labels in Compliance API",
+      "officialUrl": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta",
+      "pitfalls": [
+        "Only available to eligible Enterprise organisations"
+      ],
+      "plainWords": "Claude can now identify Microsoft Purview sensitivity labels on uploaded files via the Compliance API.",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "No prompt required. This is an API capability for enterprise compliance management.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An update to the Compliance API that allows eligible Enterprise organisations to retrieve Microsoft Purview sensitivity labels for files uploaded to Claude.",
+      "whoItIsFor": "For people who need to manage data security and compliance for files used within Claude."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "microsoft-365-connector-write-tools",
+      "introduces": [],
+      "name": "Microsoft 365 connector write tools turning on by default",
+      "officialUrl": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+      "pitfalls": [],
+      "plainWords": "Microsoft 365 connector write tools turning on by default",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "Run processes for up to 24 hours",
+        "Continue agent work during long tasks",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "automation",
+        "mcp",
+        "agents"
+      ],
+      "id": "mcp-tasks-for-managed-agents",
+      "introduces": [
+        "dispatch"
+      ],
+      "name": "MCP Tasks for Managed Agents",
+      "officialUrl": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
+      "pitfalls": [
+        "Tasks are limited to a 24 hour duration"
+      ],
+      "plainWords": "Claude agents can now run long-running tasks for up to 24 hours.",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "Use an MCP server to run a long-running data processing task and let me know when it is finished.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An update to Claude Managed Agents that allows MCP servers to execute long-running calls as tasks, enabling the agent to continue working on other things while a process completes.",
+      "whoItIsFor": "For people who use managed agents to perform complex or time-consuming technical operations."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "mobile-restrictions-cover-browsers",
+      "introduces": [],
+      "name": "Mobile restrictions cover browsers, notifications, and calls",
+      "officialUrl": "https://claude.com/changelog/mobile-restrictions-cover-browsers",
+      "pitfalls": [],
+      "plainWords": "Mobile restrictions cover browsers, notifications, and calls",
+      "plans": [],
+      "shippedOn": "2026-12-09",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "Assign tasks directly in Slack channels",
+        "Streamline team workflows with AI assistance",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "Slack integration",
+        "Team collaboration",
+        "New"
+      ],
+      "id": "claude-tag-in-slack",
+      "introduces": [],
+      "name": "Claude Tag in Slack",
+      "officialUrl": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+      "pitfalls": [
+        "Requires Claude to be added to the specific Slack channel first"
+      ],
+      "plainWords": "You can now mention Claude directly in Slack channels to assign it tasks.",
+      "plans": [],
+      "shippedOn": "2026-12-08",
+      "status": "published",
+      "surface": [
+        "slack"
+      ],
+      "tryPrompt": "@Claude, can you summarise the main points from the last few messages in this channel?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A feature that allows users to tag Claude within Slack channels where it has been added, enabling seamless interaction and task delegation within your existing workspace.",
+      "whoItIsFor": "For people who use Slack for team collaboration and want to integrate AI into their workflows."
+    },
+    {
+      "bullets": [
+        "Reduces risk by replacing shared API keys",
+        "Provides unique credentials for every agent",
+        "Uses short-lived tokens for better security"
+      ],
+      "forChips": [
+        "security",
+        "automation",
+        "access control"
+      ],
+      "id": "workload-authorization-grant",
+      "introduces": [],
+      "name": "Workload Authorization Grant",
+      "officialUrl": "https://claude.com/changelog/workload-authorization-grant-beta",
+      "pitfalls": [
+        "Requires setup within your own system infrastructure"
+      ],
+      "plainWords": "Give individual Claude agents their own temporary credentials for your systems.",
+      "plans": [],
+      "shippedOn": "2026-12-08",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "How can I configure a workload authorization grant for my agent to access my internal database securely?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A security feature that replaces shared API keys with short-lived, unique credentials for each agent, improving how automated workloads access your internal tools and data.",
+      "whoItIsFor": "For people who want to improve security when using agents to access private systems."
+    },
+    {
+      "bullets": [
+        "Manage multiple identity providers",
+        "Centralised organisational control",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "administration",
+        "security",
+        "identity"
+      ],
+      "id": "centralised-management",
+      "introduces": [],
+      "name": "Centralised management",
+      "officialUrl": "https://claude.com/changelog/centralized-management-is-generally-available",
+      "pitfalls": [],
+      "plainWords": "Administrators can now manage multiple identity providers for their organisation.",
+      "plans": [],
+      "shippedOn": "2026-12-08",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "Not applicable for this administrative feature.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A management feature that allows companies to centralise control and support more than one identity provider per organisation.",
+      "whoItIsFor": "For people who manage user access and security for an entire company."
+    },
+    {
+      "bullets": [
+        "Automate transaction categorisation",
+        "Simplify account reconciliation",
+        "Manage bills through chat"
+      ],
+      "forChips": [
+        "finance",
+        "accounting",
+        "productivity"
+      ],
+      "id": "intuit-quickbooks-integration",
+      "introduces": [
+        "plugins"
+      ],
+      "name": "Intuit QuickBooks integration",
+      "officialUrl": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+      "pitfalls": [
+        "Requires an active QuickBooks account and connection"
+      ],
+      "plainWords": "Connect your QuickBooks account to Claude to manage finances directly in chat.",
+      "plans": [],
+      "shippedOn": "2026-12-08",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Help me categorise my recent transactions from QuickBooks.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A plugin that allows Claude to interact with Intuit QuickBooks for tasks like categorising transactions, reconciling accounts, and managing bills.",
+      "whoItIsFor": "For people who use QuickBooks to manage their business finances."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "updates-to-our-usage-policy-and-cyber",
+      "introduces": [],
+      "name": "Updates to our Usage Policy and cyber safeguards for...",
+      "officialUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "pitfalls": [],
+      "plainWords": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "plans": [],
+      "shippedOn": "2026-12-08",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "Monitor usage by client or project",
+        "Better visibility for cloud administrators",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "admin tools",
+        "usage tracking",
+        "New"
+      ],
+      "id": "cowork-usage-tags-for-third-party-clouds",
+      "introduces": [],
+      "name": "Cowork usage tags for third-party clouds",
+      "officialUrl": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
+      "pitfalls": [],
+      "plainWords": "Administrators can now track Claude usage by specific project tags on third-party cloud platforms.",
+      "plans": [],
+      "shippedOn": "2026-12-08",
+      "status": "published",
+      "surface": [
+        "cowork"
+      ],
+      "tryPrompt": "Not applicable for this administrative feature.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new administrative feature that allows users running Claude Desktop on third-party clouds to view and monitor usage data categorised by Cowork project tags, such as specific clients.",
+      "whoItIsFor": "For people who manage Claude Desktop deployments on third-party cloud environments."
+    },
+    {
+      "bullets": [
+        "Standardise effort levels across teams",
+        "Centralise control via managed settings",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "admin tools",
+        "management",
+        "New"
+      ],
+      "id": "locked-effort-levels-in-claude-code",
+      "introduces": [],
+      "name": "Locked effort levels in Claude Code",
+      "officialUrl": "https://claude.com/changelog/lock-effort-level",
+      "pitfalls": [
+        "Individual users cannot change the effort level once it is locked by an admin"
+      ],
+      "plainWords": "Administrators can now set a fixed effort level for all users in their organisation.",
+      "plans": [],
+      "shippedOn": "2026-12-08",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Not applicable for this administrative setting.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A managed setting that allows admins to control the computational effort level used by Claude Code across their entire team.",
+      "whoItIsFor": "For people who manage Claude Code usage and settings for an organisation."
+    },
+    {
+      "bullets": [
+        "Aligns task data with your existing retention rules",
+        "Provides better control over automated history",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "data privacy",
+        "automation",
+        "New"
+      ],
+      "id": "custom-data-retention-for-cowork-tasks",
+      "introduces": [
+        "scheduled-tasks"
+      ],
+      "name": "Custom data retention for Cowork tasks",
+      "officialUrl": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
+      "pitfalls": [],
+      "plainWords": "Scheduled task data in Cowork now respects your chosen data retention settings.",
+      "plans": [],
+      "shippedOn": "2026-12-08",
+      "status": "published",
+      "surface": [
+        "cowork"
+      ],
+      "tryPrompt": "No prompt required to test this feature as it is a backend data management update.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Most scheduled task runs within Cowork now follow your specific chat retention period, or your overall data retention period if that is shorter.",
+      "whoItIsFor": "For people who want more control over how long their automated task data is stored."
+    },
+    {
+      "bullets": [
+        "Centralised view of all active plugins",
+        "Prioritised access to custom organisational plugins",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "enterprise",
+        "plugin management",
+        "New"
+      ],
+      "id": "enterprise-plugins-page",
+      "introduces": [
+        "plugins"
+      ],
+      "name": "Enterprise Plugins page",
+      "officialUrl": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
+      "pitfalls": [],
+      "plainWords": "Enterprise users can now manage all their added plugins from a single central page.",
+      "plans": [],
+      "shippedOn": "2026-12-07",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "I do not have a specific prompt for this feature as it is a management interface, but you can use your plugins directly in chat.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A dedicated management interface for Enterprise plans that lists all active plugins, prioritising those created by your own organisation.",
+      "whoItIsFor": "For people who manage or use multiple plugins within an enterprise environment."
+    },
+    {
+      "bullets": [
+        "Ask questions about your codebase without leaving Slack",
+        "Maintain security with read-only permissions",
+        "Easily share repository insights with your team"
+      ],
+      "forChips": [
+        "GitHub integration",
+        "Slack integration",
+        "Code analysis"
+      ],
+      "id": "read-only-github-access-for-claude-tag",
+      "introduces": [
+        "connectors"
+      ],
+      "name": "Read-only GitHub access for Claude Tag",
+      "officialUrl": "https://claude.com/changelog/claude-tag-read-only-github-access",
+      "pitfalls": [
+        "Claude cannot make changes or commits to the repository"
+      ],
+      "plainWords": "Users can now ask Claude questions about GitHub repositories directly within Slack.",
+      "plans": [],
+      "shippedOn": "2026-12-07",
+      "status": "published",
+      "surface": [
+        "slack"
+      ],
+      "tryPrompt": "Based on our current GitHub repository, can you explain the main logic in the authentication module?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Administrators can grant Claude read-only access to GitHub repositories, allowing team members to query codebases and documentation through the Slack interface.",
+      "whoItIsFor": "For people who want to discuss and query their code repositories within Slack."
+    },
+    {
+      "bullets": [
+        "Access financial data directly within your chat",
+        "Easily catch up on your bookkeeping tasks",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "finance",
+        "accounting",
+        "integrations"
+      ],
+      "id": "quickbooks-financial-platform-plugin",
+      "introduces": [
+        "plugins"
+      ],
+      "name": "QuickBooks Financial Platform plugin",
+      "officialUrl": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
+      "pitfalls": [
+        "Requires a compatible QuickBooks account"
+      ],
+      "plainWords": "Connect Claude to your QuickBooks account to manage your financial data.",
+      "plans": [],
+      "shippedOn": "2026-12-07",
+      "status": "draft",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Summarise my recent income and expenses from QuickBooks for the last month.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new plugin that integrates the Intuit QuickBooks Financial Platform with Claude, allowing for direct interaction with your bookkeeping and financial records.",
+      "whoItIsFor": "For people who use QuickBooks to manage their business finances."
+    },
+    {
+      "bullets": [
+        "Easier navigation of chat history",
+        "Cleaner chat panel layout",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "interface update",
+        "developer tools",
+        "New"
+      ],
+      "id": "redesigned-claude-code-for-vs-code",
+      "introduces": [],
+      "name": "Redesigned Claude Code for VS Code",
+      "officialUrl": "https://claude.com/changelog/vs-code-new-look",
+      "pitfalls": [],
+      "plainWords": "The Claude Code extension in VS Code has a refreshed chat panel and session list.",
+      "plans": [],
+      "shippedOn": "2026-12-07",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Explain how to use the new chat panel layout in Claude Code.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A visual update to the Claude Code extension for VS Code, featuring a redesigned interface for the chat panel and a new way to manage your previous sessions.",
+      "whoItIsFor": "For people who use the Claude Code extension within VS Code."
+    },
+    {
+      "bullets": [
+        "Prevents unauthorised file types from being uploaded",
+        "Inspects files before they are stored in the system",
+        "Enhances organisational data control"
+      ],
+      "forChips": [
+        "security",
+        "file management",
+        "governance"
+      ],
+      "id": "inference-hooks-for-file-uploads",
+      "introduces": [],
+      "name": "Inference hooks for file uploads",
+      "officialUrl": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+      "pitfalls": [
+        "Requires an existing inference hook setup to function"
+      ],
+      "plainWords": "Organisations can now automatically block specific files from being uploaded to Claude.",
+      "plans": [],
+      "shippedOn": "2026-12-04",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Not applicable for this technical infrastructure feature.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A security feature for inference hooks that allows an organisation's endpoint to inspect and deny certain file uploads in the chat interface before they are stored.",
+      "whoItIsFor": "For people who need to enforce data security and file upload policies within their organisation."
+    },
+    {
+      "bullets": [
+        "Automate repetitive tasks in desktop software",
+        "Directly interact with user interfaces",
+        "Streamline workflows between different apps"
+      ],
+      "forChips": [
+        "automation",
+        "desktop apps",
+        "productivity"
+      ],
+      "id": "computer-use-in-claude-code",
+      "introduces": [
+        "computer-use"
+      ],
+      "name": "Computer use in Claude Code",
+      "officialUrl": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise",
+      "pitfalls": [
+        "Requires manual approval for application access",
+        "May behave unexpectedly in complex interfaces"
+      ],
+      "plainWords": "Claude can now interact with desktop applications by clicking and typing on your behalf.",
+      "plans": [],
+      "shippedOn": "2026-12-04",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Open my text editor and create a new file named notes.txt with a summary of our last conversation.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new capability within Claude Code that allows the model to control a computer interface to perform actions in approved desktop software.",
+      "whoItIsFor": "For people who want Claude to automate tasks across various desktop applications."
+    },
+    {
+      "bullets": [
+        "Automate session cleanup after inactivity",
+        "Delete specific sessions via API",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "data management",
+        "compliance",
+        "New"
+      ],
+      "id": "claude-tag-session-deletion",
+      "introduces": [],
+      "name": "Claude Tag session deletion",
+      "officialUrl": "https://claude.com/changelog/delete-claude-tag-sessions",
+      "pitfalls": [
+        "Automatic deletion requires careful configuration of inactivity periods"
+      ],
+      "plainWords": "Enterprise users can now manage and delete Tag sessions automatically or manually.",
+      "plans": [],
+      "shippedOn": "2026-12-04",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "Not applicable for this administrative feature.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new management feature for enterprise organisations that allows for the deletion of Tag sessions either individually via an API or automatically after a specific period of inactivity.",
+      "whoItIsFor": "For people who need to manage data retention and compliance within enterprise organisations."
+    },
+    {
+      "bullets": [
+        "Automate resource management",
+        "Manage infrastructure as code",
+        "Standardise platform setups"
+      ],
+      "forChips": [
+        "infrastructure",
+        "automation",
+        "devops"
+      ],
+      "id": "terraform-provider-for-claude-platform",
+      "introduces": [],
+      "name": "Terraform provider for Claude Platform",
+      "officialUrl": "https://claude.com/changelog/manage-claude-platform-with-terraform",
+      "pitfalls": [
+        "Requires existing Terraform knowledge"
+      ],
+      "plainWords": "Manage your Claude Platform resources using infrastructure as code.",
+      "plans": [],
+      "shippedOn": "2026-12-03",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "Not applicable for this infrastructure tool.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new Terraform provider that allows developers to automate the setup and management of Claude Platform resources through code.",
+      "whoItIsFor": "For people who use Terraform to manage cloud infrastructure and platform resources."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "add-connectors-from-your-terminal",
+      "introduces": [],
+      "name": "Add connectors from your terminal",
+      "officialUrl": "https://claude.com/changelog/add-connectors-from-your-terminal",
+      "pitfalls": [],
+      "plainWords": "Add connectors from your terminal",
+      "plans": [],
+      "shippedOn": "2026-12-03",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "Restrict mobile access to improve data security",
+        "Control how your team interacts with Claude on the go",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "Admin tools",
+        "Security",
+        "New"
+      ],
+      "id": "mobile-app-access-control",
+      "introduces": [],
+      "name": "Mobile app access control",
+      "officialUrl": "https://claude.com/changelog/control-claude-mobile-access",
+      "pitfalls": [
+        "Only available to owners on specific plan types"
+      ],
+      "plainWords": "Administrators can now restrict or block mobile app access for their organisation.",
+      "plans": [],
+      "shippedOn": "2026-12-02",
+      "status": "published",
+      "surface": [
+        "mobile"
+      ],
+      "tryPrompt": "Not applicable for this administrative feature.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A security feature for Team and Enterprise plan owners that allows them to manage whether members can access Claude through mobile applications.",
+      "whoItIsFor": "For people who need to manage organisational security and device access."
+    },
+    {
+      "bullets": [
+        "Prevents unauthorised access to sensitive files",
+        "Aligns Claude with existing Microsoft security policies",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "data security",
+        "compliance",
+        "New"
+      ],
+      "id": "sensitivity-label-blocking",
+      "introduces": [
+        "connectors"
+      ],
+      "name": "Sensitivity label blocking",
+      "officialUrl": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
+      "pitfalls": [
+        "Functionality operates on a best-effort basis"
+      ],
+      "plainWords": "Claude respects your organisation's Microsoft Purview sensitivity labels to prevent reading restricted content.",
+      "plans": [],
+      "shippedOn": "2026-12-02",
+      "status": "published",
+      "surface": [
+        "word"
+      ],
+      "tryPrompt": "Please summarise the contents of the attached spreadsheet.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A security feature that prevents Claude from accessing or reading files and emails marked with specific Microsoft Purview sensitivity labels via the Microsoft 365 connector or integrated office applications.",
+      "whoItIsFor": "For people working in organisations that use Microsoft Purview to manage data sensitivity."
+    },
+    {
+      "bullets": [
+        "Access scientific capabilities without switching apps",
+        "Unified workflow for research and analysis",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "scientific reasoning",
+        "integrated features",
+        "New"
+      ],
+      "id": "claude-science-integration",
+      "introduces": [],
+      "name": "Claude Science integration",
+      "officialUrl": "https://claude.com/changelog/claude-science-moving-into-claude",
+      "pitfalls": [],
+      "plainWords": "Scientific reasoning capabilities are now available directly within the main Claude interface.",
+      "plans": [],
+      "shippedOn": "2026-12-02",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Explain the chemical properties of graphene and its potential applications in semiconductor technology.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "The specialised scientific reasoning features previously found in the standalone Claude Science app are being integrated into the standard Claude web and desktop applications.",
+      "whoItIsFor": "For people who need advanced scientific reasoning and analysis within their regular Claude workflow."
+    },
+    {
+      "bullets": [
+        "Keeps inputs and outputs within your own data centre",
+        "Provides greater control over data residency",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "enterprise",
+        "on-premises",
+        "data privacy"
+      ],
+      "id": "claude-via-aws-ai-factories",
+      "introduces": [],
+      "name": "Claude via AWS AI Factories",
+      "officialUrl": "https://claude.com/changelog/claude-via-aws-ai-factories",
+      "pitfalls": [],
+      "plainWords": "Run Claude within your own data centre for enhanced data privacy.",
+      "plans": [],
+      "shippedOn": "2026-12-02",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "Not applicable for this deployment method.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An enterprise deployment option that allows organisations to run Claude on their own premises using AWS AI Factories, ensuring all data remains within their controlled environment.",
+      "whoItIsFor": "For people who need to use Claude while keeping all data and processing on-premises."
+    },
+    {
+      "bullets": [
+        "Easily share content with people outside your organisation",
+        "Allow collaborators to save copies of shared documents",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "collaboration",
+        "document sharing",
+        "New"
+      ],
+      "id": "claude-docs-export",
+      "introduces": [
+        "artifacts"
+      ],
+      "name": "Claude Docs Export",
+      "officialUrl": "https://claude.com/changelog/docs-export-any-access",
+      "pitfalls": [],
+      "plainWords": "People you share Claude Docs with can now download and export them.",
+      "plans": [],
+      "shippedOn": "2026-12-02",
+      "status": "published",
+      "surface": [
+        "cowork"
+      ],
+      "tryPrompt": "Create a detailed project proposal document and share it with a teammate to test the export feature.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A new capability that allows collaborators and external users to export most Claude Docs shared with them, regardless of their access level.",
+      "whoItIsFor": "For people who share documents and research with colleagues or external partners."
+    },
+    {
+      "bullets": [
+        "Faster file saving to Microsoft services",
+        "Reduced time spent waiting for content to be typed out",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "Cloud storage",
+        "File saving",
+        "Efficiency"
+      ],
+      "id": "faster-sharepoint-and-onedrive-saving",
+      "introduces": [
+        "connectors"
+      ],
+      "name": "Faster SharePoint and OneDrive saving",
+      "officialUrl": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster",
+      "pitfalls": [],
+      "plainWords": "Claude saves files to SharePoint and OneDrive more quickly by uploading content directly.",
+      "plans": [],
+      "shippedOn": "2026-12-02",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Save this summary of our meeting notes to my OneDrive.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Instead of typing out file contents, the Claude app now provides the data directly to SharePoint and OneDrive, which significantly reduces the time taken to complete a save operation.",
+      "whoItIsFor": "For people who frequently save documents and files directly to Microsoft cloud storage."
+    },
+    {
+      "bullets": [
+        "Access design tools in one place",
+        "Unified workflow within Claude",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "design",
+        "integration",
+        "New"
+      ],
+      "id": "integrated-claude-design-2",
+      "introduces": [],
+      "name": "Integrated Claude Design",
+      "officialUrl": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+      "pitfalls": [
+        "Existing projects from the standalone site must be moved manually"
+      ],
+      "plainWords": "Design tools are now built directly into the main Claude interface.",
+      "plans": [],
+      "shippedOn": "2026-12-01",
+      "status": "draft",
+      "surface": [
+        "design"
+      ],
+      "tryPrompt": "Create a visual layout for a new landing page.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "The standalone Claude Design site has been integrated into the primary Claude platform, allowing users to access design capabilities within their existing workspace.",
+      "whoItIsFor": "For people who want to use design features without switching between different websites."
+    },
+    {
+      "bullets": [
+        "Streamlined agent deployment",
+        "Integration with Bedrock infrastructure",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "cloud integration",
+        "agentic workflows",
+        "New"
+      ],
+      "id": "claude-managed-agents-for-amazon-bedrock",
+      "introduces": [],
+      "name": "Claude Managed Agents for Amazon Bedrock",
+      "officialUrl": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
+      "pitfalls": [
+        "Requires an Amazon Bedrock account and supported region"
+      ],
+      "plainWords": "Run Claude as a managed agent through the Amazon Bedrock platform.",
+      "plans": [],
+      "shippedOn": "2026-12-01",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "I cannot provide a direct prompt for this service as it is a platform integration, but you can configure an agent in your Bedrock console to perform specific tasks.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A service that allows users to deploy Claude as a managed agent within the Amazon Bedrock environment, facilitating automated task execution.",
+      "whoItIsFor": "For people who use Amazon Bedrock to build and deploy AI applications."
+    },
+    {
+      "bullets": [
+        "Quick access to AI from your wrist",
+        "Convenient interaction on the go",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "mobile",
+        "wearables",
+        "New"
+      ],
+      "id": "claude-for-apple-watch",
+      "introduces": [],
+      "name": "Claude for Apple Watch",
+      "officialUrl": "https://claude.com/changelog/claude-comes-to-apple-watch",
+      "pitfalls": [],
+      "plainWords": "You can now access Claude directly from your Apple Watch.",
+      "plans": [],
+      "shippedOn": "2026-12-01",
+      "status": "published",
+      "surface": [
+        "mobile"
+      ],
+      "tryPrompt": "Give me a quick summary of how to stay productive while travelling.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A dedicated interface that allows you to interact with Claude using your smartwatch.",
+      "whoItIsFor": "For people who want to use Claude while on the move without reaching for a phone."
+    },
+    {
+      "bullets": [
+        "Eliminates repetitive sign-in screens",
+        "Speeds up app integration for teams",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "productivity",
+        "integration",
+        "New"
+      ],
+      "id": "claude-auto-connect",
+      "introduces": [
+        "connectors"
+      ],
+      "name": "Claude auto-connect",
+      "officialUrl": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
+      "pitfalls": [
+        "Requires administrator activation to function"
+      ],
+      "plainWords": "Automatically link your Claude account to supported apps without needing to sign in manually.",
+      "plans": [],
+      "shippedOn": "2026-12-01",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "I cannot provide a prompt for this feature as it is an administrative connectivity setting rather than a conversational capability.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An administrative setting that allows team members to connect their Claude accounts to compatible applications instantly upon first use, bypassing manual sign-in screens.",
+      "whoItIsFor": "For people who want to streamline their workflow by reducing manual authentication steps."
+    },
+    {
+      "bullets": [
+        "Restrict access to approved GitHub organisations",
+        "Prevent unauthorised personal account linking",
+        "Enhance organisational security controls"
+      ],
+      "forChips": [
+        "administration",
+        "security",
+        "github"
+      ],
+      "id": "github-account-linking-restrictions",
+      "introduces": [],
+      "name": "GitHub account linking restrictions",
+      "officialUrl": "https://claude.com/changelog/github-org-link-limits",
+      "pitfalls": [
+        "Owners must manually manage the list of allowed accounts"
+      ],
+      "plainWords": "Administrators can now control which GitHub accounts connect to their Claude organisation.",
+      "plans": [],
+      "shippedOn": "2026-12-01",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Not applicable for this administrative feature.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Team and Enterprise Owners can specify which GitHub organisations and personal accounts are permitted to be linked to their Claude organisation within Claude Code on the web.",
+      "whoItIsFor": "For people who manage Claude Team or Enterprise organisations and need to control data access."
+    },
+    {
+      "bullets": [
+        "Centralised hub for discovering new tools",
+        "Easy management of active plugins",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "Team plans",
+        "Plugin management",
+        "New"
+      ],
+      "id": "plugins-management-for-team-plans",
+      "introduces": [
+        "plugins"
+      ],
+      "name": "Plugins management for Team plans",
+      "officialUrl": "https://claude.com/changelog/plugins-page-reaches-team-enterprise",
+      "pitfalls": [],
+      "plainWords": "Team plan users can now access a central page to find and manage plugins.",
+      "plans": [],
+      "shippedOn": "2026-11-30",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Show me the available plugins I can add to my account.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A dedicated interface that allows users on Team plans to discover, install, and organise various plugins to extend Claude's functionality.",
+      "whoItIsFor": "For people using Claude on a Team plan who want to customise their workspace."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "claude-sonnet-4-5-is-now-retired",
+      "introduces": [],
+      "name": "Claude Sonnet 4.5 is now retired",
+      "officialUrl": "https://claude.com/changelog/claude-sonnet-4-5-retired",
+      "pitfalls": [],
+      "plainWords": "Claude Sonnet 4.5 is now retired",
+      "plans": [],
+      "shippedOn": "2026-11-30",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "Keep related chats and files in one place",
+        "Maintain context across multiple threads",
+        "Streamline complex, multi-step projects"
+      ],
+      "forChips": [
+        "organisation",
+        "collaboration",
+        "workflow"
+      ],
+      "id": "projects",
+      "introduces": [
+        "projects"
+      ],
+      "name": "Projects",
+      "officialUrl": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
+      "pitfalls": [
+        "Requires careful file management to keep context relevant"
+      ],
+      "plainWords": "Organise related chats and documents into dedicated workspaces.",
+      "plans": [],
+      "shippedOn": "2026-11-30",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "I am starting a new project to plan a marketing campaign. I will upload our brand guidelines and target audience data. Please help me draft a content calendar based on these files.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A feature that allows you to group related conversations and files together, enabling Claude to maintain context across multiple threads within a single project.",
+      "whoItIsFor": "For people who want to manage complex tasks or long-term workflows in organised spaces."
+    },
+    {
+      "bullets": [
+        "Supports cyber defence tasks",
+        "Operates within AWS GovCloud",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "security",
+        "government",
+        "cyber defence"
+      ],
+      "id": "claude-mythos-5-2-in-aws-govcloud",
+      "introduces": [],
+      "name": "Claude Mythos 5.2 in AWS GovCloud",
+      "officialUrl": "https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud",
+      "pitfalls": [],
+      "plainWords": "Claude Mythos 5.2 is now accessible to US public sector security teams via Amazon Bedrock.",
+      "plans": [],
+      "shippedOn": "2026-11-30",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "Not applicable for this specialised security model.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A specialised version of Claude designed for cyber defence, now available within the AWS GovCloud (US) environment for enhanced security and compliance.",
+      "whoItIsFor": "For people working in US public sector security and cyber defence."
+    },
+    {
+      "bullets": [
+        "Edit content without leaving the preview",
+        "Faster refinement of code and documents",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "iterative design",
+        "workflow speed",
+        "New"
+      ],
+      "id": "in-artifact-prompting",
+      "introduces": [
+        "artifacts"
+      ],
+      "name": "In-artifact prompting",
+      "officialUrl": "https://claude.com/changelog/ask-claude-inside-artifacts-beta",
+      "pitfalls": [
+        "May require switching focus between the chat and the artifact"
+      ],
+      "plainWords": "Request updates to your artifacts directly from within the artifact view.",
+      "plans": [],
+      "shippedOn": "2026-11-30",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Update the styling of this artifact to use a dark theme and more modern fonts.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A way to interact with Claude while viewing an artifact, allowing you to ask for specific modifications or refinements without switching back to the main chat interface.",
+      "whoItIsFor": "For people who want to iterate on code, documents, or visuals more efficiently."
+    },
+    {
+      "bullets": [
+        "Run local commands from cloud sessions",
+        "Streamline development workflows",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "developer tools",
+        "command line",
+        "New"
+      ],
+      "id": "local-tools-for-claude-code-cloud",
+      "introduces": [
+        "mcp-local"
+      ],
+      "name": "Local tools for Claude Code cloud sessions",
+      "officialUrl": "https://claude.com/changelog/local-folders-in-cloud-sessions",
+      "pitfalls": [
+        "Requires careful permission management to ensure security"
+      ],
+      "plainWords": "Claude Code can now run commands directly on your computer during cloud sessions.",
+      "plans": [],
+      "shippedOn": "2026-11-30",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Run a command to list the files in my current directory and tell me which ones are Python files.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "This update allows Claude Code cloud sessions to execute local commands on your machine, enabling more direct interaction with your local development environment.",
+      "whoItIsFor": "For people who use Claude Code and need to run local commands during cloud sessions."
+    },
+    {
+      "bullets": [
+        "Ensures reviews align with team standards",
+        "Reduces manual oversight of coding style",
+        "Automates adherence to repository guidelines"
+      ],
+      "forChips": [
+        "code review",
+        "developer tools",
+        "automation"
+      ],
+      "id": "customised-code-reviews-in-claude-code",
+      "introduces": [],
+      "name": "Customised code reviews in Claude Code",
+      "officialUrl": "https://claude.com/changelog/code-review-follows-review-md",
+      "pitfalls": [
+        "Requires a correctly formatted REVIEW.md file to work effectively"
+      ],
+      "plainWords": "Claude Code now follows your team's specific review guidelines found in a REVIEW.md file.",
+      "plans": [],
+      "shippedOn": "2026-11-30",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "Review my recent changes following the instructions in the REVIEW.md file.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Claude Code automatically detects and adheres to the coding standards and review instructions defined in a REVIEW.md file located in your repository's root directory.",
+      "whoItIsFor": "For people who want to automate consistent code reviews based on team standards."
     }
   ],
   "lighthouse": {
