@@ -11,8 +11,8 @@
 sources:
 - id: support-release-notes
   name: Claude release notes
-  url: https://support.claude.com/en/articles/12138966-release-notes
-  parser: support-release-notes
+  url: https://claude.com/changelog
+  parser: claude-changelog
   kind: release-notes
 - id: claude-dev
   name: claude.dev blog
