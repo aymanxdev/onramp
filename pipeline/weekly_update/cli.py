@@ -31,7 +31,7 @@ from .sources import Source, fetch, fetch_source, load_sources
 
 REPO = Path(__file__).resolve().parents[2]
 DEFAULT_BUNDLE = REPO / "scripts" / "weekly-update" / "dist" / "draft.mjs"
-MODEL_CALL_CAP = 20
+MODEL_CALL_CAP = 120  # must match scripts/weekly-update/draft-entries.ts
 DRAFT_TIMEOUT_SECONDS = 20 * 60
 
 
