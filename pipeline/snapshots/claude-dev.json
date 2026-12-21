@@ -2,6 +2,11 @@
  "source": "claude-dev",
  "items": [
   {
+   "key": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "date": "2026-12-16",
+   "title": "Rethinking Claude Code best practices"
+  },
+  {
    "key": "https://claude.dev/blog/unhobbling-agent-harnesses/",
    "date": "2026-12-08",
    "title": "Unhobbling agent harnesses"

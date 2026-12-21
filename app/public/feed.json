@@ -3,6 +3,83 @@
   "home_page_url": "https://onramp.example/new",
   "items": [
     {
+      "content_text": "Claude can now view images provided by tools through the Model Context Protocol.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "id": "mcp-image-support",
+      "title": "MCP Image Support",
+      "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api"
+    },
+    {
+      "content_text": "A secure way to connect Claude Code to your internal tools and APIs.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "id": "self-hosted-agent-proxy-for-claude-code",
+      "title": "Self-hosted Agent Proxy for Claude Code",
+      "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code"
+    },
+    {
+      "content_text": "Claude can now remember your login details to sign into websites automatically during browser tasks.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "id": "saved-logins-for-browser-tasks",
+      "title": "Saved logins for browser tasks",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+    },
+    {
+      "content_text": "Enter sensitive credentials like PINs and API keys through a dedicated secure form.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "id": "secure-pin-and-api-key-entry",
+      "title": "Secure PIN and API key entry",
+      "url": "https://claude.com/changelog/secure-form-pins-and-api-keys"
+    },
+    {
+      "content_text": "Claude can now identify and enter two-step verification codes during browser tasks.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "id": "verification-code-detection",
+      "title": "Verification code detection",
+      "url": "https://claude.com/changelog/claude-finds-verification-codes"
+    },
+    {
+      "content_text": "Organise your projects and chats using custom labels to track usage and spending.",
+      "date_published": "2026-12-18T00:00:00Z",
+      "id": "project-tags",
+      "title": "Project tags",
+      "url": "https://claude.com/changelog/project-tags-is-now-generally-available"
+    },
+    {
+      "content_text": "Create and collaborate on interactive spreadsheets directly within your chat.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "id": "claude-sheets",
+      "title": "Claude Sheets",
+      "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+    },
+    {
+      "content_text": "A shared digital space for teams to brainstorm and collaborate with Claude.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "id": "claude-whiteboards",
+      "title": "Claude Whiteboards",
+      "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available"
+    },
+    {
+      "content_text": "Admins can chat with Claude to understand how their organisation uses the tool.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "id": "smart-reports-mcp",
+      "title": "Smart Reports MCP",
+      "url": "https://claude.com/changelog/smart-reports-mcp"
+    },
+    {
+      "content_text": "Claude can now translate spoken conversations out loud in real time.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "id": "live-voice-translation",
+      "title": "Live voice translation",
+      "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations"
+    },
+    {
+      "content_text": "Organisation owners can now track how Claude is being used and estimate costs.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "id": "usage-and-spend-monitoring",
+      "title": "Usage and spend monitoring",
+      "url": "https://claude.com/changelog/government-usage-and-spend-views"
+    },
+    {
       "content_text": "Get a summary of your interactions and progress with Claude over the past month.",
       "date_published": "2026-11-24T00:00:00Z",
       "id": "monthly-recap",

@@ -2,6 +2,31 @@
  "source": "anthropic-news",
  "items": [
   {
+   "key": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": "2026-12-18",
+   "title": "Expanding our safeguards on AI research"
+  },
+  {
+   "key": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-17",
+   "title": "Introducing Claude Conjectures"
+  },
+  {
+   "key": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "date": "2026-12-16",
+   "title": "Advancing the Model Hardware Standard with Arm"
+  },
+  {
+   "key": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "date": "2026-12-15",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies"
+  },
+  {
+   "key": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "date": "2026-12-15",
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
+  },
+  {
    "key": "https://www.anthropic.com/news/risk-report-updates",
    "date": "2026-12-10",
    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
