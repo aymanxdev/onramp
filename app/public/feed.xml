@@ -173,13 +173,6 @@
       <description>Create a personal profile and username for your Claude account.</description>
     </item>
     <item>
-      <title>Salesforce integration</title>
-      <link>https://claude.com/changelog/salesforce-in-claude-is-generally-available</link>
-      <guid isPermaLink="false">salesforce-integration</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Connect Claude to your Salesforce data to manage business tasks directly in chat.</description>
-    </item>
-    <item>
       <title>SSH sessions in Claude Desktop</title>
       <link>https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available</link>
       <guid isPermaLink="false">ssh-sessions-in-claude-desktop</guid>
@@ -255,13 +248,6 @@
       <guid isPermaLink="false">vs-code-terminal-integration</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>Ask Claude questions about your VS Code terminal output directly.</description>
-    </item>
-    <item>
-      <title>Claude Code session persistence and admin controls</title>
-      <link>https://claude.com/changelog/also-shipped-december-7-2026</link>
-      <guid isPermaLink="false">claude-code-session-persistence-and</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Developers can resume previous coding sessions and admins gain better management tools.</description>
     </item>
     <item>
       <title>Microsoft 365 file access</title>
@@ -425,13 +411,6 @@
       <description>Users can now ask Claude questions about GitHub repositories directly within Slack.</description>
     </item>
     <item>
-      <title>QuickBooks Financial Platform plugin</title>
-      <link>https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude</link>
-      <guid isPermaLink="false">quickbooks-financial-platform-plugin</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Connect Claude to your QuickBooks account to manage your financial data.</description>
-    </item>
-    <item>
       <title>Redesigned Claude Code for VS Code</title>
       <link>https://claude.com/changelog/vs-code-new-look</link>
       <guid isPermaLink="false">redesigned-claude-code-for-vs-code</guid>
@@ -500,13 +479,6 @@
       <guid isPermaLink="false">faster-sharepoint-and-onedrive-saving</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <description>Claude saves files to SharePoint and OneDrive more quickly by uploading content directly.</description>
-    </item>
-    <item>
-      <title>Integrated Claude Design</title>
-      <link>https://claude.com/changelog/claude-design-has-moved-into-claude</link>
-      <guid isPermaLink="false">integrated-claude-design-2</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Design tools are now built directly into the main Claude interface.</description>
     </item>
     <item>
       <title>Claude for Apple Watch</title>

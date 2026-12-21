@@ -171,13 +171,6 @@
       "url": "https://claude.com/changelog/claude-profiles-on-max-plans"
     },
     {
-      "content_text": "Connect Claude to your Salesforce data to manage business tasks directly in chat.",
-      "date_published": "2026-12-15T00:00:00Z",
-      "id": "salesforce-integration",
-      "title": "Salesforce integration",
-      "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available"
-    },
-    {
       "content_text": "You can now run Claude Code on remote machines via SSH.",
       "date_published": "2026-12-15T00:00:00Z",
       "id": "ssh-sessions-in-claude-desktop",
@@ -253,13 +246,6 @@
       "id": "vs-code-terminal-integration",
       "title": "VS Code terminal integration",
       "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
-    },
-    {
-      "content_text": "Developers can resume previous coding sessions and admins gain better management tools.",
-      "date_published": "2026-12-12T00:00:00Z",
-      "id": "claude-code-session-persistence-and",
-      "title": "Claude Code session persistence and admin controls",
-      "url": "https://claude.com/changelog/also-shipped-december-7-2026"
     },
     {
       "content_text": "Claude can now request entire Microsoft 365 files instead of just the text content.",
@@ -423,13 +409,6 @@
       "url": "https://claude.com/changelog/claude-tag-read-only-github-access"
     },
     {
-      "content_text": "Connect Claude to your QuickBooks account to manage your financial data.",
-      "date_published": "2026-12-07T00:00:00Z",
-      "id": "quickbooks-financial-platform-plugin",
-      "title": "QuickBooks Financial Platform plugin",
-      "url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude"
-    },
-    {
       "content_text": "The Claude Code extension in VS Code has a refreshed chat panel and session list.",
       "date_published": "2026-12-07T00:00:00Z",
       "id": "redesigned-claude-code-for-vs-code",
@@ -498,13 +477,6 @@
       "id": "faster-sharepoint-and-onedrive-saving",
       "title": "Faster SharePoint and OneDrive saving",
       "url": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster"
-    },
-    {
-      "content_text": "Design tools are now built directly into the main Claude interface.",
-      "date_published": "2026-12-01T00:00:00Z",
-      "id": "integrated-claude-design-2",
-      "title": "Integrated Claude Design",
-      "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
     },
     {
       "content_text": "You can now access Claude directly from your Apple Watch.",

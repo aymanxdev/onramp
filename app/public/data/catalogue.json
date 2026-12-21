@@ -3169,7 +3169,7 @@
       "plainWords": "Connect Claude to your Salesforce data to manage business tasks directly in chat.",
       "plans": [],
       "shippedOn": "2026-12-15",
-      "status": "published",
+      "status": "draft",
       "surface": [
         "chat"
       ],
@@ -3540,7 +3540,7 @@
       "plainWords": "Developers can resume previous coding sessions and admins gain better management tools.",
       "plans": [],
       "shippedOn": "2026-12-12",
-      "status": "published",
+      "status": "draft",
       "surface": [
         "code"
       ],
@@ -4575,7 +4575,7 @@
       "plainWords": "Connect Claude to your QuickBooks account to manage your financial data.",
       "plans": [],
       "shippedOn": "2026-12-07",
-      "status": "published",
+      "status": "draft",
       "surface": [
         "chat"
       ],
@@ -4971,7 +4971,7 @@
       "plainWords": "Design tools are now built directly into the main Claude interface.",
       "plans": [],
       "shippedOn": "2026-12-01",
-      "status": "published",
+      "status": "draft",
       "surface": [
         "design"
       ],

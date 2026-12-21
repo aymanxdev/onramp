@@ -5395,7 +5395,7 @@ features:
     team.
   pitfalls:
   - Requires specific enterprise or team plan access
-  status: published
+  status: draft
   introduces:
   - connectors
   - skills
@@ -5747,7 +5747,7 @@ features:
   tryPrompt: I am working on a complex refactoring task in Claude Code. Can you help me pick up from my
     last session?
   pitfalls: []
-  status: published
+  status: draft
   introduces: []
   weight: 5
 # OWNER: stub with no drafted wording. Write it from the official page, then set status to published
@@ -6714,7 +6714,7 @@ features:
   tryPrompt: Summarise my recent income and expenses from QuickBooks for the last month.
   pitfalls:
   - Requires a compatible QuickBooks account
-  status: published
+  status: draft
   introduces:
   - plugins
   weight: 5
@@ -7086,7 +7086,7 @@ features:
   tryPrompt: Create a visual layout for a new landing page.
   pitfalls:
   - Existing projects from the standalone site must be moved manually
-  status: published
+  status: draft
   introduces: []
   weight: 5
 # OWNER: confirm availability on the official page
