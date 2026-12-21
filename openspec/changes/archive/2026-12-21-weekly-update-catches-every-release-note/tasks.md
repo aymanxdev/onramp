@@ -10,4 +10,4 @@
 ## 3. Checks and backfill
 
 - [x] 3.1 Run the weekly_update tests, validate tests, unit tests, catalogue validation, no-dashes and `openspec validate --strict`.
-- [ ] 3.2 After merge, run the weekly job once and review its pull request.
+- [x] 3.2 After merge, run the weekly job once and review its pull request.
