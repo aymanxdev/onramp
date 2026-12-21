@@ -5226,14 +5226,14 @@
     },
     {
       "bullets": [
-        "Keep related chats and files in one place",
-        "Maintain context across multiple threads",
-        "Streamline complex, multi-step projects"
+        "Set the project instructions once and every thread starts with them.",
+        "Works on web, desktop and mobile, and your existing projects stay.",
+        "An owner turns it on in Organization settings, and it runs on Claude Code cloud sessions."
       ],
       "forChips": [
-        "organisation",
-        "collaboration",
-        "workflow"
+        "Team and Enterprise",
+        "Parallel threads",
+        "Beta"
       ],
       "id": "projects",
       "introduces": [
@@ -5242,20 +5242,23 @@
       "name": "Projects",
       "officialUrl": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
       "pitfalls": [
-        "Requires careful file management to keep context relevant"
+        "It needs Chat and Cowork unified and Claude Code cloud sessions turned on for your organisation.",
+        "Not available to some organisations, such as those using zero data retention or a third-party cloud."
       ],
-      "plainWords": "Organise related chats and documents into dedicated workspaces.",
+      "plainWords": "Give Claude a set of related jobs in one conversation and it splits them into threads that run at the same time.",
       "plans": [],
       "shippedOn": "2026-11-30",
       "status": "published",
       "surface": [
-        "chat"
+        "chat",
+        "cowork",
+        "code"
       ],
-      "tryPrompt": "I am starting a new project to plan a marketing campaign. I will upload our brand guidelines and target audience data. Please help me draft a content calendar based on these files.",
-      "verifiedOn": "2026-12-21",
+      "tryPrompt": "Here are three things for the product launch, research competitors, draft the announcement and build the pricing table. Work on them in parallel and tell me what you need from me.",
+      "verifiedOn": "2026-12-22",
       "weight": 5,
-      "whatItIs": "A feature that allows you to group related conversations and files together, enabling Claude to maintain context across multiple threads within a single project.",
-      "whoItIsFor": "For people who want to manage complex tasks or long-term workflows in organised spaces."
+      "whatItIs": "The new Projects. Claude breaks related work into separate threads, runs them in parallel, and tells you which ones need your input. Instructions you set for the project apply to every thread.",
+      "whoItIsFor": "For Team and Enterprise members juggling several related pieces of work at once."
     },
     {
       "bullets": [
@@ -5926,7 +5929,7 @@
       "name": "Design",
       "needs": "Nothing, the free plan works",
       "officialUrl": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
-      "openUrl": "https://claude.ai/design",
+      "openUrl": "https://claude.ai",
       "plans": [
         "free",
         "pro",
@@ -6085,7 +6088,7 @@
       "group": "Everyday work",
       "id": "mobile",
       "name": "Mobile",
-      "needs": "The Cowork mobile app",
+      "needs": "The Claude mobile app on a paid plan",
       "officialUrl": "https://support.claude.com/en/articles/15520349",
       "openUrl": "https://support.claude.com/en/articles/15520349",
       "plans": [
@@ -6098,7 +6101,7 @@
         "ios",
         "android"
       ],
-      "summary": "The Cowork mobile app: start a long job from your phone with a couple of taps and come back to the result later.",
+      "summary": "Cowork in the Claude mobile app: start a long job from your phone with a couple of taps and come back to the result later.",
       "tint": "cowork",
       "unlocks": "Jobs started away from a desk"
     },
@@ -6187,9 +6190,9 @@
       ],
       "setup": [
         {
-          "href": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
-          "note": "support.claude.com, getting started with Cowork",
-          "text": "Open Cowork in the sidebar"
+          "href": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+          "note": "support.claude.com, Cowork and chat are one Claude",
+          "text": "Describe the task in the message box (pick Cowork if you see it)"
         },
         {
           "href": "https://claude.com/connectors",
@@ -6277,9 +6280,9 @@
       ],
       "setup": [
         {
-          "href": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
-          "note": "support.claude.com, getting started with Cowork",
-          "text": "Open Cowork in the sidebar"
+          "href": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+          "note": "support.claude.com, Cowork and chat are one Claude",
+          "text": "Describe the task in the message box (pick Cowork if you see it)"
         },
         {
           "href": "https://claude.com/connectors",
@@ -6367,9 +6370,9 @@
       ],
       "setup": [
         {
-          "href": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
-          "note": "support.claude.com, getting started with Cowork",
-          "text": "Open Cowork in the sidebar"
+          "href": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+          "note": "support.claude.com, Cowork and chat are one Claude",
+          "text": "Describe the task in the message box (pick Cowork if you see it)"
         },
         {
           "href": "https://claude.com/connectors",
@@ -6449,9 +6452,9 @@
       ],
       "setup": [
         {
-          "href": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
-          "note": "support.claude.com, getting started with Cowork",
-          "text": "Open Cowork in the sidebar"
+          "href": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+          "note": "support.claude.com, Cowork and chat are one Claude",
+          "text": "Describe the task in the message box (pick Cowork if you see it)"
         },
         {
           "note": "a local folder or a connected drive both work",
@@ -6531,9 +6534,9 @@
       ],
       "setup": [
         {
-          "href": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
-          "note": "support.claude.com, getting started with Cowork",
-          "text": "Open Cowork in the sidebar"
+          "href": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+          "note": "support.claude.com, Cowork and chat are one Claude",
+          "text": "Describe the task in the message box (pick Cowork if you see it)"
         },
         {
           "href": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork",
@@ -6865,9 +6868,9 @@
       ],
       "setup": [
         {
-          "href": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
-          "note": "support.claude.com, getting started with Cowork",
-          "text": "Open Cowork in the sidebar"
+          "href": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+          "note": "support.claude.com, Cowork and chat are one Claude",
+          "text": "Describe the task in the message box (pick Cowork if you see it)"
         },
         {
           "note": "a handful of URLs is enough to start",
@@ -7701,7 +7704,7 @@
         {
           "href": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
           "note": "support.claude.com, get started with Claude Design",
-          "text": "Open Claude Design"
+          "text": "Ask for a design in the message box, or pick a Design template in Artifacts"
         },
         {
           "note": "hero, features, footer is a good starting brief",
@@ -7785,7 +7788,7 @@
         {
           "href": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
           "note": "support.claude.com, get started with Claude Design",
-          "text": "Open Claude Design"
+          "text": "Ask for a design in the message box, or pick a Design template in Artifacts"
         },
         {
           "href": "https://claude.com/connectors",
@@ -7867,7 +7870,7 @@
         {
           "href": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
           "note": "support.claude.com, get started with Claude Design",
-          "text": "Open Claude Design"
+          "text": "Ask for a design in the message box, or pick a Design template in Artifacts"
         },
         {
           "note": "summary, form, confirmation, and any errors",
@@ -7950,7 +7953,7 @@
         {
           "href": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
           "note": "support.claude.com, get started with Claude Design",
-          "text": "Open Claude Design"
+          "text": "Ask for a design in the message box, or pick a Design template in Artifacts"
         },
         {
           "href": "https://claude.com/connectors",
@@ -8692,9 +8695,9 @@
       ],
       "setup": [
         {
-          "href": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
-          "note": "support.claude.com, getting started with Cowork",
-          "text": "Open Cowork in the sidebar"
+          "href": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+          "note": "support.claude.com, Cowork and chat are one Claude",
+          "text": "Describe the task in the message box (pick Cowork if you see it)"
         },
         {
           "note": "a local folder or a connected drive both work",
@@ -9344,9 +9347,9 @@
       ],
       "setup": [
         {
-          "href": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
-          "note": "support.claude.com, getting started with Cowork",
-          "text": "Open Cowork in the sidebar"
+          "href": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+          "note": "support.claude.com, Cowork and chat are one Claude",
+          "text": "Describe the task in the message box (pick Cowork if you see it)"
         },
         {
           "href": "https://claude.com/connectors",
@@ -10092,7 +10095,7 @@
         {
           "href": "https://support.claude.com/en/articles/15520349",
           "note": "support.claude.com, Cowork on web, desktop and mobile",
-          "text": "Install the Cowork mobile app"
+          "text": "Install the Claude mobile app"
         },
         {
           "note": "jobs and files carry across",

@@ -120,7 +120,7 @@ export const MINI_CATALOGUE: Catalogue = {
         'Nothing here needs code, so you can undo it from the same screen.',
       ],
       setup: [
-        { text: 'Open Cowork in the sidebar', note: 'support.claude.com', href: 'https://support.claude.com/en/articles/13345190-getting-started-with-cowork' },
+        { text: 'Describe the task in the message box (pick Cowork if you see it)', note: 'support.claude.com', href: 'https://support.claude.com/en/articles/13345190-getting-started-with-cowork' },
         { text: 'Connect Microsoft 365', note: 'Settings -> Connectors -> Microsoft 365' },
         { text: 'Allow read access to mail only', note: 'read scope is enough for this route' },
         { text: 'Save the prompt as a task at 08:00', note: 'weekdays only' },

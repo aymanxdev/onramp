@@ -542,7 +542,7 @@
       "url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise"
     },
     {
-      "content_text": "Organise related chats and documents into dedicated workspaces.",
+      "content_text": "Give Claude a set of related jobs in one conversation and it splits them into threads that run at the same time.",
       "date_published": "2026-11-30T00:00:00Z",
       "id": "projects",
       "title": "Projects",
