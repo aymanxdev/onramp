@@ -85,9 +85,11 @@ export default defineConfig({
     sourcemap: false,
     rollupOptions: {
       output: {
-        manualChunks: {
-          'force-graph': ['react-force-graph-2d'],
-          'html-to-image': ['html-to-image'],
+        codeSplitting: {
+          groups: [
+            { name: 'force-graph', test: /node_modules[\\/]react-force-graph-2d/ },
+            { name: 'html-to-image', test: /node_modules[\\/]html-to-image/ },
+          ],
         },
       },
     },
