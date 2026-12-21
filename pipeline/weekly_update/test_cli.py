@@ -66,6 +66,16 @@ def fake_draft(items_path, known_path, out_path, date, bundle, node, stubs_only)
     return result
 
 
+class CapTests(unittest.TestCase):
+    def test_runner_cap_matches_drafting_script(self):
+        """The runner passes --cap and the script takes the smaller value, so both must agree."""
+        import re
+        script = (HERE.parent.parent / "scripts" / "weekly-update" / "draft-entries.ts").read_text(encoding="utf-8")
+        match = re.search(r"export const MODEL_CALL_CAP = (\d+)", script)
+        self.assertIsNotNone(match)
+        self.assertEqual(cli.MODEL_CALL_CAP, int(match.group(1)))
+
+
 class CliTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
