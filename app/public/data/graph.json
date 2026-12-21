@@ -948,13 +948,58 @@
       "weight": 4
     },
     {
+      "source": "feature:admin-api-connector-management",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:admin-api-for-project-tags",
+      "target": "capability:projects",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:artifact-invite-acceptance",
+      "target": "capability:artifacts",
+      "type": "introduces"
+    },
+    {
       "source": "feature:chrome-reads-pdfs",
       "target": "capability:file-creation",
       "type": "introduces"
     },
     {
+      "source": "feature:claude-account-plugin-sign-in",
+      "target": "capability:plugins",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:claude-auto-connect",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
       "source": "feature:claude-code-mods",
       "target": "capability:plugins",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:claude-docs-export",
+      "target": "capability:artifacts",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:claude-duet",
+      "target": "capability:scheduled-tasks",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:claude-duet",
+      "target": "capability:skills",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:claude-library",
+      "target": "capability:artifacts",
       "type": "introduces"
     },
     {
@@ -983,8 +1028,28 @@
       "type": "introduces"
     },
     {
+      "source": "feature:computer-use-in-claude-code",
+      "target": "capability:computer-use",
+      "type": "introduces"
+    },
+    {
       "source": "feature:cowork-in-every-conversation",
       "target": "capability:file-creation",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:custom-data-retention-for-cowork-tasks",
+      "target": "capability:scheduled-tasks",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:default-web-search",
+      "target": "capability:web-search",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:design-and-slides-availability",
+      "target": "capability:custom-visuals",
       "type": "introduces"
     },
     {
@@ -1003,6 +1068,26 @@
       "type": "introduces"
     },
     {
+      "source": "feature:enterprise-plugins-page",
+      "target": "capability:plugins",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:explore-page",
+      "target": "capability:artifacts",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:faster-sharepoint-and-onedrive-saving",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:file-support-for-managed-mcp-servers",
+      "target": "capability:mcp-local",
+      "type": "introduces"
+    },
+    {
       "source": "feature:file-transfers-with-connected-apps",
       "target": "capability:connectors",
       "type": "introduces"
@@ -1010,6 +1095,11 @@
     {
       "source": "feature:file-transfers-with-connectors",
       "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:in-artifact-prompting",
+      "target": "capability:artifacts",
       "type": "introduces"
     },
     {
@@ -1023,6 +1113,26 @@
       "type": "introduces"
     },
     {
+      "source": "feature:integrated-claude-design",
+      "target": "capability:custom-visuals",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:intuit-quickbooks-integration",
+      "target": "capability:plugins",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:local-tools-for-claude-code-cloud",
+      "target": "capability:mcp-local",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:mcp-event-support-in-claude-code",
+      "target": "capability:mcp-local",
+      "type": "introduces"
+    },
+    {
       "source": "feature:mcp-image-support",
       "target": "capability:connectors",
       "type": "introduces"
@@ -1033,12 +1143,62 @@
       "type": "introduces"
     },
     {
+      "source": "feature:mcp-tasks-for-managed-agents",
+      "target": "capability:dispatch",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:mcp-tunnels",
+      "target": "capability:mcp-local",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:memory-controls-for-third-party-claude",
+      "target": "capability:memory",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:microsoft-365-connector-expansion",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:microsoft-365-file-access",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
       "source": "feature:monthly-recap",
       "target": "capability:reflect",
       "type": "introduces"
     },
     {
+      "source": "feature:move-chats-into-projects",
+      "target": "capability:projects",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:multiple-google-account-connections",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:parallel-slide-generation-for-powerpoint",
+      "target": "capability:file-creation",
+      "type": "introduces"
+    },
+    {
       "source": "feature:plugin-submissions",
+      "target": "capability:plugins",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:plugins-api",
+      "target": "capability:plugins",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:plugins-management-for-team-plans",
       "target": "capability:plugins",
       "type": "introduces"
     },
@@ -1048,13 +1208,43 @@
       "type": "introduces"
     },
     {
+      "source": "feature:projects",
+      "target": "capability:projects",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:quickbooks-financial-platform-plugin",
+      "target": "capability:plugins",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:read-only-github-access-for-claude-tag",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
       "source": "feature:salesforce-in-claude",
       "target": "capability:connectors",
       "type": "introduces"
     },
     {
+      "source": "feature:salesforce-integration",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:salesforce-integration",
+      "target": "capability:skills",
+      "type": "introduces"
+    },
+    {
       "source": "feature:saved-logins-for-browser-tasks",
       "target": "capability:computer-use",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:sensitivity-label-blocking",
+      "target": "capability:connectors",
       "type": "introduces"
     },
     {
@@ -1070,6 +1260,11 @@
     {
       "source": "feature:verification-code-detection",
       "target": "capability:computer-use",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:voice-mode-task-execution",
+      "target": "capability:file-creation",
       "type": "introduces"
     },
     {
@@ -1688,11 +1883,103 @@
       "type": "feature"
     },
     {
+      "id": "feature:add-connectors-from-your-terminal",
+      "name": "Add connectors from your terminal",
+      "officialUrl": "https://claude.com/changelog/add-connectors-from-your-terminal",
+      "ref": "add-connectors-from-your-terminal",
+      "shippedOn": "2026-12-03",
+      "type": "feature"
+    },
+    {
+      "id": "feature:admin-api-connector-management",
+      "name": "Admin API connector management",
+      "officialUrl": "https://claude.com/changelog/admins-can-now-audit-connectors",
+      "ref": "admin-api-connector-management",
+      "shippedOn": "2026-12-09",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
+      "id": "feature:admin-api-for-project-tags",
+      "name": "Admin API for project tags",
+      "officialUrl": "https://claude.com/changelog/project-tags-admin-api-beta",
+      "ref": "admin-api-for-project-tags",
+      "shippedOn": "2026-12-10",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
+      "id": "feature:artifact-invite-acceptance",
+      "name": "Artifact invite acceptance",
+      "officialUrl": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+      "ref": "artifact-invite-acceptance",
+      "shippedOn": "2026-12-10",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:asynchronous-tool-execution",
+      "name": "Asynchronous tool execution",
+      "officialUrl": "https://claude.com/changelog/async-tools-keep-claude-working",
+      "ref": "asynchronous-tool-execution",
+      "shippedOn": "2026-12-09",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
       "id": "feature:auto-mode-changes-on-february-16-2027",
       "name": "Auto mode changes on February 16, 2027",
       "officialUrl": "https://claude.com/changelog/auto-mode-changes-february-16",
       "ref": "auto-mode-changes-on-february-16-2027",
       "shippedOn": "2026-12-18",
+      "type": "feature"
+    },
+    {
+      "id": "feature:auto-mode-for-custom-tools",
+      "name": "Auto mode for custom tools",
+      "officialUrl": "https://claude.com/changelog/auto-mode-for-custom-tools",
+      "ref": "auto-mode-for-custom-tools",
+      "shippedOn": "2026-12-09",
+      "type": "feature"
+    },
+    {
+      "id": "feature:aws-and-google-cloud-providers-for",
+      "name": "AWS and Google Cloud providers for Claude Desktop",
+      "officialUrl": "https://claude.com/changelog/desktop-two-new-inference-providers",
+      "ref": "aws-and-google-cloud-providers-for",
+      "shippedOn": "2026-12-10",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:buddy",
+      "name": "Buddy",
+      "officialUrl": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
+      "ref": "buddy",
+      "shippedOn": "2026-12-15",
+      "type": "feature"
+    },
+    {
+      "id": "feature:centralised-management",
+      "name": "Centralised management",
+      "officialUrl": "https://claude.com/changelog/centralized-management-is-generally-available",
+      "ref": "centralised-management",
+      "shippedOn": "2026-12-08",
+      "type": "feature"
+    },
+    {
+      "id": "feature:chat-and-session-tagging",
+      "name": "Chat and session tagging",
+      "officialUrl": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+      "ref": "chat-and-session-tagging",
+      "shippedOn": "2026-12-11",
+      "surface": "chat",
+      "tint": "chat",
       "type": "feature"
     },
     {
@@ -1714,11 +2001,39 @@
       "type": "feature"
     },
     {
+      "id": "feature:claude-account-plugin-sign-in",
+      "name": "Claude account plugin sign-in",
+      "officialUrl": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+      "ref": "claude-account-plugin-sign-in",
+      "shippedOn": "2026-12-16",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-auto-connect",
+      "name": "Claude auto-connect",
+      "officialUrl": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
+      "ref": "claude-auto-connect",
+      "shippedOn": "2026-12-01",
+      "type": "feature"
+    },
+    {
       "id": "feature:claude-code-mods",
       "name": "Claude Code mods",
       "officialUrl": "https://code.claude.com/docs/en/plugins/mods/overview",
       "ref": "claude-code-mods",
       "shippedOn": "2026-10-01",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-code-session-persistence-and",
+      "name": "Claude Code session persistence and admin controls",
+      "officialUrl": "https://claude.com/changelog/also-shipped-december-7-2026",
+      "ref": "claude-code-session-persistence-and",
+      "shippedOn": "2026-12-12",
       "surface": "code",
       "tint": "code",
       "type": "feature"
@@ -1742,11 +2057,59 @@
       "type": "feature"
     },
     {
+      "id": "feature:claude-docs-export",
+      "name": "Claude Docs Export",
+      "officialUrl": "https://claude.com/changelog/docs-export-any-access",
+      "ref": "claude-docs-export",
+      "shippedOn": "2026-12-02",
+      "surface": "cowork",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-duet",
+      "name": "Claude Duet",
+      "officialUrl": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "ref": "claude-duet",
+      "shippedOn": "2026-12-10",
+      "surface": "cowork",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
       "id": "feature:claude-duet-research-preview-for-pro-and",
       "name": "Claude Duet research preview for Pro and Max plans",
       "officialUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_fdbb85f303",
       "ref": "claude-duet-research-preview-for-pro-and",
       "shippedOn": "2026-10-21",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-for-apple-watch",
+      "name": "Claude for Apple Watch",
+      "officialUrl": "https://claude.com/changelog/claude-comes-to-apple-watch",
+      "ref": "claude-for-apple-watch",
+      "shippedOn": "2026-12-01",
+      "surface": "mobile",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-library",
+      "name": "Claude Library",
+      "officialUrl": "https://claude.com/changelog/your-library",
+      "ref": "claude-library",
+      "shippedOn": "2026-12-14",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-managed-agents-for-amazon-bedrock",
+      "name": "Claude Managed Agents for Amazon Bedrock",
+      "officialUrl": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
+      "ref": "claude-managed-agents-for-amazon-bedrock",
+      "shippedOn": "2026-12-01",
       "type": "feature"
     },
     {
@@ -1758,6 +2121,34 @@
       "type": "feature"
     },
     {
+      "id": "feature:claude-mythos-5-2-in-aws-govcloud",
+      "name": "Claude Mythos 5.2 in AWS GovCloud",
+      "officialUrl": "https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud",
+      "ref": "claude-mythos-5-2-in-aws-govcloud",
+      "shippedOn": "2026-11-30",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-profiles",
+      "name": "Claude profiles",
+      "officialUrl": "https://claude.com/changelog/claude-profiles-on-max-plans",
+      "ref": "claude-profiles",
+      "shippedOn": "2026-12-15",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-science-integration",
+      "name": "Claude Science integration",
+      "officialUrl": "https://claude.com/changelog/claude-science-moving-into-claude",
+      "ref": "claude-science-integration",
+      "shippedOn": "2026-12-02",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
       "id": "feature:claude-sheets",
       "name": "Claude Sheets",
       "officialUrl": "https://claude.com/changelog/claude-sheets-is-generally-available",
@@ -1765,6 +2156,50 @@
       "shippedOn": "2026-12-17",
       "surface": "chat",
       "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-sonnet-4-5-is-now-retired",
+      "name": "Claude Sonnet 4.5 is now retired",
+      "officialUrl": "https://claude.com/changelog/claude-sonnet-4-5-retired",
+      "ref": "claude-sonnet-4-5-is-now-retired",
+      "shippedOn": "2026-11-30",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-status-page-uptime-now-measured",
+      "name": "Claude status page uptime now measured by successful...",
+      "officialUrl": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "ref": "claude-status-page-uptime-now-measured",
+      "shippedOn": "2026-12-11",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-tag-in-slack",
+      "name": "Claude Tag in Slack",
+      "officialUrl": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+      "ref": "claude-tag-in-slack",
+      "shippedOn": "2026-12-08",
+      "surface": "slack",
+      "tint": "design",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-tag-session-deletion",
+      "name": "Claude Tag session deletion",
+      "officialUrl": "https://claude.com/changelog/delete-claude-tag-sessions",
+      "ref": "claude-tag-session-deletion",
+      "shippedOn": "2026-12-04",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-via-aws-ai-factories",
+      "name": "Claude via AWS AI Factories",
+      "officialUrl": "https://claude.com/changelog/claude-via-aws-ai-factories",
+      "ref": "claude-via-aws-ai-factories",
+      "shippedOn": "2026-12-02",
       "type": "feature"
     },
     {
@@ -1796,6 +2231,16 @@
       "type": "feature"
     },
     {
+      "id": "feature:computer-use-in-claude-code",
+      "name": "Computer use in Claude Code",
+      "officialUrl": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise",
+      "ref": "computer-use-in-claude-code",
+      "shippedOn": "2026-12-04",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
       "id": "feature:cowork-in-every-conversation",
       "name": "Cowork in every conversation",
       "officialUrl": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
@@ -1803,6 +2248,64 @@
       "shippedOn": "2026-09-16",
       "surface": "cowork",
       "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:cowork-usage-tags-for-third-party-clouds",
+      "name": "Cowork usage tags for third-party clouds",
+      "officialUrl": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
+      "ref": "cowork-usage-tags-for-third-party-clouds",
+      "shippedOn": "2026-12-08",
+      "surface": "cowork",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:custom-data-retention-for-cowork-tasks",
+      "name": "Custom data retention for Cowork tasks",
+      "officialUrl": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
+      "ref": "custom-data-retention-for-cowork-tasks",
+      "shippedOn": "2026-12-08",
+      "surface": "cowork",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:customer-managed-encryption-keys",
+      "name": "Customer-managed encryption keys",
+      "officialUrl": "https://claude.com/changelog/unified-claude-works-with-cmek",
+      "ref": "customer-managed-encryption-keys",
+      "shippedOn": "2026-12-09",
+      "type": "feature"
+    },
+    {
+      "id": "feature:customised-code-reviews-in-claude-code",
+      "name": "Customised code reviews in Claude Code",
+      "officialUrl": "https://claude.com/changelog/code-review-follows-review-md",
+      "ref": "customised-code-reviews-in-claude-code",
+      "shippedOn": "2026-11-30",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:default-web-search",
+      "name": "Default web search",
+      "officialUrl": "https://claude.com/changelog/web-search-on-by-default",
+      "ref": "default-web-search",
+      "shippedOn": "2026-12-16",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:design-and-slides-availability",
+      "name": "Design and Slides availability",
+      "officialUrl": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
+      "ref": "design-and-slides-availability",
+      "shippedOn": "2026-12-15",
+      "surface": "design",
+      "tint": "design",
       "type": "feature"
     },
     {
@@ -1836,11 +2339,69 @@
       "type": "feature"
     },
     {
+      "id": "feature:dispatch-in-claude-cowork-is-now-retired",
+      "name": "Dispatch in Claude Cowork is now retired",
+      "officialUrl": "https://claude.com/changelog/dispatch-is-now-retired",
+      "ref": "dispatch-in-claude-cowork-is-now-retired",
+      "shippedOn": "2026-12-11",
+      "type": "feature"
+    },
+    {
       "id": "feature:enterprise-frontier-safeguards",
       "name": "Enterprise Frontier Safeguards",
       "officialUrl": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
       "ref": "enterprise-frontier-safeguards",
       "shippedOn": "2026-12-17",
+      "type": "feature"
+    },
+    {
+      "id": "feature:enterprise-plugins-page",
+      "name": "Enterprise Plugins page",
+      "officialUrl": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
+      "ref": "enterprise-plugins-page",
+      "shippedOn": "2026-12-07",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:expanded-voice-and-dictation-languages",
+      "name": "Expanded voice and dictation languages",
+      "officialUrl": "https://claude.com/changelog/more-voice-and-dictation-languages",
+      "ref": "expanded-voice-and-dictation-languages",
+      "shippedOn": "2026-12-17",
+      "surface": "mobile",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:explore-page",
+      "name": "Explore page",
+      "officialUrl": "https://claude.com/changelog/explore-is-now-in-beta",
+      "ref": "explore-page",
+      "shippedOn": "2026-12-09",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:faster-sharepoint-and-onedrive-saving",
+      "name": "Faster SharePoint and OneDrive saving",
+      "officialUrl": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster",
+      "ref": "faster-sharepoint-and-onedrive-saving",
+      "shippedOn": "2026-12-02",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:file-support-for-managed-mcp-servers",
+      "name": "File support for managed MCP servers",
+      "officialUrl": "https://claude.com/changelog/desktop-3p-mcp-file-transfers",
+      "ref": "file-support-for-managed-mcp-servers",
+      "shippedOn": "2026-12-16",
+      "surface": "chat",
+      "tint": "chat",
       "type": "feature"
     },
     {
@@ -1864,6 +2425,46 @@
       "type": "feature"
     },
     {
+      "id": "feature:github-account-linking-restrictions",
+      "name": "GitHub account linking restrictions",
+      "officialUrl": "https://claude.com/changelog/github-org-link-limits",
+      "ref": "github-account-linking-restrictions",
+      "shippedOn": "2026-12-01",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:home-screen-widgets",
+      "name": "Home Screen widgets",
+      "officialUrl": "https://claude.com/changelog/home-screen-widgets-from-claude",
+      "ref": "home-screen-widgets",
+      "shippedOn": "2026-12-14",
+      "surface": "mobile",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:in-artifact-prompting",
+      "name": "In-artifact prompting",
+      "officialUrl": "https://claude.com/changelog/ask-claude-inside-artifacts-beta",
+      "ref": "in-artifact-prompting",
+      "shippedOn": "2026-11-30",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:inference-hooks-for-file-uploads",
+      "name": "Inference hooks for file uploads",
+      "officialUrl": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+      "ref": "inference-hooks-for-file-uploads",
+      "shippedOn": "2026-12-04",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
       "id": "feature:install-artifacts-as-apps",
       "name": "Install artifacts as apps",
       "officialUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886",
@@ -1874,6 +2475,46 @@
       "type": "feature"
     },
     {
+      "id": "feature:integrated-claude-design",
+      "name": "Integrated Claude Design",
+      "officialUrl": "https://claude.com/changelog/claude-design-built-into-claude",
+      "ref": "integrated-claude-design",
+      "shippedOn": "2026-12-14",
+      "surface": "design",
+      "tint": "design",
+      "type": "feature"
+    },
+    {
+      "id": "feature:integrated-claude-design-2",
+      "name": "Integrated Claude Design",
+      "officialUrl": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+      "ref": "integrated-claude-design-2",
+      "shippedOn": "2026-12-01",
+      "surface": "design",
+      "tint": "design",
+      "type": "feature"
+    },
+    {
+      "id": "feature:intuit-quickbooks-integration",
+      "name": "Intuit QuickBooks integration",
+      "officialUrl": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+      "ref": "intuit-quickbooks-integration",
+      "shippedOn": "2026-12-08",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:ip-allowlist-api",
+      "name": "IP Allowlist API",
+      "officialUrl": "https://claude.com/changelog/ip-allowlist-api-beta",
+      "ref": "ip-allowlist-api",
+      "shippedOn": "2026-12-09",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
       "id": "feature:live-voice-translation",
       "name": "Live voice translation",
       "officialUrl": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
@@ -1881,6 +2522,36 @@
       "shippedOn": "2026-12-17",
       "surface": "mobile",
       "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:local-tools-for-claude-code-cloud",
+      "name": "Local tools for Claude Code cloud sessions",
+      "officialUrl": "https://claude.com/changelog/local-folders-in-cloud-sessions",
+      "ref": "local-tools-for-claude-code-cloud",
+      "shippedOn": "2026-11-30",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:locked-effort-levels-in-claude-code",
+      "name": "Locked effort levels in Claude Code",
+      "officialUrl": "https://claude.com/changelog/lock-effort-level",
+      "ref": "locked-effort-levels-in-claude-code",
+      "shippedOn": "2026-12-08",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:mcp-event-support-in-claude-code",
+      "name": "MCP event support in Claude Code",
+      "officialUrl": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+      "ref": "mcp-event-support-in-claude-code",
+      "shippedOn": "2026-12-15",
+      "surface": "code",
+      "tint": "code",
       "type": "feature"
     },
     {
@@ -1899,6 +2570,98 @@
       "officialUrl": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
       "ref": "mcp-server-skills",
       "shippedOn": "2026-12-18",
+      "type": "feature"
+    },
+    {
+      "id": "feature:mcp-tasks-for-managed-agents",
+      "name": "MCP Tasks for Managed Agents",
+      "officialUrl": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
+      "ref": "mcp-tasks-for-managed-agents",
+      "shippedOn": "2026-12-09",
+      "type": "feature"
+    },
+    {
+      "id": "feature:mcp-tunnels",
+      "name": "MCP tunnels",
+      "officialUrl": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+      "ref": "mcp-tunnels",
+      "shippedOn": "2026-12-16",
+      "type": "feature"
+    },
+    {
+      "id": "feature:memory-controls-for-third-party-claude",
+      "name": "Memory controls for third-party Claude Desktop",
+      "officialUrl": "https://claude.com/changelog/desktop-turn-off-memory",
+      "ref": "memory-controls-for-third-party-claude",
+      "shippedOn": "2026-12-10",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:microsoft-365-connector-expansion",
+      "name": "Microsoft 365 connector expansion",
+      "officialUrl": "https://claude.com/changelog/desktop-sharepoint-onenote",
+      "ref": "microsoft-365-connector-expansion",
+      "shippedOn": "2026-12-10",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:microsoft-365-connector-write-tools",
+      "name": "Microsoft 365 connector write tools turning on by default",
+      "officialUrl": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+      "ref": "microsoft-365-connector-write-tools",
+      "shippedOn": "2026-12-09",
+      "type": "feature"
+    },
+    {
+      "id": "feature:microsoft-365-file-access",
+      "name": "Microsoft 365 file access",
+      "officialUrl": "https://claude.com/changelog/request-full-microsoft-365-files",
+      "ref": "microsoft-365-file-access",
+      "shippedOn": "2026-12-11",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:microsoft-purview-sensitivity-labels-in",
+      "name": "Microsoft Purview sensitivity labels in Compliance API",
+      "officialUrl": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta",
+      "ref": "microsoft-purview-sensitivity-labels-in",
+      "shippedOn": "2026-12-09",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
+      "id": "feature:mobile-app-access-control",
+      "name": "Mobile app access control",
+      "officialUrl": "https://claude.com/changelog/control-claude-mobile-access",
+      "ref": "mobile-app-access-control",
+      "shippedOn": "2026-12-02",
+      "surface": "mobile",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:mobile-restrictions-cover-browsers",
+      "name": "Mobile restrictions cover browsers, notifications, and calls",
+      "officialUrl": "https://claude.com/changelog/mobile-restrictions-cover-browsers",
+      "ref": "mobile-restrictions-cover-browsers",
+      "shippedOn": "2026-12-09",
+      "type": "feature"
+    },
+    {
+      "id": "feature:model-router",
+      "name": "Model router",
+      "officialUrl": "https://claude.com/changelog/auto-model-router-beta",
+      "ref": "model-router",
+      "shippedOn": "2026-12-14",
+      "surface": "chat",
+      "tint": "chat",
       "type": "feature"
     },
     {
@@ -1922,11 +2685,41 @@
       "type": "feature"
     },
     {
+      "id": "feature:move-chats-into-projects",
+      "name": "Move chats into projects",
+      "officialUrl": "https://claude.com/changelog/move-chats-into-projects",
+      "ref": "move-chats-into-projects",
+      "shippedOn": "2026-12-14",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:multiple-google-account-connections",
+      "name": "Multiple Google account connections",
+      "officialUrl": "https://claude.com/changelog/connect-multiple-google-accounts",
+      "ref": "multiple-google-account-connections",
+      "shippedOn": "2026-12-16",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
       "id": "feature:new-security-and-admin-controls-for",
       "name": "New security and admin controls for Enterprise plans",
       "officialUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_1c75a86390",
       "ref": "new-security-and-admin-controls-for",
       "shippedOn": "2026-11-05",
+      "type": "feature"
+    },
+    {
+      "id": "feature:opentelemetry-support",
+      "name": "OpenTelemetry support",
+      "officialUrl": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+      "ref": "opentelemetry-support",
+      "shippedOn": "2026-12-16",
+      "surface": "api",
+      "tint": "neutral",
       "type": "feature"
     },
     {
@@ -1936,6 +2729,34 @@
       "ref": "opus-5-5",
       "shippedOn": "2026-09-22",
       "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:organisation-home",
+      "name": "Organisation Home",
+      "officialUrl": "https://claude.com/changelog/home-in-organization-settings",
+      "ref": "organisation-home",
+      "shippedOn": "2026-12-14",
+      "surface": "cowork",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:organization-settings-has-a-new-menu",
+      "name": "Organization settings has a new menu",
+      "officialUrl": "https://claude.com/changelog/new-menu-in-organization-settings",
+      "ref": "organization-settings-has-a-new-menu",
+      "shippedOn": "2026-12-10",
+      "type": "feature"
+    },
+    {
+      "id": "feature:parallel-slide-generation-for-powerpoint",
+      "name": "Parallel slide generation for PowerPoint",
+      "officialUrl": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+      "ref": "parallel-slide-generation-for-powerpoint",
+      "shippedOn": "2026-12-16",
+      "surface": "powerpoint",
       "tint": "chat",
       "type": "feature"
     },
@@ -1966,11 +2787,51 @@
       "type": "feature"
     },
     {
+      "id": "feature:plugins-api",
+      "name": "Plugins API",
+      "officialUrl": "https://claude.com/changelog/plugins-api-is-generally-available",
+      "ref": "plugins-api",
+      "shippedOn": "2026-12-14",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
+      "id": "feature:plugins-management-for-team-plans",
+      "name": "Plugins management for Team plans",
+      "officialUrl": "https://claude.com/changelog/plugins-page-reaches-team-enterprise",
+      "ref": "plugins-management-for-team-plans",
+      "shippedOn": "2026-11-30",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
       "id": "feature:project-tags",
       "name": "Project tags",
       "officialUrl": "https://claude.com/changelog/project-tags-is-now-generally-available",
       "ref": "project-tags",
       "shippedOn": "2026-12-18",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:projects",
+      "name": "Projects",
+      "officialUrl": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
+      "ref": "projects",
+      "shippedOn": "2026-11-30",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:public-claude-docs-access",
+      "name": "Public Claude Docs access",
+      "officialUrl": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
+      "ref": "public-claude-docs-access",
+      "shippedOn": "2026-12-14",
       "surface": "chat",
       "tint": "chat",
       "type": "feature"
@@ -1984,11 +2845,61 @@
       "type": "feature"
     },
     {
+      "id": "feature:quickbooks-financial-platform-plugin",
+      "name": "QuickBooks Financial Platform plugin",
+      "officialUrl": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
+      "ref": "quickbooks-financial-platform-plugin",
+      "shippedOn": "2026-12-07",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:read-only-github-access-for-claude-tag",
+      "name": "Read-only GitHub access for Claude Tag",
+      "officialUrl": "https://claude.com/changelog/claude-tag-read-only-github-access",
+      "ref": "read-only-github-access-for-claude-tag",
+      "shippedOn": "2026-12-07",
+      "surface": "slack",
+      "tint": "design",
+      "type": "feature"
+    },
+    {
+      "id": "feature:redesigned-claude-code-for-vs-code",
+      "name": "Redesigned Claude Code for VS Code",
+      "officialUrl": "https://claude.com/changelog/vs-code-new-look",
+      "ref": "redesigned-claude-code-for-vs-code",
+      "shippedOn": "2026-12-07",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:rust-sdk-for-claude-api",
+      "name": "Rust SDK for Claude API",
+      "officialUrl": "https://claude.com/changelog/rust-sdk-for-claude-api",
+      "ref": "rust-sdk-for-claude-api",
+      "shippedOn": "2026-12-16",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
       "id": "feature:salesforce-in-claude",
       "name": "Salesforce in Claude",
       "officialUrl": "https://support.claude.com/en/articles/16952186-use-salesforce-in-claude",
       "ref": "salesforce-in-claude",
       "shippedOn": "2026-09-15",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:salesforce-integration",
+      "name": "Salesforce integration",
+      "officialUrl": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
+      "ref": "salesforce-integration",
+      "shippedOn": "2026-12-15",
       "surface": "chat",
       "tint": "chat",
       "type": "feature"
@@ -2014,6 +2925,26 @@
       "type": "feature"
     },
     {
+      "id": "feature:security-center",
+      "name": "Security Center",
+      "officialUrl": "https://claude.com/changelog/security-center-is-generally-available",
+      "ref": "security-center",
+      "shippedOn": "2026-12-09",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:security-center-for-microsoft-365",
+      "name": "Security center for Microsoft 365 integration",
+      "officialUrl": "https://claude.com/changelog/security-center-covers-microsoft-365",
+      "ref": "security-center-for-microsoft-365",
+      "shippedOn": "2026-12-16",
+      "surface": "cowork",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
       "id": "feature:self-hosted-agent-proxy-for-claude-code",
       "name": "Self-hosted Agent Proxy for Claude Code",
       "officialUrl": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
@@ -2021,6 +2952,16 @@
       "shippedOn": "2026-12-18",
       "surface": "code",
       "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:sensitivity-label-blocking",
+      "name": "Sensitivity label blocking",
+      "officialUrl": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
+      "ref": "sensitivity-label-blocking",
+      "shippedOn": "2026-12-02",
+      "surface": "word",
+      "tint": "chat",
       "type": "feature"
     },
     {
@@ -2054,11 +2995,49 @@
       "type": "feature"
     },
     {
+      "id": "feature:ssh-sessions-in-claude-desktop",
+      "name": "SSH sessions in Claude Desktop",
+      "officialUrl": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available",
+      "ref": "ssh-sessions-in-claude-desktop",
+      "shippedOn": "2026-12-15",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:terraform-provider-for-claude-platform",
+      "name": "Terraform provider for Claude Platform",
+      "officialUrl": "https://claude.com/changelog/manage-claude-platform-with-terraform",
+      "ref": "terraform-provider-for-claude-platform",
+      "shippedOn": "2026-12-03",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
       "id": "feature:track-spend-by-cost-code-with-project",
       "name": "Track spend by cost code with project tags (beta)",
       "officialUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_8cd3ee82ce",
       "ref": "track-spend-by-cost-code-with-project",
       "shippedOn": "2026-11-06",
+      "type": "feature"
+    },
+    {
+      "id": "feature:tracked-changes-in-claude-for-word",
+      "name": "Tracked changes in Claude for Word",
+      "officialUrl": "https://claude.com/changelog/claude-for-word-redlining",
+      "ref": "tracked-changes-in-claude-for-word",
+      "shippedOn": "2026-12-16",
+      "surface": "word",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:updates-to-our-usage-policy-and-cyber",
+      "name": "Updates to our Usage Policy and cyber safeguards for...",
+      "officialUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "ref": "updates-to-our-usage-policy-and-cyber",
+      "shippedOn": "2026-12-08",
       "type": "feature"
     },
     {
@@ -2079,6 +3058,46 @@
       "shippedOn": "2026-12-18",
       "surface": "chrome",
       "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:voice-conversations-in-claude-code",
+      "name": "Voice conversations in Claude Code",
+      "officialUrl": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "ref": "voice-conversations-in-claude-code",
+      "shippedOn": "2026-12-15",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:voice-mode-task-execution",
+      "name": "Voice mode task execution",
+      "officialUrl": "https://claude.com/changelog/request-work-in-voice-mode",
+      "ref": "voice-mode-task-execution",
+      "shippedOn": "2026-12-11",
+      "surface": "mobile",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:vs-code-terminal-integration",
+      "name": "VS Code terminal integration",
+      "officialUrl": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+      "ref": "vs-code-terminal-integration",
+      "shippedOn": "2026-12-13",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:workload-authorization-grant",
+      "name": "Workload Authorization Grant",
+      "officialUrl": "https://claude.com/changelog/workload-authorization-grant-beta",
+      "ref": "workload-authorization-grant",
+      "shippedOn": "2026-12-08",
+      "surface": "api",
+      "tint": "neutral",
       "type": "feature"
     },
     {

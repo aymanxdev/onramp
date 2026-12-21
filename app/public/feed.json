@@ -80,6 +80,482 @@
       "url": "https://claude.com/changelog/government-usage-and-spend-views"
     },
     {
+      "content_text": "You can now use your voice to talk to Claude or dictate text in more languages.",
+      "date_published": "2026-12-17T00:00:00Z",
+      "id": "expanded-voice-and-dictation-languages",
+      "title": "Expanded voice and dictation languages",
+      "url": "https://claude.com/changelog/more-voice-and-dictation-languages"
+    },
+    {
+      "content_text": "Use your existing Claude account to log in to supported plugins.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "id": "claude-account-plugin-sign-in",
+      "title": "Claude account plugin sign-in",
+      "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available"
+    },
+    {
+      "content_text": "Track and monitor your Claude API requests using your existing observability tools.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "id": "opentelemetry-support",
+      "title": "OpenTelemetry support",
+      "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
+    },
+    {
+      "content_text": "Link several Google accounts to search across different Gmail, Calendar, and Drive profiles at once.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "id": "multiple-google-account-connections",
+      "title": "Multiple Google account connections",
+      "url": "https://claude.com/changelog/connect-multiple-google-accounts"
+    },
+    {
+      "content_text": "A new software development kit for building with Claude using the Rust programming language.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "id": "rust-sdk-for-claude-api",
+      "title": "Rust SDK for Claude API",
+      "url": "https://claude.com/changelog/rust-sdk-for-claude-api"
+    },
+    {
+      "content_text": "Claude can now create multiple PowerPoint slides at the same time.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "id": "parallel-slide-generation-for-powerpoint",
+      "title": "Parallel slide generation for PowerPoint",
+      "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides"
+    },
+    {
+      "content_text": "Administrators can now manage security settings for Claude within Microsoft 365 apps.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "id": "security-center-for-microsoft-365",
+      "title": "Security center for Microsoft 365 integration",
+      "url": "https://claude.com/changelog/security-center-covers-microsoft-365"
+    },
+    {
+      "content_text": "Review and manage Claude's suggested edits to documents in a single list.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "id": "tracked-changes-in-claude-for-word",
+      "title": "Tracked changes in Claude for Word",
+      "url": "https://claude.com/changelog/claude-for-word-redlining"
+    },
+    {
+      "content_text": "You can now send files to and save files from managed MCP servers in Claude Desktop.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "id": "file-support-for-managed-mcp-servers",
+      "title": "File support for managed MCP servers",
+      "url": "https://claude.com/changelog/desktop-3p-mcp-file-transfers"
+    },
+    {
+      "content_text": "Claude now automatically searches the internet to provide up to date information.",
+      "date_published": "2026-12-16T00:00:00Z",
+      "id": "default-web-search",
+      "title": "Default web search",
+      "url": "https://claude.com/changelog/web-search-on-by-default"
+    },
+    {
+      "content_text": "You can now create designs and slide decks using Claude Desktop on third-party platforms.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "id": "design-and-slides-availability",
+      "title": "Design and Slides availability",
+      "url": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available"
+    },
+    {
+      "content_text": "You can now talk to Claude using your voice while using Claude Code.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "id": "voice-conversations-in-claude-code",
+      "title": "Voice conversations in Claude Code",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+    },
+    {
+      "content_text": "Create a personal profile and username for your Claude account.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "id": "claude-profiles",
+      "title": "Claude profiles",
+      "url": "https://claude.com/changelog/claude-profiles-on-max-plans"
+    },
+    {
+      "content_text": "Connect Claude to your Salesforce data to manage business tasks directly in chat.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "id": "salesforce-integration",
+      "title": "Salesforce integration",
+      "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available"
+    },
+    {
+      "content_text": "You can now run Claude Code on remote machines via SSH.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "id": "ssh-sessions-in-claude-desktop",
+      "title": "SSH sessions in Claude Desktop",
+      "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available"
+    },
+    {
+      "content_text": "Claude Code can now respond to real-time events from MCP servers.",
+      "date_published": "2026-12-15T00:00:00Z",
+      "id": "mcp-event-support-in-claude-code",
+      "title": "MCP event support in Claude Code",
+      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+    },
+    {
+      "content_text": "You can now create designs directly within your Claude conversations.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "id": "integrated-claude-design",
+      "title": "Integrated Claude Design",
+      "url": "https://claude.com/changelog/claude-design-built-into-claude"
+    },
+    {
+      "content_text": "A central dashboard for managing your organisation's next steps.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "id": "organisation-home",
+      "title": "Organisation Home",
+      "url": "https://claude.com/changelog/home-in-organization-settings"
+    },
+    {
+      "content_text": "Administrators can now manage organization plugins using their own tools and pipelines.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "id": "plugins-api",
+      "title": "Plugins API",
+      "url": "https://claude.com/changelog/plugins-api-is-generally-available"
+    },
+    {
+      "content_text": "You can now organise your existing conversations by moving them into specific projects.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "id": "move-chats-into-projects",
+      "title": "Move chats into projects",
+      "url": "https://claude.com/changelog/move-chats-into-projects"
+    },
+    {
+      "content_text": "You can now ask Claude to create custom widgets for your mobile device home screen.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "id": "home-screen-widgets",
+      "title": "Home Screen widgets",
+      "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+    },
+    {
+      "content_text": "Claude can now automatically select the best model and effort level for each new conversation.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "id": "model-router",
+      "title": "Model router",
+      "url": "https://claude.com/changelog/auto-model-router-beta"
+    },
+    {
+      "content_text": "People can view shared Claude Docs without needing a Claude account.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "id": "public-claude-docs-access",
+      "title": "Public Claude Docs access",
+      "url": "https://claude.com/changelog/claude-docs-links-open-without-an-account"
+    },
+    {
+      "content_text": "A central place to find and manage your previous chats and artifacts.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "id": "claude-library",
+      "title": "Claude Library",
+      "url": "https://claude.com/changelog/your-library"
+    },
+    {
+      "content_text": "Ask Claude questions about your VS Code terminal output directly.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "id": "vs-code-terminal-integration",
+      "title": "VS Code terminal integration",
+      "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
+    },
+    {
+      "content_text": "Developers can resume previous coding sessions and admins gain better management tools.",
+      "date_published": "2026-12-12T00:00:00Z",
+      "id": "claude-code-session-persistence-and",
+      "title": "Claude Code session persistence and admin controls",
+      "url": "https://claude.com/changelog/also-shipped-december-7-2026"
+    },
+    {
+      "content_text": "Claude can now request entire Microsoft 365 files instead of just the text content.",
+      "date_published": "2026-12-11T00:00:00Z",
+      "id": "microsoft-365-file-access",
+      "title": "Microsoft 365 file access",
+      "url": "https://claude.com/changelog/request-full-microsoft-365-files"
+    },
+    {
+      "content_text": "You can now give Claude instructions to create or edit documents and spreadsheets using your voice.",
+      "date_published": "2026-12-11T00:00:00Z",
+      "id": "voice-mode-task-execution",
+      "title": "Voice mode task execution",
+      "url": "https://claude.com/changelog/request-work-in-voice-mode"
+    },
+    {
+      "content_text": "Assign cost codes to your chats, sessions, and tasks to help with organisation.",
+      "date_published": "2026-12-11T00:00:00Z",
+      "id": "chat-and-session-tagging",
+      "title": "Chat and session tagging",
+      "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta"
+    },
+    {
+      "content_text": "You can now accept invitations to view artifacts using your existing Claude account.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "id": "artifact-invite-acceptance",
+      "title": "Artifact invite acceptance",
+      "url": "https://claude.com/changelog/accept-artifact-invites-existing-account"
+    },
+    {
+      "content_text": "An agent that proactively manages tasks by checking your connected email and calendar.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "id": "claude-duet",
+      "title": "Claude Duet",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    {
+      "content_text": "Claude Desktop can now access SharePoint lists, OneNote, and HTML pages via third-party providers.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "id": "microsoft-365-connector-expansion",
+      "title": "Microsoft 365 connector expansion",
+      "url": "https://claude.com/changelog/desktop-sharepoint-onenote"
+    },
+    {
+      "content_text": "Administrators can now disable Claude's memory feature when using third-party providers.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "id": "memory-controls-for-third-party-claude",
+      "title": "Memory controls for third-party Claude Desktop",
+      "url": "https://claude.com/changelog/desktop-turn-off-memory"
+    },
+    {
+      "content_text": "Claude Desktop users can now connect to Claude via AWS or Google Cloud infrastructure.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "id": "aws-and-google-cloud-providers-for",
+      "title": "AWS and Google Cloud providers for Claude Desktop",
+      "url": "https://claude.com/changelog/desktop-two-new-inference-providers"
+    },
+    {
+      "content_text": "Enterprise administrators can now manage project tags through their own systems.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "id": "admin-api-for-project-tags",
+      "title": "Admin API for project tags",
+      "url": "https://claude.com/changelog/project-tags-admin-api-beta"
+    },
+    {
+      "content_text": "Claude can continue with other tasks while waiting for a tool to finish its work.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "id": "asynchronous-tool-execution",
+      "title": "Asynchronous tool execution",
+      "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+    },
+    {
+      "content_text": "Administrators can now manage network access restrictions through the Admin API.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "id": "ip-allowlist-api",
+      "title": "IP Allowlist API",
+      "url": "https://claude.com/changelog/ip-allowlist-api-beta"
+    },
+    {
+      "content_text": "A new way to find and use artifacts created by your colleagues.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "id": "explore-page",
+      "title": "Explore page",
+      "url": "https://claude.com/changelog/explore-is-now-in-beta"
+    },
+    {
+      "content_text": "Administrators can now manage and list connector requests using the Admin API.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "id": "admin-api-connector-management",
+      "title": "Admin API connector management",
+      "url": "https://claude.com/changelog/admins-can-now-audit-connectors"
+    },
+    {
+      "content_text": "A central hub for managing security settings across Claude Enterprise.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "id": "security-center",
+      "title": "Security Center",
+      "url": "https://claude.com/changelog/security-center-is-generally-available"
+    },
+    {
+      "content_text": "Claude can now identify Microsoft Purview sensitivity labels on uploaded files via the Compliance API.",
+      "date_published": "2026-12-09T00:00:00Z",
+      "id": "microsoft-purview-sensitivity-labels-in",
+      "title": "Microsoft Purview sensitivity labels in Compliance API",
+      "url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta"
+    },
+    {
+      "content_text": "You can now mention Claude directly in Slack channels to assign it tasks.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "id": "claude-tag-in-slack",
+      "title": "Claude Tag in Slack",
+      "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+    },
+    {
+      "content_text": "Give individual Claude agents their own temporary credentials for your systems.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "id": "workload-authorization-grant",
+      "title": "Workload Authorization Grant",
+      "url": "https://claude.com/changelog/workload-authorization-grant-beta"
+    },
+    {
+      "content_text": "Connect your QuickBooks account to Claude to manage finances directly in chat.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "id": "intuit-quickbooks-integration",
+      "title": "Intuit QuickBooks integration",
+      "url": "https://claude.com/changelog/intuit-quickbooks-in-claude"
+    },
+    {
+      "content_text": "Administrators can now track Claude usage by specific project tags on third-party cloud platforms.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "id": "cowork-usage-tags-for-third-party-clouds",
+      "title": "Cowork usage tags for third-party clouds",
+      "url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta"
+    },
+    {
+      "content_text": "Administrators can now set a fixed effort level for all users in their organisation.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "id": "locked-effort-levels-in-claude-code",
+      "title": "Locked effort levels in Claude Code",
+      "url": "https://claude.com/changelog/lock-effort-level"
+    },
+    {
+      "content_text": "Scheduled task data in Cowork now respects your chosen data retention settings.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "id": "custom-data-retention-for-cowork-tasks",
+      "title": "Custom data retention for Cowork tasks",
+      "url": "https://claude.com/changelog/retention-covers-scheduled-task-runs"
+    },
+    {
+      "content_text": "Enterprise users can now manage all their added plugins from a single central page.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "id": "enterprise-plugins-page",
+      "title": "Enterprise Plugins page",
+      "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans"
+    },
+    {
+      "content_text": "Users can now ask Claude questions about GitHub repositories directly within Slack.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "id": "read-only-github-access-for-claude-tag",
+      "title": "Read-only GitHub access for Claude Tag",
+      "url": "https://claude.com/changelog/claude-tag-read-only-github-access"
+    },
+    {
+      "content_text": "Connect Claude to your QuickBooks account to manage your financial data.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "id": "quickbooks-financial-platform-plugin",
+      "title": "QuickBooks Financial Platform plugin",
+      "url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude"
+    },
+    {
+      "content_text": "The Claude Code extension in VS Code has a refreshed chat panel and session list.",
+      "date_published": "2026-12-07T00:00:00Z",
+      "id": "redesigned-claude-code-for-vs-code",
+      "title": "Redesigned Claude Code for VS Code",
+      "url": "https://claude.com/changelog/vs-code-new-look"
+    },
+    {
+      "content_text": "Organisations can now automatically block specific files from being uploaded to Claude.",
+      "date_published": "2026-12-04T00:00:00Z",
+      "id": "inference-hooks-for-file-uploads",
+      "title": "Inference hooks for file uploads",
+      "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+    },
+    {
+      "content_text": "Claude can now interact with desktop applications by clicking and typing on your behalf.",
+      "date_published": "2026-12-04T00:00:00Z",
+      "id": "computer-use-in-claude-code",
+      "title": "Computer use in Claude Code",
+      "url": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise"
+    },
+    {
+      "content_text": "Enterprise users can now manage and delete Tag sessions automatically or manually.",
+      "date_published": "2026-12-04T00:00:00Z",
+      "id": "claude-tag-session-deletion",
+      "title": "Claude Tag session deletion",
+      "url": "https://claude.com/changelog/delete-claude-tag-sessions"
+    },
+    {
+      "content_text": "Manage your Claude Platform resources using infrastructure as code.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "id": "terraform-provider-for-claude-platform",
+      "title": "Terraform provider for Claude Platform",
+      "url": "https://claude.com/changelog/manage-claude-platform-with-terraform"
+    },
+    {
+      "content_text": "Administrators can now restrict or block mobile app access for their organisation.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "id": "mobile-app-access-control",
+      "title": "Mobile app access control",
+      "url": "https://claude.com/changelog/control-claude-mobile-access"
+    },
+    {
+      "content_text": "Claude respects your organisation's Microsoft Purview sensitivity labels to prevent reading restricted content.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "id": "sensitivity-label-blocking",
+      "title": "Sensitivity label blocking",
+      "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available"
+    },
+    {
+      "content_text": "Scientific reasoning capabilities are now available directly within the main Claude interface.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "id": "claude-science-integration",
+      "title": "Claude Science integration",
+      "url": "https://claude.com/changelog/claude-science-moving-into-claude"
+    },
+    {
+      "content_text": "People you share Claude Docs with can now download and export them.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "id": "claude-docs-export",
+      "title": "Claude Docs Export",
+      "url": "https://claude.com/changelog/docs-export-any-access"
+    },
+    {
+      "content_text": "Claude saves files to SharePoint and OneDrive more quickly by uploading content directly.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "id": "faster-sharepoint-and-onedrive-saving",
+      "title": "Faster SharePoint and OneDrive saving",
+      "url": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster"
+    },
+    {
+      "content_text": "Design tools are now built directly into the main Claude interface.",
+      "date_published": "2026-12-01T00:00:00Z",
+      "id": "integrated-claude-design-2",
+      "title": "Integrated Claude Design",
+      "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+    },
+    {
+      "content_text": "You can now access Claude directly from your Apple Watch.",
+      "date_published": "2026-12-01T00:00:00Z",
+      "id": "claude-for-apple-watch",
+      "title": "Claude for Apple Watch",
+      "url": "https://claude.com/changelog/claude-comes-to-apple-watch"
+    },
+    {
+      "content_text": "Administrators can now control which GitHub accounts connect to their Claude organisation.",
+      "date_published": "2026-12-01T00:00:00Z",
+      "id": "github-account-linking-restrictions",
+      "title": "GitHub account linking restrictions",
+      "url": "https://claude.com/changelog/github-org-link-limits"
+    },
+    {
+      "content_text": "Team plan users can now access a central page to find and manage plugins.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "id": "plugins-management-for-team-plans",
+      "title": "Plugins management for Team plans",
+      "url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise"
+    },
+    {
+      "content_text": "Organise related chats and documents into dedicated workspaces.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "id": "projects",
+      "title": "Projects",
+      "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+    },
+    {
+      "content_text": "Request updates to your artifacts directly from within the artifact view.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "id": "in-artifact-prompting",
+      "title": "In-artifact prompting",
+      "url": "https://claude.com/changelog/ask-claude-inside-artifacts-beta"
+    },
+    {
+      "content_text": "Claude Code can now run commands directly on your computer during cloud sessions.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "id": "local-tools-for-claude-code-cloud",
+      "title": "Local tools for Claude Code cloud sessions",
+      "url": "https://claude.com/changelog/local-folders-in-cloud-sessions"
+    },
+    {
+      "content_text": "Claude Code now follows your team's specific review guidelines found in a REVIEW.md file.",
+      "date_published": "2026-11-30T00:00:00Z",
+      "id": "customised-code-reviews-in-claude-code",
+      "title": "Customised code reviews in Claude Code",
+      "url": "https://claude.com/changelog/code-review-follows-review-md"
+    },
+    {
       "content_text": "Get a summary of your interactions and progress with Claude over the past month.",
       "date_published": "2026-11-24T00:00:00Z",
       "id": "monthly-recap",
