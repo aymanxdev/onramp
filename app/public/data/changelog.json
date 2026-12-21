@@ -56,11 +56,6 @@
   },
   {
     "date": "2026-12-18",
-    "text": "Expanding our safeguards on AI research",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-  },
-  {
-    "date": "2026-12-18",
     "text": "Claude Code 2.1.348 to 2.1.353",
     "url": "https://code.claude.com/docs/en/changelog#2-1-353"
   },
@@ -120,19 +115,9 @@
     "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
   },
   {
-    "date": "2026-12-16",
-    "text": "Advancing the Model Hardware Standard with Arm",
-    "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-  },
-  {
     "date": "2026-12-15",
     "text": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-  },
-  {
-    "date": "2026-12-15",
-    "text": "Policy principles for embedding independent evaluators in frontier AI companies",
-    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
   },
   {
     "date": "2026-12-14",

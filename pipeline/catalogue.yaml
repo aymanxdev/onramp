@@ -4391,7 +4391,7 @@ features:
   officialUrl: https://claude.com/changelog/also-shipped-december-14-2026
   tryPrompt: Not applicable for this developer tool update.
   pitfalls: []
-  status: published
+  status: draft
   introduces: []
   weight: 5
 # OWNER: confirm availability on the official page
@@ -4449,7 +4449,7 @@ features:
   tryPrompt: Send this document to my connected Google Drive folder.
   pitfalls:
   - Requires setup of supported connected applications
-  status: published
+  status: draft
   introduces:
   - connectors
   weight: 5
@@ -5126,18 +5126,9 @@ changelog:
 - date: '2026-12-17'
   text: Introducing Claude Conjectures
   url: https://www.anthropic.com/conjectures
-- date: '2026-12-18'
-  text: Expanding our safeguards on AI research
-  url: https://www.anthropic.com/news/expanding-safeguards-ai-research
-- date: '2026-12-16'
-  text: Advancing the Model Hardware Standard with Arm
-  url: https://www.anthropic.com/news/model-hardware-standard-arm
 - date: '2026-12-15'
   text: Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine
   url: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-- date: '2026-12-15'
-  text: Policy principles for embedding independent evaluators in frontier AI companies
-  url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
 - date: '2026-12-18'
   text: Claude Code 2.1.348 to 2.1.353
   url: https://code.claude.com/docs/en/changelog#2-1-353

@@ -3,20 +3,6 @@
   "home_page_url": "https://onramp.example/new",
   "items": [
     {
-      "content_text": "Improved keyboard navigation and administrative sign-in options for Claude Code.",
-      "date_published": "2026-12-19T00:00:00Z",
-      "id": "claude-code-usability-and-admin-updates",
-      "title": "Claude Code usability and admin updates",
-      "url": "https://claude.com/changelog/also-shipped-december-14-2026"
-    },
-    {
-      "content_text": "You can now move files directly between Claude and your connected applications.",
-      "date_published": "2026-12-18T00:00:00Z",
-      "id": "file-transfers-with-connectors",
-      "title": "File transfers with connectors",
-      "url": "https://claude.com/changelog/files-now-work-with-connectors"
-    },
-    {
       "content_text": "Claude can now view images provided by tools through the Model Context Protocol.",
       "date_published": "2026-12-18T00:00:00Z",
       "id": "mcp-image-support",

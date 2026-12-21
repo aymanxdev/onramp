@@ -5,20 +5,6 @@
     <link>https://onramp.example/new</link>
     <description>Everything Claude shipped, in plain words, newest first.</description>
     <item>
-      <title>Claude Code usability and admin updates</title>
-      <link>https://claude.com/changelog/also-shipped-december-14-2026</link>
-      <guid isPermaLink="false">claude-code-usability-and-admin-updates</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Improved keyboard navigation and administrative sign-in options for Claude Code.</description>
-    </item>
-    <item>
-      <title>File transfers with connectors</title>
-      <link>https://claude.com/changelog/files-now-work-with-connectors</link>
-      <guid isPermaLink="false">file-transfers-with-connectors</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>You can now move files directly between Claude and your connected applications.</description>
-    </item>
-    <item>
       <title>MCP Image Support</title>
       <link>https://claude.com/changelog/mcp-tool-images-on-the-messages-api</link>
       <guid isPermaLink="false">mcp-image-support</guid>
