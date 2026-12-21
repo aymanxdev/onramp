@@ -2032,10 +2032,12 @@
     },
     {
       "id": "feature:claude-5-6-models",
-      "name": "Claude 5.6 Models",
+      "name": "Claude Opus 5.6 and Sonnet 5.6",
       "officialUrl": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
       "ref": "claude-5-6-models",
       "shippedOn": "2026-12-21",
+      "surface": "chat",
+      "tint": "chat",
       "type": "feature"
     },
     {

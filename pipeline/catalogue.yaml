@@ -7610,30 +7610,31 @@ features:
   weight: 5
 # OWNER: confirm availability on the official page
 - id: claude-5-6-models
-  name: Claude 5.6 Models
-  # OWNER: choose surface
-  surface: []
-  plainWords: Newer, more intelligent versions of Claude Opus and Sonnet are now available.
+  name: Claude Opus 5.6 and Sonnet 5.6
+  surface:
+  - chat
+  - cowork
+  - code
+  - api
+  plainWords: The newest Claude models. Opus 5.6 handles long, complex jobs; Sonnet 5.6 handles everyday coding and work.
   whatItIs: An update to the Claude model family, providing improved reasoning and performance for professional
     tasks and programming.
   whoItIsFor: For people who need advanced intelligence for complex coding or professional workflows.
-  # OWNER: add a third chip
   forChips:
   - model update
-  - intelligence
+  - coding
   - New
-  # OWNER: add a third bullet
   bullets:
-  - Enhanced reasoning capabilities
-  - Improved coding performance
-  - See the official page for the details.
+  - Opus 5.6 can work for hours with little steering, for example auditing a large codebase.
+  - Better at reading charts, diagrams and 3D designs.
+  - Same API prices as the 5.5 models.
   shippedOn: '2026-12-21'
   verifiedOn: '2026-12-21'
   plans: []
   officialUrl: https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6
   tryPrompt: Write a complex Python script to automate data analysis from a CSV file.
   pitfalls: []
-  status: draft
+  status: published
   introduces: []
   weight: 5
 # OWNER: confirm availability on the official page

@@ -31,6 +31,13 @@
       "url": "https://claude.com/changelog/design-3d-parts-in-claude"
     },
     {
+      "content_text": "The newest Claude models. Opus 5.6 handles long, complex jobs; Sonnet 5.6 handles everyday coding and work.",
+      "date_published": "2026-12-21T00:00:00Z",
+      "id": "claude-5-6-models",
+      "title": "Claude Opus 5.6 and Sonnet 5.6",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
       "content_text": "Administrators can now track Claude Academy course progress through the Admin API.",
       "date_published": "2026-12-21T00:00:00Z",
       "id": "claude-academy-admin-api-integration",
