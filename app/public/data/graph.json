@@ -958,6 +958,26 @@
       "type": "introduces"
     },
     {
+      "source": "feature:claude-motion",
+      "target": "capability:custom-visuals",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:claude-sheets",
+      "target": "capability:file-creation",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:claude-sheets",
+      "target": "capability:interactive-apps",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:claude-whiteboards",
+      "target": "capability:artifacts",
+      "type": "introduces"
+    },
+    {
       "source": "feature:component-export",
       "target": "capability:file-creation",
       "type": "introduces"
@@ -988,6 +1008,11 @@
       "type": "introduces"
     },
     {
+      "source": "feature:file-transfers-with-connectors",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
       "source": "feature:install-artifacts-as-apps",
       "target": "capability:artifacts",
       "type": "introduces"
@@ -995,6 +1020,16 @@
     {
       "source": "feature:install-artifacts-as-apps",
       "target": "capability:interactive-apps",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:mcp-image-support",
+      "target": "capability:connectors",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:mcp-server-skills",
+      "target": "capability:skills",
       "type": "introduces"
     },
     {
@@ -1008,13 +1043,33 @@
       "type": "introduces"
     },
     {
+      "source": "feature:project-tags",
+      "target": "capability:projects",
+      "type": "introduces"
+    },
+    {
       "source": "feature:salesforce-in-claude",
       "target": "capability:connectors",
       "type": "introduces"
     },
     {
+      "source": "feature:saved-logins-for-browser-tasks",
+      "target": "capability:computer-use",
+      "type": "introduces"
+    },
+    {
       "source": "feature:skill-packs",
       "target": "capability:skills",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:smart-reports-mcp",
+      "target": "capability:mcp-local",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:verification-code-detection",
+      "target": "capability:computer-use",
       "type": "introduces"
     },
     {
@@ -1633,6 +1688,14 @@
       "type": "feature"
     },
     {
+      "id": "feature:auto-mode-changes-on-february-16-2027",
+      "name": "Auto mode changes on February 16, 2027",
+      "officialUrl": "https://claude.com/changelog/auto-mode-changes-february-16",
+      "ref": "auto-mode-changes-on-february-16-2027",
+      "shippedOn": "2026-12-18",
+      "type": "feature"
+    },
+    {
       "id": "feature:choose-a-release-channel-in-claude",
       "name": "Choose a release channel in Claude Desktop",
       "officialUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_e2e22537c4",
@@ -1661,11 +1724,57 @@
       "type": "feature"
     },
     {
+      "id": "feature:claude-code-usability-and-admin-updates",
+      "name": "Claude Code usability and admin updates",
+      "officialUrl": "https://claude.com/changelog/also-shipped-december-14-2026",
+      "ref": "claude-code-usability-and-admin-updates",
+      "shippedOn": "2026-12-19",
+      "surface": "code",
+      "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-data-certified-queries-and-live",
+      "name": "Claude Data certified queries and live sharing",
+      "officialUrl": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+      "ref": "claude-data-certified-queries-and-live",
+      "shippedOn": "2026-12-17",
+      "type": "feature"
+    },
+    {
       "id": "feature:claude-duet-research-preview-for-pro-and",
       "name": "Claude Duet research preview for Pro and Max plans",
       "officialUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_fdbb85f303",
       "ref": "claude-duet-research-preview-for-pro-and",
       "shippedOn": "2026-10-21",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-motion",
+      "name": "Claude Motion",
+      "officialUrl": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+      "ref": "claude-motion",
+      "shippedOn": "2026-12-17",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-sheets",
+      "name": "Claude Sheets",
+      "officialUrl": "https://claude.com/changelog/claude-sheets-is-generally-available",
+      "ref": "claude-sheets",
+      "shippedOn": "2026-12-17",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-whiteboards",
+      "name": "Claude Whiteboards",
+      "officialUrl": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+      "ref": "claude-whiteboards",
+      "shippedOn": "2026-12-17",
+      "surface": "cowork",
+      "tint": "cowork",
       "type": "feature"
     },
     {
@@ -1727,11 +1836,29 @@
       "type": "feature"
     },
     {
+      "id": "feature:enterprise-frontier-safeguards",
+      "name": "Enterprise Frontier Safeguards",
+      "officialUrl": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
+      "ref": "enterprise-frontier-safeguards",
+      "shippedOn": "2026-12-17",
+      "type": "feature"
+    },
+    {
       "id": "feature:file-transfers-with-connected-apps",
       "name": "File transfers with connected apps",
       "officialUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886",
       "ref": "file-transfers-with-connected-apps",
       "shippedOn": "2026-11-24",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:file-transfers-with-connectors",
+      "name": "File transfers with connectors",
+      "officialUrl": "https://claude.com/changelog/files-now-work-with-connectors",
+      "ref": "file-transfers-with-connectors",
+      "shippedOn": "2026-12-18",
       "surface": "chat",
       "tint": "chat",
       "type": "feature"
@@ -1744,6 +1871,34 @@
       "shippedOn": "2026-11-24",
       "surface": "chat",
       "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:live-voice-translation",
+      "name": "Live voice translation",
+      "officialUrl": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+      "ref": "live-voice-translation",
+      "shippedOn": "2026-12-17",
+      "surface": "mobile",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:mcp-image-support",
+      "name": "MCP Image Support",
+      "officialUrl": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+      "ref": "mcp-image-support",
+      "shippedOn": "2026-12-18",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
+      "id": "feature:mcp-server-skills",
+      "name": "MCP server skills",
+      "officialUrl": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+      "ref": "mcp-server-skills",
+      "shippedOn": "2026-12-18",
       "type": "feature"
     },
     {
@@ -1793,6 +1948,14 @@
       "type": "feature"
     },
     {
+      "id": "feature:personal-finance-privacy-mode",
+      "name": "Personal Finance privacy mode",
+      "officialUrl": "https://claude.com/changelog/personal-finance-privacy-mode",
+      "ref": "personal-finance-privacy-mode",
+      "shippedOn": "2026-12-18",
+      "type": "feature"
+    },
+    {
       "id": "feature:plugin-submissions",
       "name": "Plugin submissions",
       "officialUrl": "https://claude.com/resources/articles/build-plugins-for-claude",
@@ -1803,6 +1966,24 @@
       "type": "feature"
     },
     {
+      "id": "feature:project-tags",
+      "name": "Project tags",
+      "officialUrl": "https://claude.com/changelog/project-tags-is-now-generally-available",
+      "ref": "project-tags",
+      "shippedOn": "2026-12-18",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:quick-write-dictation",
+      "name": "Quick write dictation",
+      "officialUrl": "https://claude.com/changelog/dictate-with-quick-write",
+      "ref": "quick-write-dictation",
+      "shippedOn": "2026-12-17",
+      "type": "feature"
+    },
+    {
       "id": "feature:salesforce-in-claude",
       "name": "Salesforce in Claude",
       "officialUrl": "https://support.claude.com/en/articles/16952186-use-salesforce-in-claude",
@@ -1810,6 +1991,36 @@
       "shippedOn": "2026-09-15",
       "surface": "chat",
       "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:saved-logins-for-browser-tasks",
+      "name": "Saved logins for browser tasks",
+      "officialUrl": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "ref": "saved-logins-for-browser-tasks",
+      "shippedOn": "2026-12-18",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:secure-pin-and-api-key-entry",
+      "name": "Secure PIN and API key entry",
+      "officialUrl": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+      "ref": "secure-pin-and-api-key-entry",
+      "shippedOn": "2026-12-18",
+      "surface": "chrome",
+      "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:self-hosted-agent-proxy-for-claude-code",
+      "name": "Self-hosted Agent Proxy for Claude Code",
+      "officialUrl": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+      "ref": "self-hosted-agent-proxy-for-claude-code",
+      "shippedOn": "2026-12-18",
+      "surface": "code",
+      "tint": "code",
       "type": "feature"
     },
     {
@@ -1833,11 +2044,41 @@
       "type": "feature"
     },
     {
+      "id": "feature:smart-reports-mcp",
+      "name": "Smart Reports MCP",
+      "officialUrl": "https://claude.com/changelog/smart-reports-mcp",
+      "ref": "smart-reports-mcp",
+      "shippedOn": "2026-12-17",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
       "id": "feature:track-spend-by-cost-code-with-project",
       "name": "Track spend by cost code with project tags (beta)",
       "officialUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_8cd3ee82ce",
       "ref": "track-spend-by-cost-code-with-project",
       "shippedOn": "2026-11-06",
+      "type": "feature"
+    },
+    {
+      "id": "feature:usage-and-spend-monitoring",
+      "name": "Usage and spend monitoring",
+      "officialUrl": "https://claude.com/changelog/government-usage-and-spend-views",
+      "ref": "usage-and-spend-monitoring",
+      "shippedOn": "2026-12-17",
+      "surface": "api",
+      "tint": "neutral",
+      "type": "feature"
+    },
+    {
+      "id": "feature:verification-code-detection",
+      "name": "Verification code detection",
+      "officialUrl": "https://claude.com/changelog/claude-finds-verification-codes",
+      "ref": "verification-code-detection",
+      "shippedOn": "2026-12-18",
+      "surface": "chrome",
+      "tint": "cowork",
       "type": "feature"
     },
     {

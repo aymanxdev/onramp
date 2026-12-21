@@ -2,6 +2,106 @@
  "source": "support-release-notes",
  "items": [
   {
+   "key": "https://claude.com/changelog/also-shipped-december-14-2026",
+   "date": "2026-12-19",
+   "title": "Also shipped this week: December 14-18"
+  },
+  {
+   "key": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+   "date": "2026-12-18",
+   "title": "Skills from MCP servers are now generally available"
+  },
+  {
+   "key": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+   "date": "2026-12-18",
+   "title": "You can now enter PINs and API keys in a secure form"
+  },
+  {
+   "key": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+   "date": "2026-12-18",
+   "title": "Saved logins for Claude's browser tasks"
+  },
+  {
+   "key": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+   "date": "2026-12-18",
+   "title": "The self-hosted Agent Proxy for Claude Code is now available in beta"
+  },
+  {
+   "key": "https://claude.com/changelog/project-tags-is-now-generally-available",
+   "date": "2026-12-18",
+   "title": "Project tags is now generally available"
+  },
+  {
+   "key": "https://claude.com/changelog/personal-finance-privacy-mode",
+   "date": "2026-12-18",
+   "title": "Privacy mode for Personal Finance is now available"
+  },
+  {
+   "key": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+   "date": "2026-12-18",
+   "title": "Claude can now see images returned through the MCP connector"
+  },
+  {
+   "key": "https://claude.com/changelog/files-now-work-with-connectors",
+   "date": "2026-12-18",
+   "title": "Transfer files with connectors"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-finds-verification-codes",
+   "date": "2026-12-18",
+   "title": "Have Claude find verification codes on Team plans"
+  },
+  {
+   "key": "https://claude.com/changelog/auto-mode-changes-february-16",
+   "date": "2026-12-18",
+   "title": "Auto mode changes on February 16, 2027"
+  },
+  {
+   "key": "https://claude.com/changelog/smart-reports-mcp",
+   "date": "2026-12-17",
+   "title": "Smart Reports MCP is now available in beta"
+  },
+  {
+   "key": "https://claude.com/changelog/government-usage-and-spend-views",
+   "date": "2026-12-17",
+   "title": "Usage and estimated spend views are now available in Claude for Government"
+  },
+  {
+   "key": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
+   "date": "2026-12-17",
+   "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers"
+  },
+  {
+   "key": "https://claude.com/changelog/dictate-with-quick-write",
+   "date": "2026-12-17",
+   "title": "Dictate with quick write"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+   "date": "2026-12-17",
+   "title": "Claude Whiteboards is now generally available"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+   "date": "2026-12-17",
+   "title": "Claude can now translate conversations out loud"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-sheets-is-generally-available",
+   "date": "2026-12-17",
+   "title": "Claude Sheets is now generally available"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+   "date": "2026-12-17",
+   "title": "Claude Motion is now generally available"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+   "date": "2026-12-17",
+   "title": "Claude Data certified queries and live sharing now generally available"
+  },
+  {
    "key": "2026-11-24|send-files-to-connected-apps-and-save-files-from-them-beta",
    "date": "2026-11-24",
    "title": "Send files to connected apps and save files from them (beta)"

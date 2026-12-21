@@ -5,6 +5,97 @@
     <link>https://onramp.example/new</link>
     <description>Everything Claude shipped, in plain words, newest first.</description>
     <item>
+      <title>Claude Code usability and admin updates</title>
+      <link>https://claude.com/changelog/also-shipped-december-14-2026</link>
+      <guid isPermaLink="false">claude-code-usability-and-admin-updates</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Improved keyboard navigation and administrative sign-in options for Claude Code.</description>
+    </item>
+    <item>
+      <title>File transfers with connectors</title>
+      <link>https://claude.com/changelog/files-now-work-with-connectors</link>
+      <guid isPermaLink="false">file-transfers-with-connectors</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now move files directly between Claude and your connected applications.</description>
+    </item>
+    <item>
+      <title>MCP Image Support</title>
+      <link>https://claude.com/changelog/mcp-tool-images-on-the-messages-api</link>
+      <guid isPermaLink="false">mcp-image-support</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can now view images provided by tools through the Model Context Protocol.</description>
+    </item>
+    <item>
+      <title>Self-hosted Agent Proxy for Claude Code</title>
+      <link>https://claude.com/changelog/proxy-for-self-hosted-claude-code</link>
+      <guid isPermaLink="false">self-hosted-agent-proxy-for-claude-code</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A secure way to connect Claude Code to your internal tools and APIs.</description>
+    </item>
+    <item>
+      <title>Saved logins for browser tasks</title>
+      <link>https://claude.com/changelog/saved-logins-for-browser-tasks</link>
+      <guid isPermaLink="false">saved-logins-for-browser-tasks</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can now remember your login details to sign into websites automatically during browser tasks.</description>
+    </item>
+    <item>
+      <title>Secure PIN and API key entry</title>
+      <link>https://claude.com/changelog/secure-form-pins-and-api-keys</link>
+      <guid isPermaLink="false">secure-pin-and-api-key-entry</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Enter sensitive credentials like PINs and API keys through a dedicated secure form.</description>
+    </item>
+    <item>
+      <title>Verification code detection</title>
+      <link>https://claude.com/changelog/claude-finds-verification-codes</link>
+      <guid isPermaLink="false">verification-code-detection</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can now identify and enter two-step verification codes during browser tasks.</description>
+    </item>
+    <item>
+      <title>Project tags</title>
+      <link>https://claude.com/changelog/project-tags-is-now-generally-available</link>
+      <guid isPermaLink="false">project-tags</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organise your projects and chats using custom labels to track usage and spending.</description>
+    </item>
+    <item>
+      <title>Claude Sheets</title>
+      <link>https://claude.com/changelog/claude-sheets-is-generally-available</link>
+      <guid isPermaLink="false">claude-sheets</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Create and collaborate on interactive spreadsheets directly within your chat.</description>
+    </item>
+    <item>
+      <title>Claude Whiteboards</title>
+      <link>https://claude.com/changelog/claude-whiteboards-is-now-generally-available</link>
+      <guid isPermaLink="false">claude-whiteboards</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A shared digital space for teams to brainstorm and collaborate with Claude.</description>
+    </item>
+    <item>
+      <title>Smart Reports MCP</title>
+      <link>https://claude.com/changelog/smart-reports-mcp</link>
+      <guid isPermaLink="false">smart-reports-mcp</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Admins can chat with Claude to understand how their organisation uses the tool.</description>
+    </item>
+    <item>
+      <title>Live voice translation</title>
+      <link>https://claude.com/changelog/claude-translates-face-to-face-conversations</link>
+      <guid isPermaLink="false">live-voice-translation</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude can now translate spoken conversations out loud in real time.</description>
+    </item>
+    <item>
+      <title>Usage and spend monitoring</title>
+      <link>https://claude.com/changelog/government-usage-and-spend-views</link>
+      <guid isPermaLink="false">usage-and-spend-monitoring</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation owners can now track how Claude is being used and estimate costs.</description>
+    </item>
+    <item>
       <title>Monthly recap</title>
       <link>https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886</link>
       <guid isPermaLink="false">monthly-recap</guid>

@@ -1,5 +1,140 @@
 [
   {
+    "date": "2026-12-19",
+    "text": "Also shipped this week: December 14-18",
+    "url": "https://claude.com/changelog/also-shipped-december-14-2026"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Privacy mode for Personal Finance is now available",
+    "url": "https://claude.com/changelog/personal-finance-privacy-mode"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Transfer files with connectors",
+    "url": "https://claude.com/changelog/files-now-work-with-connectors"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Claude can now see images returned through the MCP connector",
+    "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "The self-hosted Agent Proxy for Claude Code is now available in beta",
+    "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Saved logins for Claude's browser tasks",
+    "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Auto mode changes on February 16, 2027",
+    "url": "https://claude.com/changelog/auto-mode-changes-february-16"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "You can now enter PINs and API keys in a secure form",
+    "url": "https://claude.com/changelog/secure-form-pins-and-api-keys"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Have Claude find verification codes on Team plans",
+    "url": "https://claude.com/changelog/claude-finds-verification-codes"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Project tags is now generally available",
+    "url": "https://claude.com/changelog/project-tags-is-now-generally-available"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Skills from MCP servers are now generally available",
+    "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+    "date": "2026-12-18",
+    "text": "Claude Code 2.1.348 to 2.1.353",
+    "url": "https://code.claude.com/docs/en/changelog#2-1-353"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Claude Sheets is now generally available",
+    "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Claude Whiteboards is now generally available",
+    "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Claude Motion is now generally available",
+    "url": "https://claude.com/changelog/claude-motion-is-now-generally-available"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Claude Data certified queries and live sharing now generally available",
+    "url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Smart Reports MCP is now available in beta",
+    "url": "https://claude.com/changelog/smart-reports-mcp"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+    "url": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Dictate with quick write",
+    "url": "https://claude.com/changelog/dictate-with-quick-write"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Claude can now translate conversations out loud",
+    "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Usage and estimated spend views are now available in Claude for Government",
+    "url": "https://claude.com/changelog/government-usage-and-spend-views"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Introducing Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Rethinking Claude Code best practices",
+    "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+  },
+  {
+    "date": "2026-12-16",
+    "text": "Advancing the Model Hardware Standard with Arm",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+    "date": "2026-12-15",
+    "text": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+  },
+  {
     "date": "2026-12-14",
     "text": "Claude Code 2.1.333 to 2.1.347",
     "url": "https://code.claude.com/docs/en/changelog#2-1-347"
