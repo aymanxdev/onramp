@@ -102,6 +102,46 @@
    "title": "Claude Data certified queries and live sharing now generally available"
   },
   {
+   "key": "https://claude.com/changelog/monthly-recap-comes-to-phones",
+   "date": "2026-11-24",
+   "title": "Monthly recap is now available on mobile"
+  },
+  {
+   "key": "https://claude.com/changelog/mcp-servers-now-deliver-skills",
+   "date": "2026-11-24",
+   "title": "MCP servers now deliver skills"
+  },
+  {
+   "key": "https://claude.com/changelog/mcp-elicitation",
+   "date": "2026-11-24",
+   "title": "MCP elicitation is now generally available"
+  },
+  {
+   "key": "https://claude.com/changelog/install-claude-artifacts-as-apps",
+   "date": "2026-11-24",
+   "title": "Install Claude artifacts as apps"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
+   "date": "2026-11-24",
+   "title": "Claude Sonnet 4.6 leaves the model selector December 8"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-security-plugin-triages-findings",
+   "date": "2026-11-24",
+   "title": "Claude Security plugin triages findings"
+  },
+  {
+   "key": "https://claude.com/changelog/cards-come-to-iphone-and-android",
+   "date": "2026-11-24",
+   "title": "Quiz, translation, and link cards on mobile"
+  },
+  {
+   "key": "https://claude.com/changelog/background-mcp-tasks-come-to-claude-code-on-the-web",
+   "date": "2026-11-24",
+   "title": "MCP tools start background tasks"
+  },
+  {
    "key": "2026-11-24|send-files-to-connected-apps-and-save-files-from-them-beta",
    "date": "2026-11-24",
    "title": "Send files to connected apps and save files from them (beta)"
@@ -117,6 +157,66 @@
    "title": "Install artifacts as apps (beta)"
   },
   {
+   "key": "https://claude.com/changelog/enterprise-frontier-safeguards-is-now-available-in-beta",
+   "date": "2026-11-23",
+   "title": "Enterprise Frontier Safeguards (EFS) is now in public beta"
+  },
+  {
+   "key": "https://claude.com/changelog/earlier-claude-security-version-retires",
+   "date": "2026-11-23",
+   "title": "Earlier Claude Security version retires"
+  },
+  {
+   "key": "https://claude.com/changelog/code-mode-on-cloud-providers",
+   "date": "2026-11-23",
+   "title": "Code Mode is now available on cloud providers"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-ship-unblocks-pull-requests",
+   "date": "2026-11-23",
+   "title": "Claude Ship is now available in beta"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-opus-4-5-is-deprecated",
+   "date": "2026-11-23",
+   "title": "Claude Opus 4.5 is now deprecated"
+  },
+  {
+   "key": "https://claude.com/changelog/plugins-page",
+   "date": "2026-11-20",
+   "title": "Plugins, skills, and connectors move to one Plugins page"
+  },
+  {
+   "key": "https://claude.com/changelog/enterprise-admin-console-adds-products",
+   "date": "2026-11-20",
+   "title": "Enterprise Admin Console adds Claude Code and Claude for Excel, PowerPoint, Word, and Outlook"
+  },
+  {
+   "key": "https://claude.com/changelog/cyber-verification-program-constrained-product-applications",
+   "date": "2026-11-20",
+   "title": "Cyber Verification Program now takes constrained product applications"
+  },
+  {
+   "key": "https://claude.com/changelog/computer-use-beta-team-enterprise",
+   "date": "2026-11-20",
+   "title": "Computer use in beta for Team and Enterprise"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-for-ios-design-refresh",
+   "date": "2026-11-20",
+   "title": "Claude for iOS gets a new look"
+  },
+  {
+   "key": "https://claude.com/changelog/charts-in-claude-code",
+   "date": "2026-11-20",
+   "title": "Claude Code can now draw charts in the terminal"
+  },
+  {
+   "key": "https://claude.com/changelog/analytics-api-session-counting",
+   "date": "2026-11-20",
+   "title": "Claude Enterprise Analytics API changes session counting"
+  },
+  {
    "key": "2026-11-20|computer-use-beta-for-team-and-enterprise-plans",
    "date": "2026-11-20",
    "title": "Computer use (beta) for Team and Enterprise plans"
@@ -127,9 +227,79 @@
    "title": "A refreshed look for Claude Mobile"
   },
   {
+   "key": "https://claude.com/changelog/design-and-slides-in-claude-desktop-beta",
+   "date": "2026-11-19",
+   "title": "Design and Slides in beta on Claude Desktop with a third-party provider"
+  },
+  {
+   "key": "https://claude.com/changelog/console-new-navigation",
+   "date": "2026-11-18",
+   "title": "Claude Console gets new navigation"
+  },
+  {
+   "key": "https://claude.com/changelog/block-files-and-email-by-sensitivity-label",
+   "date": "2026-11-18",
+   "title": "Block files and email from Claude by sensitivity label"
+  },
+  {
+   "key": "https://claude.com/changelog/linked-billing-beta",
+   "date": "2026-11-17",
+   "title": "Linked billing is now available in beta"
+  },
+  {
+   "key": "https://claude.com/changelog/latest-release-channel-in-claude-desktop",
+   "date": "2026-11-17",
+   "title": "Latest release channel in Claude Desktop"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-for-outlook-generally-available",
+   "date": "2026-11-17",
+   "title": "Claude for Outlook is now generally available"
+  },
+  {
    "key": "2026-11-17|choose-a-release-channel-in-claude-desktop",
    "date": "2026-11-17",
    "title": "Choose a release channel in Claude Desktop"
+  },
+  {
+   "key": "https://claude.com/changelog/unified-claude-on-by-default-enterprise",
+   "date": "2026-11-16",
+   "title": "Unified Claude default-on for Enterprise"
+  },
+  {
+   "key": "https://claude.com/changelog/share-threads-by-link",
+   "date": "2026-11-13",
+   "title": "Share project threads by link"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-code-desktop-themes",
+   "date": "2026-11-13",
+   "title": "Theme Claude Code on desktop"
+  },
+  {
+   "key": "https://claude.com/changelog/unified-claude-team-plans",
+   "date": "2026-11-12",
+   "title": "Unified Claude is now available on Team plans"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-reads-gmail-attachments",
+   "date": "2026-11-12",
+   "title": "Work with your Gmail attachments in Claude"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-meetings-beta",
+   "date": "2026-11-12",
+   "title": "Claude Meetings is now available in beta"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-for-manufacturing",
+   "date": "2026-11-12",
+   "title": "Claude for Manufacturing is now available"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-code-code-mode",
+   "date": "2026-11-12",
+   "title": "Code Mode trims tool output in Claude Code"
   },
   {
    "key": "2026-11-12|add-claude-to-your-meetings",
@@ -137,9 +307,109 @@
    "title": "Add Claude to your meetings"
   },
   {
+   "key": "https://claude.com/changelog/unified-claude-desktop-on-by-default",
+   "date": "2026-11-10",
+   "title": "Unified Claude on by default on third-party clouds"
+  },
+  {
+   "key": "https://claude.com/changelog/interactive-connectors-full-tool",
+   "date": "2026-11-10",
+   "title": "Interactive connectors can now open the whole tool in Claude"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-whiteboards-beta",
+   "date": "2026-11-10",
+   "title": "Claude Whiteboards is now available in beta"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-sheets-beta",
+   "date": "2026-11-10",
+   "title": "Claude Sheets is now available in beta"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-data-generally-available",
+   "date": "2026-11-10",
+   "title": "Claude Dashboards is now generally available as Claude Data"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-code-settings-by-group",
+   "date": "2026-11-10",
+   "title": "Claude Code settings by group"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-code-fast-mode-google-cloud",
+   "date": "2026-11-10",
+   "title": "Fast mode in Claude Code is now supported on Google Cloud"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-api-adds-ramp-limits",
+   "date": "2026-11-10",
+   "title": "Claude API adds ramp limits"
+  },
+  {
+   "key": "https://claude.com/changelog/artifacts-for-claude-code-zero-data-retention",
+   "date": "2026-11-10",
+   "title": "Artifacts for organizations with Claude Code Zero Data Retention"
+  },
+  {
+   "key": "https://claude.com/changelog/fast-mode-fable-5-2",
+   "date": "2026-11-09",
+   "title": "Fast mode is now available for Claude Fable 5.2"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2",
+   "date": "2026-11-09",
+   "title": "Claude Fable 5.2 and Claude Mythos 5.2"
+  },
+  {
+   "key": "https://claude.com/changelog/project-tags",
+   "date": "2026-11-06",
+   "title": "Project tags show Claude Enterprise spend by cost code"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-code-mcp-tasks",
+   "date": "2026-11-06",
+   "title": "Claude Code keeps working while an MCP server runs a long job"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-code-deny-instead-of-prompting",
+   "date": "2026-11-06",
+   "title": "Claude Code can now keep working instead of stopping at a permission prompt"
+  },
+  {
    "key": "2026-11-06|track-spend-by-cost-code-with-project-tags-beta",
    "date": "2026-11-06",
    "title": "Track spend by cost code with project tags (beta)"
+  },
+  {
+   "key": "https://claude.com/changelog/sign-out-everywhere",
+   "date": "2026-11-05",
+   "title": "Sign a member out of Claude by API"
+  },
+  {
+   "key": "https://claude.com/changelog/personal-finance-beta",
+   "date": "2026-11-05",
+   "title": "Personal Finance in Claude is now available in beta"
+  },
+  {
+   "key": "https://claude.com/changelog/ip-allowlist-self-serve",
+   "date": "2026-11-05",
+   "title": "Set up your own IP allowlist in the Claude Console"
+  },
+  {
+   "key": "https://claude.com/changelog/enterprise-security-center",
+   "date": "2026-11-05",
+   "title": "The security center is now available in beta for Claude Enterprise"
+  },
+  {
+   "key": "https://claude.com/changelog/desktop-admin-controls",
+   "date": "2026-11-05",
+   "title": "Set Claude Desktop controls from Organization settings"
+  },
+  {
+   "key": "https://claude.com/changelog/centralized-management",
+   "date": "2026-11-05",
+   "title": "Centralized management is now available in beta"
   },
   {
    "key": "2026-11-05|personal-finance-in-claude",
