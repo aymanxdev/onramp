@@ -14,7 +14,7 @@
 import { CatalogueDraftSchema, type CatalogueDraft } from '../../functions/llm/schema'
 import type { LlmAdapter } from '../../functions/llm/types'
 
-export const MODEL_CALL_CAP = 20
+export const MODEL_CALL_CAP = 120
 
 export type SourceItem = {
   key: string
@@ -221,7 +221,7 @@ function modelFeature(
 
 /**
  * Draft every item. Items are handled in the order given; the model is called for at most
- * `cap` of them (default 20), and the rest get stubs. Never throws.
+ * `cap` of them (default 120), and the rest get stubs. Never throws.
  */
 export async function draftItems(
   items: SourceItem[],

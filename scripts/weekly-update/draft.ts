@@ -3,7 +3,7 @@
  * run with Node by `python -m pipeline.weekly_update run`:
  *
  *   node scripts/weekly-update/dist/draft.mjs --items new-items.json --known known.json \
- *        --date 2026-10-19 --out drafts.json [--stubs-only] [--cap 20]
+ *        --date 2026-10-19 --out drafts.json [--stubs-only] [--cap 120]
  *
  * Reads CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_AI_TOKEN (and optionally LLM_MODEL) from the
  * environment. Without both it writes stubs, so the job never fails for lack of credentials.

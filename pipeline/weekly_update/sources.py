@@ -22,7 +22,7 @@ import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qsl, urlencode, urljoin, urlparse, urlunparse
 
 import yaml
 
@@ -56,14 +56,37 @@ class Source:
     url: str
     parser: str
     kind: str
+    pages: int = 1
+
+
+MAX_PAGES = 10
+
+
+def valid_pages(value: object) -> bool:
+    """`pages` must be a whole number from 1 to MAX_PAGES (a bool is not a number here)."""
+    return isinstance(value, int) and not isinstance(value, bool) and 1 <= value <= MAX_PAGES
 
 
 def load_sources(path: Path) -> list[Source]:
     data = yaml.safe_load(Path(path).read_text(encoding="utf-8"))
-    return [
-        Source(id=s["id"], name=s.get("name", s["id"]), url=s["url"], parser=s["parser"], kind=s["kind"])
-        for s in data["sources"]
-    ]
+    out = []
+    for s in data["sources"]:
+        pages = s.get("pages", 1)
+        if not valid_pages(pages):
+            raise ValueError(f"source {s.get('id')!r}: pages must be a whole number from 1 to {MAX_PAGES}, got {pages!r}")
+        out.append(Source(id=s["id"], name=s.get("name", s["id"]), url=s["url"], parser=s["parser"],
+                          kind=s["kind"], pages=pages))
+    return out
+
+
+def page_url(url: str, page: int) -> str:
+    """The source URL with page=N merged into its query string (page 1 is the URL itself)."""
+    if page <= 1:
+        return url
+    parts = urlparse(url)
+    query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if k != "page"]
+    query.append(("page", str(page)))
+    return urlunparse(parts._replace(query=urlencode(query)))
 
 
 def fetch(url: str, timeout: int = REQUEST_TIMEOUT_SECONDS, attempts: int = FETCH_ATTEMPTS) -> str:
@@ -391,22 +414,28 @@ PARSER_NAMES = frozenset(PARSERS)
 
 
 def fetch_source(source: Source, fetcher: Callable[[str], str] = fetch) -> tuple[list[Item], str | None]:
-    """Fetch and parse one source. Never raises: returns (items, None) or ([], reason)."""
-    try:
-        html = fetcher(source.url)
-    except FetchError as e:
-        return [], f"fetch failed: {e}"
-    except Exception as e:  # noqa: BLE001 - a source must never take the run down
-        return [], f"fetch failed: {type(e).__name__}: {e}"
+    """Fetch and parse one source (all its pages). Never raises: returns (items, None) or ([], reason).
+    Any page failing fails the whole source, so a partial read is never recorded as seen."""
     parser = PARSERS.get(source.parser)
     if parser is None:
         return [], f"unknown parser {source.parser!r}"
-    try:
-        items = parser(html, source.url.rstrip("/"))
-    except ParseError as e:
-        return [], f"parse failed: {e}"
-    except Exception as e:  # noqa: BLE001
-        return [], f"parse failed: {type(e).__name__}: {e}"
+    if not valid_pages(source.pages):
+        return [], f"invalid pages value {source.pages!r}"
+    items: list[Item] = []
+    for page in range(1, source.pages + 1):
+        label = f" (page {page})" if source.pages > 1 else ""
+        try:
+            html = fetcher(page_url(source.url, page))
+        except FetchError as e:
+            return [], f"fetch failed{label}: {e}"
+        except Exception as e:  # noqa: BLE001 - a source must never take the run down
+            return [], f"fetch failed{label}: {type(e).__name__}: {e}"
+        try:
+            items.extend(parser(html, source.url.rstrip("/")))
+        except ParseError as e:
+            return [], f"parse failed{label}: {e}"
+        except Exception as e:  # noqa: BLE001
+            return [], f"parse failed{label}: {type(e).__name__}: {e}"
     # Drop links that leave the source host (e.g. "//other.example/x") and duplicate keys.
     seen: set[str] = set()
     unique = []
