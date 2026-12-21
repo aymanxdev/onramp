@@ -35,11 +35,11 @@ The job SHALL split each source into dated items, each with a stable key, a titl
 - **THEN** the job rebuilds that same branch from `main`, includes every item still missing from the snapshots on `main`, and updates the existing pull request instead of opening another
 
 ### Requirement: Capped AI drafting
-For each new item from a `release-notes` source the job SHALL draft one `features` entry and one `changelog` entry, using the adapter function `draftCatalogueEntry`. Items from `news`, `blog` and `changelog` sources SHALL get a changelog entry only, with no model call and no `features` entry. The job SHALL make at most 20 model calls per run. Release-note items beyond the cap, or that the model fails to draft, SHALL get a plain stub entry instead.
+For each new item from a `release-notes` source the job SHALL draft one `features` entry and one `changelog` entry, using the adapter function `draftCatalogueEntry`. Items from `news`, `blog` and `changelog` sources SHALL get a changelog entry only, with no model call and no `features` entry. The job SHALL make at most 120 model calls per run. Release-note items beyond the cap, or that the model fails to draft, SHALL get a plain stub entry instead.
 
 #### Scenario: Cap reached
-- **WHEN** a run has 25 new release-note items
-- **THEN** the first 20 are drafted with the model, the remaining 5 get stub entries, and the pull request body says so
+- **WHEN** a run has 125 new release-note items
+- **THEN** the first 120 are drafted with the model, the remaining 5 get stub entries, and the pull request body says so
 
 #### Scenario: No AI credentials configured
 - **WHEN** the AI secrets are missing
@@ -127,3 +127,14 @@ Wherever the app shows a feature's plans, a feature with no plans SHALL show "Ch
 #### Scenario: Feature without plans on the Radar
 - **WHEN** a published feature has an empty `plans` list
 - **THEN** the Radar shows "Check plans on the official page" with the official link and no plan names
+
+### Requirement: Paged sources
+A source MAY set `pages` from 1 to 10 (default 1). The job SHALL then also read that source URL with `page=2` up to `page=N` added, merge the items and drop duplicate keys. If any page fails to fetch or parse, the whole source SHALL count as failed for that run.
+
+#### Scenario: Busy week across pages
+- **WHEN** the release notes source sets `pages: 8` and 45 entries were posted since the last run
+- **THEN** all 45 are read and compared with the snapshot, not only the 20 on the first page
+
+#### Scenario: One page fails
+- **WHEN** page 3 of a paged source fails to fetch
+- **THEN** no item from that source is proposed or recorded as seen, and the source problem is reported
