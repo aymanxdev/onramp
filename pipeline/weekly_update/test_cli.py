@@ -21,7 +21,7 @@ from weekly_update import sources as S  # noqa: E402
 
 FIXTURES = HERE / "fixtures"
 PAGES = {
-    "https://support.claude.com/en/articles/12138966-release-notes": "release-notes.html",
+    "https://claude.com/changelog": "claude-changelog.html",
     "https://claude.dev": "claude-dev.html",
     "https://www.anthropic.com/news": "anthropic-news.html",
     "https://code.claude.com/docs/en/changelog": "claude-code-changelog.html",
@@ -123,7 +123,7 @@ class CliTests(unittest.TestCase):
         self.assertEqual(summary["title"], "[Weekly update] 2026-10-19: 4 new items")
         self.assertEqual((self.out / "pr-title.txt").read_text().strip(), summary["title"])
         body = (self.out / "pr-body.md").read_text()
-        self.assertIn("Haiku 5.5 launch", body)
+        self.assertIn("Privacy mode for Personal Finance", body)
         self.assertIn("Facts to confirm", body)
         cat = yaml.safe_load(self.cat.read_text(encoding="utf-8"))
         base = yaml.safe_load((HERE.parent / "catalogue.yaml").read_text(encoding="utf-8"))

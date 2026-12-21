@@ -219,6 +219,42 @@ def parse_support_release_notes(html: str, base_url: str) -> list[Item]:
 
 
 # ---------------------------------------------------------------------------
+# claude.com/changelog: the Claude release notes. One <article> per entry with a date
+# span, an <h2> link to the entry and a summary paragraph. The key is the full URL.
+# ---------------------------------------------------------------------------
+
+def _plain_dashes(text: str) -> str:
+    """The catalogue forbids em and en dashes, so entries copied from titles use a hyphen."""
+    return re.sub(r"\s*[\u2013\u2014]\s*", lambda m: " - " if " " in m[0] else "-", text)
+
+
+def parse_claude_changelog(html: str, base_url: str) -> list[Item]:
+    root = parse_html(html)
+    items: list[Item] = []
+    seen: set[str] = set()
+    for article in root.find_all(lambda n: n.tag == "article"):
+        link = article.find(lambda n: n.tag == "h2")
+        link = link.find(lambda n: n.tag == "a" and bool(n.attrs.get("href"))) if link is not None else None
+        if link is None:
+            continue
+        date_node = article.find(lambda n: n.tag == "span" and n.has_class_containing("postDate"))
+        date = parse_date(date_node.inline_text()) if date_node is not None else None
+        if date is None:
+            continue
+        url = urljoin(base_url, link.attrs["href"])
+        if url in seen:
+            continue
+        seen.add(url)
+        title = _plain_dashes(link.inline_text())
+        summary = article.find(lambda n: n.tag == "p")
+        text = f"{title}\n{_plain_dashes(summary.inline_text())}" if summary is not None else title
+        items.append(_item(url, title, date, url, text))
+    if not items:
+        raise ParseError("no dated changelog entries found")
+    return items
+
+
+# ---------------------------------------------------------------------------
 # claude.dev: a list of post cards, each an <a href="/blog/..."> with a title and
 # (except the featured post) a date. The featured post's date is in the page data.
 # ---------------------------------------------------------------------------
@@ -345,7 +381,8 @@ def parse_claude_code_changelog(html: str, base_url: str) -> list[Item]:
 
 
 PARSERS: dict[str, Callable[[str, str], list[Item]]] = {
-    "support-release-notes": parse_support_release_notes,
+    "support-release-notes": parse_support_release_notes,  # legacy layout, no source uses it now
+    "claude-changelog": parse_claude_changelog,
     "claude-dev": parse_claude_dev,
     "anthropic-news": parse_anthropic_news,
     "claude-code-changelog": parse_claude_code_changelog,

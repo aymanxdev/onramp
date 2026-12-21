@@ -32,7 +32,7 @@ class ParseDateTests(unittest.TestCase):
         self.assertIsNone(S.parse_date("February 30, 2026"))
 
 
-class ReleaseNotesTests(unittest.TestCase):
+class LegacySupportReleaseNotesTests(unittest.TestCase):
     def setUp(self):
         self.items = S.parse_support_release_notes(
             fixture("release-notes.html"), "https://support.claude.com/en/articles/12138966-release-notes"
@@ -60,6 +60,37 @@ class ReleaseNotesTests(unittest.TestCase):
     def test_no_article_is_a_parse_error(self):
         with self.assertRaises(S.ParseError):
             S.parse_support_release_notes("<html><body><p>hi</p></body></html>", "https://x")
+
+
+class ClaudeChangelogTests(unittest.TestCase):
+    BASE = "https://claude.com/changelog"
+
+    def setUp(self):
+        self.items = S.parse_claude_changelog(fixture("claude-changelog.html"), self.BASE)
+
+    def test_each_article_is_one_dated_item(self):
+        self.assertEqual(len(self.items), 5)
+        item = next(i for i in self.items if i["title"] == "Transfer files with connectors")
+        self.assertEqual(item["date"], "2026-12-18")
+        self.assertEqual(item["url"], "https://claude.com/changelog/files-now-work-with-connectors")
+        self.assertEqual(item["key"], item["url"])
+
+    def test_title_entities_are_decoded_and_text_has_the_summary(self):
+        self.assertTrue(all("&#" not in i["title"] + i["text"] for i in self.items))
+        for i in self.items:
+            self.assertNotEqual(i["text"], i["title"])
+            self.assertTrue(i["text"].startswith(i["title"]))
+
+    def test_en_dashes_in_titles_become_hyphens(self):
+        self.assertIn("Also shipped this week: December 14-18", [i["title"] for i in self.items])
+
+    def test_keys_are_unique_and_urls_stay_on_the_host(self):
+        self.assertEqual(len({i["key"] for i in self.items}), len(self.items))
+        self.assertTrue(all(S.same_host(i["url"], self.BASE) for i in self.items))
+
+    def test_no_entries_is_a_parse_error(self):
+        with self.assertRaises(S.ParseError):
+            S.parse_claude_changelog("<html></html>", self.BASE)
 
 
 class ClaudeDevTests(unittest.TestCase):
