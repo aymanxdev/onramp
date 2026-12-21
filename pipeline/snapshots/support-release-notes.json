@@ -2,6 +2,51 @@
  "source": "support-release-notes",
  "items": [
   {
+   "key": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
+   "date": "2026-12-21",
+   "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6"
+  },
+  {
+   "key": "https://claude.com/changelog/structured-outputs-v2",
+   "date": "2026-12-21",
+   "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6"
+  },
+  {
+   "key": "https://claude.com/changelog/design-3d-parts-in-claude",
+   "date": "2026-12-21",
+   "title": "Introducing Claude 3D Builds, now in beta"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+   "date": "2026-12-21",
+   "title": "Thinking is always on in Claude Sonnet 5.6"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "date": "2026-12-21",
+   "title": "Claude Opus 5.6 requires data retention by default"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6"
+  },
+  {
+   "key": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+   "date": "2026-12-21",
+   "title": "You can now choose a model and effort level in Claude Duet"
+  },
+  {
+   "key": "https://claude.com/changelog/better-time-estimates",
+   "date": "2026-12-21",
+   "title": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6"
+  },
+  {
+   "key": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+   "date": "2026-12-21",
+   "title": "Admin API now returns Claude Academy enrollments"
+  },
+  {
    "key": "https://claude.com/changelog/also-shipped-december-14-2026",
    "date": "2026-12-19",
    "title": "Also shipped this week: December 14-18"

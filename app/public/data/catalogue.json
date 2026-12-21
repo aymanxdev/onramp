@@ -1080,6 +1080,71 @@
       "date": "2026-11-30",
       "text": "Local code reviews in Claude Code now follow REVIEW.md",
       "url": "https://claude.com/changelog/code-review-follows-review-md"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "You can now choose a model and effort level in Claude Duet",
+      "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://claude.com/changelog/better-time-estimates"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Thinking is always on in Claude Sonnet 5.6",
+      "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://claude.com/changelog/structured-outputs-v2"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://claude.com/changelog/thinking-summaries-no-longer-stream"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Introducing Claude 3D Builds, now in beta",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Admin API now returns Claude Academy enrollments",
+      "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Getting the most out of Opus 5.6",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
     }
   ],
   "connectors": [
@@ -5315,6 +5380,273 @@
       "weight": 5,
       "whatItIs": "Claude Code automatically detects and adheres to the coding standards and review instructions defined in a REVIEW.md file located in your repository's root directory.",
       "whoItIsFor": "For people who want to automate consistent code reviews based on team standards."
+    },
+    {
+      "bullets": [
+        "Select the model that best suits your task",
+        "Adjust effort levels to balance speed and depth",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "customisation",
+        "model selection",
+        "New"
+      ],
+      "id": "customisable-model-and-effort-in-claude",
+      "introduces": [],
+      "name": "Customisable model and effort in Claude Duet",
+      "officialUrl": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "pitfalls": [],
+      "plainWords": "You can now select specific models and levels of effort when using Claude Duet.",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "Use Claude Duet to help me draft a project plan, using the high effort setting for maximum detail.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "Users can now tailor their experience in Claude Duet by choosing a preferred model and adjusting the effort level for tasks.",
+      "whoItIsFor": "For people who want more control over how Claude Duet processes their requests."
+    },
+    {
+      "bullets": [
+        "More realistic task duration predictions",
+        "Improved workflow management",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "productivity",
+        "planning",
+        "New"
+      ],
+      "id": "improved-time-estimates",
+      "introduces": [],
+      "name": "Improved time estimates",
+      "officialUrl": "https://claude.com/changelog/better-time-estimates",
+      "pitfalls": [
+        "Estimates are still predictions and may vary based on task complexity"
+      ],
+      "plainWords": "Claude now provides more accurate predictions of how long tasks will take to complete.",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "How long will it take you to analyse this dataset and write a summary?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "The models Opus 5.6 and Sonnet 5.6 have been updated to provide more realistic time estimates for their own processing and task completion.",
+      "whoItIsFor": "For people who want to better plan their workflow and manage expectations when using Claude."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "claude-opus-5-6-requires-data-retention",
+      "introduces": [],
+      "name": "Claude Opus 5.6 requires data retention by default",
+      "officialUrl": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "pitfalls": [],
+      "plainWords": "Claude Opus 5.6 requires data retention by default",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "Improved accuracy through internal reasoning",
+        "Consistent depth of thought in every interaction",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "reasoning",
+        "model update",
+        "New"
+      ],
+      "id": "always-on-thinking-in-claude-sonnet-5-6",
+      "introduces": [
+        "reflect"
+      ],
+      "name": "Always-on thinking in Claude Sonnet 5.6",
+      "officialUrl": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+      "pitfalls": [
+        "May take slightly longer to generate responses due to the reasoning process"
+      ],
+      "plainWords": "Claude Sonnet 5.6 now uses internal reasoning by default for every response.",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Solve this complex logic puzzle: if all Bloops are Blips and some Blips are Blops, are all Bloops definitely Blops?",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "The latest Sonnet model has reasoning capabilities enabled automatically, meaning it processes complex thoughts before providing an answer.",
+      "whoItIsFor": "For people who want more thoughtful and accurate responses from their AI."
+    },
+    {
+      "bullets": [
+        "Requires schema validation in your application",
+        "Affects model switching workflows",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "API updates",
+        "Data formatting",
+        "New"
+      ],
+      "id": "structured-output-changes",
+      "introduces": [],
+      "name": "Structured output changes",
+      "officialUrl": "https://claude.com/changelog/structured-outputs-v2",
+      "pitfalls": [
+        "Outputs may deviate from your expected JSON structure"
+      ],
+      "plainWords": "New model versions no longer guarantee that outputs will perfectly match a provided schema.",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "No prompt required; this is a change to how the model handles technical schema instructions via the API.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A change in how Claude Opus 5.6 and Sonnet 5.6 handle structured data, meaning the model may not strictly adhere to a predefined schema format.",
+      "whoItIsFor": "For people who use the API to generate data in specific formats like JSON."
+    },
+    {
+      "bullets": [
+        "Faster reading of reasoning summaries",
+        "Reduced visual distraction from streaming text",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "user interface",
+        "reasoning",
+        "New"
+      ],
+      "id": "instant-thinking-summaries",
+      "introduces": [],
+      "name": "Instant thinking summaries",
+      "officialUrl": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
+      "pitfalls": [
+        "You will no longer see the thought process develop in real time"
+      ],
+      "plainWords": "Summaries of Claude's internal reasoning process now appear all at once instead of streaming bit by bit.",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Explain the complex physics of black holes and show your thinking process.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A change to how Claude Opus 5.6 and Claude Sonnet 5.6 present thinking summaries, delivering the full text immediately rather than character by character.",
+      "whoItIsFor": "For people who prefer to read the full reasoning summary in one go rather than watching it type out."
+    },
+    {
+      "bullets": [
+        "Generate 3D models from text",
+        "Refine and test designs",
+        "Prepare objects for building"
+      ],
+      "forChips": [
+        "3D design",
+        "prototyping",
+        "New"
+      ],
+      "id": "claude-3d-builds",
+      "introduces": [
+        "custom-visuals"
+      ],
+      "name": "Claude 3D Builds",
+      "officialUrl": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "pitfalls": [
+        "Models may require manual adjustment for precise engineering"
+      ],
+      "plainWords": "Create and refine three dimensional models using text descriptions.",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "published",
+      "surface": [
+        "design"
+      ],
+      "tryPrompt": "Design a minimalist wooden desk lamp with a geometric base and a spherical shade.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "A tool that generates 3D designs based on your descriptions, allowing you to test and adjust models for physical or digital construction.",
+      "whoItIsFor": "For people who want to turn ideas into three dimensional digital models."
+    },
+    {
+      "bullets": [
+        "Enhanced reasoning capabilities",
+        "Improved coding performance",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "model update",
+        "intelligence",
+        "New"
+      ],
+      "id": "claude-5-6-models",
+      "introduces": [],
+      "name": "Claude 5.6 Models",
+      "officialUrl": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "pitfalls": [],
+      "plainWords": "Newer, more intelligent versions of Claude Opus and Sonnet are now available.",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "Write a complex Python script to automate data analysis from a CSV file.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "An update to the Claude model family, providing improved reasoning and performance for professional tasks and programming.",
+      "whoItIsFor": "For people who need advanced intelligence for complex coding or professional workflows."
+    },
+    {
+      "bullets": [
+        "Track course completion dates",
+        "Monitor member enrolment status",
+        "Manage organisational learning"
+      ],
+      "forChips": [
+        "Admin API",
+        "Enterprise",
+        "New"
+      ],
+      "id": "claude-academy-admin-api-integration",
+      "introduces": [],
+      "name": "Claude Academy Admin API integration",
+      "officialUrl": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+      "pitfalls": [],
+      "plainWords": "Administrators can now track Claude Academy course progress through the Admin API.",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "published",
+      "surface": [
+        "api"
+      ],
+      "tryPrompt": "No prompt required. This is an API update for administrators to query enrolment data.",
+      "verifiedOn": "2026-12-21",
+      "weight": 5,
+      "whatItIs": "The Admin API has been updated to provide visibility into Claude Academy enrollments, including current status and completion dates for relevant courses within an organisation.",
+      "whoItIsFor": "For people who manage Claude Enterprise organisations and want to monitor employee training."
     }
   ],
   "lighthouse": {

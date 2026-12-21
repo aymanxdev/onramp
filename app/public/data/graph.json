@@ -958,6 +958,11 @@
       "type": "introduces"
     },
     {
+      "source": "feature:always-on-thinking-in-claude-sonnet-5-6",
+      "target": "capability:reflect",
+      "type": "introduces"
+    },
+    {
       "source": "feature:artifact-invite-acceptance",
       "target": "capability:artifacts",
       "type": "introduces"
@@ -965,6 +970,11 @@
     {
       "source": "feature:chrome-reads-pdfs",
       "target": "capability:file-creation",
+      "type": "introduces"
+    },
+    {
+      "source": "feature:claude-3d-builds",
+      "target": "capability:custom-visuals",
       "type": "introduces"
     },
     {
@@ -1911,6 +1921,16 @@
       "type": "feature"
     },
     {
+      "id": "feature:always-on-thinking-in-claude-sonnet-5-6",
+      "name": "Always-on thinking in Claude Sonnet 5.6",
+      "officialUrl": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+      "ref": "always-on-thinking-in-claude-sonnet-5-6",
+      "shippedOn": "2026-12-21",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
       "id": "feature:artifact-invite-acceptance",
       "name": "Artifact invite acceptance",
       "officialUrl": "https://claude.com/changelog/accept-artifact-invites-existing-account",
@@ -1998,6 +2018,34 @@
       "shippedOn": "2026-08-24",
       "surface": "chrome",
       "tint": "cowork",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-3d-builds",
+      "name": "Claude 3D Builds",
+      "officialUrl": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "ref": "claude-3d-builds",
+      "shippedOn": "2026-12-21",
+      "surface": "design",
+      "tint": "design",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-5-6-models",
+      "name": "Claude 5.6 Models",
+      "officialUrl": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "ref": "claude-5-6-models",
+      "shippedOn": "2026-12-21",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-academy-admin-api-integration",
+      "name": "Claude Academy Admin API integration",
+      "officialUrl": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+      "ref": "claude-academy-admin-api-integration",
+      "shippedOn": "2026-12-21",
+      "surface": "api",
+      "tint": "neutral",
       "type": "feature"
     },
     {
@@ -2126,6 +2174,14 @@
       "officialUrl": "https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud",
       "ref": "claude-mythos-5-2-in-aws-govcloud",
       "shippedOn": "2026-11-30",
+      "type": "feature"
+    },
+    {
+      "id": "feature:claude-opus-5-6-requires-data-retention",
+      "name": "Claude Opus 5.6 requires data retention by default",
+      "officialUrl": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "ref": "claude-opus-5-6-requires-data-retention",
+      "shippedOn": "2026-12-21",
       "type": "feature"
     },
     {
@@ -2276,6 +2332,14 @@
       "officialUrl": "https://claude.com/changelog/unified-claude-works-with-cmek",
       "ref": "customer-managed-encryption-keys",
       "shippedOn": "2026-12-09",
+      "type": "feature"
+    },
+    {
+      "id": "feature:customisable-model-and-effort-in-claude",
+      "name": "Customisable model and effort in Claude Duet",
+      "officialUrl": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "ref": "customisable-model-and-effort-in-claude",
+      "shippedOn": "2026-12-21",
       "type": "feature"
     },
     {
@@ -2445,6 +2509,14 @@
       "type": "feature"
     },
     {
+      "id": "feature:improved-time-estimates",
+      "name": "Improved time estimates",
+      "officialUrl": "https://claude.com/changelog/better-time-estimates",
+      "ref": "improved-time-estimates",
+      "shippedOn": "2026-12-21",
+      "type": "feature"
+    },
+    {
       "id": "feature:in-artifact-prompting",
       "name": "In-artifact prompting",
       "officialUrl": "https://claude.com/changelog/ask-claude-inside-artifacts-beta",
@@ -2470,6 +2542,16 @@
       "officialUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886",
       "ref": "install-artifacts-as-apps",
       "shippedOn": "2026-11-24",
+      "surface": "chat",
+      "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:instant-thinking-summaries",
+      "name": "Instant thinking summaries",
+      "officialUrl": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
+      "ref": "instant-thinking-summaries",
+      "shippedOn": "2026-12-21",
       "surface": "chat",
       "tint": "chat",
       "type": "feature"
@@ -3002,6 +3084,16 @@
       "shippedOn": "2026-12-15",
       "surface": "code",
       "tint": "code",
+      "type": "feature"
+    },
+    {
+      "id": "feature:structured-output-changes",
+      "name": "Structured output changes",
+      "officialUrl": "https://claude.com/changelog/structured-outputs-v2",
+      "ref": "structured-output-changes",
+      "shippedOn": "2026-12-21",
+      "surface": "api",
+      "tint": "neutral",
       "type": "feature"
     },
     {

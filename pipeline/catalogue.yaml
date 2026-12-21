@@ -7403,6 +7403,266 @@ features:
   status: published
   introduces: []
   weight: 5
+# OWNER: confirm availability on the official page
+- id: customisable-model-and-effort-in-claude
+  name: Customisable model and effort in Claude Duet
+  # OWNER: choose surface
+  surface: []
+  plainWords: You can now select specific models and levels of effort when using Claude Duet.
+  whatItIs: Users can now tailor their experience in Claude Duet by choosing a preferred model and adjusting
+    the effort level for tasks.
+  whoItIsFor: For people who want more control over how Claude Duet processes their requests.
+  # OWNER: add a third chip
+  forChips:
+  - customisation
+  - model selection
+  - New
+  # OWNER: add a third bullet
+  bullets:
+  - Select the model that best suits your task
+  - Adjust effort levels to balance speed and depth
+  - See the official page for the details.
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-21'
+  plans: []
+  officialUrl: https://claude.com/changelog/choose-claude-duet-model-on-more-plans
+  tryPrompt: Use Claude Duet to help me draft a project plan, using the high effort setting for maximum
+    detail.
+  pitfalls: []
+  status: draft
+  introduces: []
+  weight: 5
+# OWNER: confirm availability on the official page
+- id: improved-time-estimates
+  name: Improved time estimates
+  # OWNER: choose surface
+  surface: []
+  plainWords: Claude now provides more accurate predictions of how long tasks will take to complete.
+  whatItIs: The models Opus 5.6 and Sonnet 5.6 have been updated to provide more realistic time estimates
+    for their own processing and task completion.
+  whoItIsFor: For people who want to better plan their workflow and manage expectations when using Claude.
+  # OWNER: add a third chip
+  forChips:
+  - productivity
+  - planning
+  - New
+  # OWNER: add a third bullet
+  bullets:
+  - More realistic task duration predictions
+  - Improved workflow management
+  - See the official page for the details.
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-21'
+  plans: []
+  officialUrl: https://claude.com/changelog/better-time-estimates
+  tryPrompt: How long will it take you to analyse this dataset and write a summary?
+  pitfalls:
+  - Estimates are still predictions and may vary based on task complexity
+  status: draft
+  introduces: []
+  weight: 5
+# OWNER: stub with no drafted wording. Write it from the official page, then set status to published
+# OWNER: confirm availability on the official page
+- id: claude-opus-5-6-requires-data-retention
+  name: Claude Opus 5.6 requires data retention by default
+  # OWNER: choose surface
+  surface: []
+  plainWords: Claude Opus 5.6 requires data retention by default
+  whatItIs: To be written from the official page.
+  whoItIsFor: For people who want to know what is new.
+  forChips:
+  - New
+  - Update
+  - Claude
+  bullets:
+  - To be written.
+  - To be written.
+  - To be written.
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-21'
+  plans: []
+  officialUrl: https://claude.com/changelog/claude-opus-5-6-data-retention
+  tryPrompt: To be written.
+  pitfalls: []
+  status: draft
+  introduces: []
+  weight: 5
+# OWNER: confirm availability on the official page
+- id: always-on-thinking-in-claude-sonnet-5-6
+  name: Always-on thinking in Claude Sonnet 5.6
+  surface:
+  - chat
+  plainWords: Claude Sonnet 5.6 now uses internal reasoning by default for every response.
+  whatItIs: The latest Sonnet model has reasoning capabilities enabled automatically, meaning it processes
+    complex thoughts before providing an answer.
+  whoItIsFor: For people who want more thoughtful and accurate responses from their AI.
+  # OWNER: add a third chip
+  forChips:
+  - reasoning
+  - model update
+  - New
+  # OWNER: add a third bullet
+  bullets:
+  - Improved accuracy through internal reasoning
+  - Consistent depth of thought in every interaction
+  - See the official page for the details.
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-21'
+  plans: []
+  officialUrl: https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on
+  tryPrompt: 'Solve this complex logic puzzle: if all Bloops are Blips and some Blips are Blops, are all
+    Bloops definitely Blops?'
+  pitfalls:
+  - May take slightly longer to generate responses due to the reasoning process
+  status: published
+  introduces:
+  - reflect
+  weight: 5
+# OWNER: confirm availability on the official page
+- id: structured-output-changes
+  name: Structured output changes
+  surface:
+  - api
+  plainWords: New model versions no longer guarantee that outputs will perfectly match a provided schema.
+  whatItIs: A change in how Claude Opus 5.6 and Sonnet 5.6 handle structured data, meaning the model may
+    not strictly adhere to a predefined schema format.
+  whoItIsFor: For people who use the API to generate data in specific formats like JSON.
+  # OWNER: add a third chip
+  forChips:
+  - API updates
+  - Data formatting
+  - New
+  # OWNER: add a third bullet
+  bullets:
+  - Requires schema validation in your application
+  - Affects model switching workflows
+  - See the official page for the details.
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-21'
+  plans: []
+  officialUrl: https://claude.com/changelog/structured-outputs-v2
+  tryPrompt: No prompt required; this is a change to how the model handles technical schema instructions
+    via the API.
+  pitfalls:
+  - Outputs may deviate from your expected JSON structure
+  status: published
+  introduces: []
+  weight: 5
+# OWNER: confirm availability on the official page
+- id: instant-thinking-summaries
+  name: Instant thinking summaries
+  surface:
+  - chat
+  plainWords: Summaries of Claude's internal reasoning process now appear all at once instead of streaming
+    bit by bit.
+  whatItIs: A change to how Claude Opus 5.6 and Claude Sonnet 5.6 present thinking summaries, delivering
+    the full text immediately rather than character by character.
+  whoItIsFor: For people who prefer to read the full reasoning summary in one go rather than watching
+    it type out.
+  # OWNER: add a third chip
+  forChips:
+  - user interface
+  - reasoning
+  - New
+  # OWNER: add a third bullet
+  bullets:
+  - Faster reading of reasoning summaries
+  - Reduced visual distraction from streaming text
+  - See the official page for the details.
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-21'
+  plans: []
+  officialUrl: https://claude.com/changelog/thinking-summaries-no-longer-stream
+  tryPrompt: Explain the complex physics of black holes and show your thinking process.
+  pitfalls:
+  - You will no longer see the thought process develop in real time
+  status: published
+  introduces: []
+  weight: 5
+# OWNER: confirm availability on the official page
+- id: claude-3d-builds
+  name: Claude 3D Builds
+  surface:
+  - design
+  plainWords: Create and refine three dimensional models using text descriptions.
+  whatItIs: A tool that generates 3D designs based on your descriptions, allowing you to test and adjust
+    models for physical or digital construction.
+  whoItIsFor: For people who want to turn ideas into three dimensional digital models.
+  # OWNER: add a third chip
+  forChips:
+  - 3D design
+  - prototyping
+  - New
+  bullets:
+  - Generate 3D models from text
+  - Refine and test designs
+  - Prepare objects for building
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-21'
+  plans: []
+  officialUrl: https://claude.com/changelog/design-3d-parts-in-claude
+  tryPrompt: Design a minimalist wooden desk lamp with a geometric base and a spherical shade.
+  pitfalls:
+  - Models may require manual adjustment for precise engineering
+  status: published
+  introduces:
+  - custom-visuals
+  weight: 5
+# OWNER: confirm availability on the official page
+- id: claude-5-6-models
+  name: Claude 5.6 Models
+  # OWNER: choose surface
+  surface: []
+  plainWords: Newer, more intelligent versions of Claude Opus and Sonnet are now available.
+  whatItIs: An update to the Claude model family, providing improved reasoning and performance for professional
+    tasks and programming.
+  whoItIsFor: For people who need advanced intelligence for complex coding or professional workflows.
+  # OWNER: add a third chip
+  forChips:
+  - model update
+  - intelligence
+  - New
+  # OWNER: add a third bullet
+  bullets:
+  - Enhanced reasoning capabilities
+  - Improved coding performance
+  - See the official page for the details.
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-21'
+  plans: []
+  officialUrl: https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6
+  tryPrompt: Write a complex Python script to automate data analysis from a CSV file.
+  pitfalls: []
+  status: draft
+  introduces: []
+  weight: 5
+# OWNER: confirm availability on the official page
+- id: claude-academy-admin-api-integration
+  name: Claude Academy Admin API integration
+  surface:
+  - api
+  plainWords: Administrators can now track Claude Academy course progress through the Admin API.
+  whatItIs: The Admin API has been updated to provide visibility into Claude Academy enrollments, including
+    current status and completion dates for relevant courses within an organisation.
+  whoItIsFor: For people who manage Claude Enterprise organisations and want to monitor employee training.
+  # OWNER: add a third chip
+  forChips:
+  - Admin API
+  - Enterprise
+  - New
+  bullets:
+  - Track course completion dates
+  - Monitor member enrolment status
+  - Manage organisational learning
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-21'
+  plans: []
+  officialUrl: https://claude.com/changelog/academy-enrollments-in-the-admin-api
+  tryPrompt: No prompt required. This is an API update for administrators to query enrolment data.
+  pitfalls: []
+  status: published
+  introduces: []
+  weight: 5
 changelog:
 - date: '2026-08-15'
   text: Cowork adds scheduled tasks
@@ -7857,6 +8117,45 @@ changelog:
 - date: '2026-11-30'
   text: Local code reviews in Claude Code now follow REVIEW.md
   url: https://claude.com/changelog/code-review-follows-review-md
+- date: '2026-12-21'
+  text: You can now choose a model and effort level in Claude Duet
+  url: https://claude.com/changelog/choose-claude-duet-model-on-more-plans
+- date: '2026-12-21'
+  text: Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6
+  url: https://claude.com/changelog/better-time-estimates
+- date: '2026-12-21'
+  text: Claude Opus 5.6 requires data retention by default
+  url: https://claude.com/changelog/claude-opus-5-6-data-retention
+- date: '2026-12-21'
+  text: Thinking is always on in Claude Sonnet 5.6
+  url: https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on
+- date: '2026-12-21'
+  text: Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6
+  url: https://claude.com/changelog/structured-outputs-v2
+- date: '2026-12-21'
+  text: Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6
+  url: https://claude.com/changelog/thinking-summaries-no-longer-stream
+- date: '2026-12-21'
+  text: Introducing Claude 3D Builds, now in beta
+  url: https://claude.com/changelog/design-3d-parts-in-claude
+- date: '2026-12-21'
+  text: Claude Opus 5.6 and Claude Sonnet 5.6
+  url: https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6
+- date: '2026-12-21'
+  text: Admin API now returns Claude Academy enrollments
+  url: https://claude.com/changelog/academy-enrollments-in-the-admin-api
+- date: '2026-12-21'
+  text: Getting the most out of Opus 5.6
+  url: https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
+- date: '2026-12-21'
+  text: Introducing Claude Opus 5.6 and Claude Sonnet 5.6
+  url: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- date: '2026-12-21'
+  text: Sharing our current approach to aligning Claude
+  url: https://www.anthropic.com/research/aligning-claude
+- date: '2026-12-21'
+  text: Updating Claude’s constitution
+  url: https://www.anthropic.com/news/updating-claudes-constitution
 scoreWeights:
   memory: 5
   projects: 4
