@@ -5,5 +5,5 @@
 
 ## 2. Checks
 
-- [ ] 2.1 lint, typecheck, unit, build, e2e, a11y, no-dashes, `openspec validate --strict`.
-- [ ] 2.2 After deploy, confirm the beacon loads on the live site with no CSP errors.
+- [x] 2.1 lint, typecheck, unit, build, e2e, a11y, no-dashes, `openspec validate --strict`.
+- [x] 2.2 After deploy, confirm the beacon loads on the live site with no CSP errors.
