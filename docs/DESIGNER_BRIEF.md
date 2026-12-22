@@ -155,7 +155,7 @@ This page exists to make an engineer nod and a copycat sigh. It shows the machin
 | 2. Try the matcher | A single input. As the person types, the top three use cases and the winning surface update live with an animated confidence bar and a "clear / needs a question" verdict. Real code, real data, no network call. | The scoring formula, synonyms list, thresholds. |
 | 3. The pipeline | A horizontal three-stage strip with one sentence each: Official docs → Knowledge graph → Curated catalogue. Each stage shows a live artefact preview (a fetched page title, a graph cluster, a catalogue entry rendered as a card). | The merge rules, the fetch list, the validator. |
 | 4. Route assembly | A short animated sequence: intake chips fly into a surface, then setup steps and a prompt slide out. Six seconds, loops once. | Template syntax, placeholder logic. |
-| 5. What Onramp stores today | A plain list: no personal data, no analytics cookies, daily hashed counters only. | Nothing; this is fully public on purpose. |
+| 5. What Onramp stores today | A plain list: no personal data, no analytics cookies, daily hashed counters and cookieless page view counts only. | Nothing; this is fully public on purpose. |
 | 6. Proof strip | Mono strip at the bottom: commit hash, catalogue version, last link check date, number of golden tests passing, Lighthouse scores. Pulled from CI at build time. | Nothing. |
 | 7. Open source | One line and one button to the repo. Copy: "The code is open. The curated map is the work." | |
 
