@@ -85,7 +85,7 @@ function ChecklistItemHarness() {
   const [done, setDone] = useState(false)
   return (
     <ChecklistItem index={1} done={done} onToggle={() => setDone((v) => !v)}>
-      Open Cowork in the sidebar
+      Describe the task in the message box (pick Cowork if you see it)
     </ChecklistItem>
   )
 }
@@ -93,7 +93,7 @@ function ChecklistItemHarness() {
 describe('ChecklistItem', () => {
   it('toggles done state on click', () => {
     render(<ChecklistItemHarness />)
-    const item = screen.getByRole('button', { name: /Open Cowork in the sidebar/ })
+    const item = screen.getByRole('button', { name: /Describe the task in the message box/ })
     expect(item.getAttribute('aria-pressed')).toBe('false')
 
     fireEvent.click(item)

@@ -79,7 +79,7 @@ test.describe('setup checklist persistence', () => {
   test('ticking step one survives a reload, within the session', async ({ page }) => {
     const id = tidyInboxId()
     await goto(page, `/route/${id}`)
-    await page.getByRole('button', { name: /Open Cowork in the sidebar/ }).click()
+    await page.getByRole('button', { name: /Describe the task in the message box/ }).click()
     await expect(page.getByText('1 OF 4 DONE')).toBeVisible()
     await page.reload({ waitUntil: 'networkidle' })
     await expect(page.getByText('1 OF 4 DONE')).toBeVisible()

@@ -107,8 +107,7 @@ surfaces:
     ups, now from any conversation, the Artifacts tab or Claude Code.
   needs: Nothing, the free plan works
   unlocks: Design systems, prototypes, handover
-  # OWNER: confirm availability. The page says the standalone claude.ai/design closes on 14 December 2026.
-  openUrl: https://claude.ai/design
+  openUrl: https://claude.ai
 - id: chrome
   name: Chrome
   tint: cowork
@@ -244,9 +243,9 @@ surfaces:
   asOf: '2026-09-07'
   blurb: start it, walk away
   caption: On the go
-  summary: 'The Cowork mobile app: start a long job from your phone with a couple of taps and come back
-    to the result later.'
-  needs: The Cowork mobile app
+  summary: 'Cowork in the Claude mobile app: start a long job from your phone with a couple of taps and
+    come back to the result later.'
+  needs: The Claude mobile app on a paid plan
   unlocks: Jobs started away from a desk
   openUrl: https://support.claude.com/en/articles/15520349
 - id: api
@@ -840,9 +839,9 @@ usecases:
   - Your mail already lives in Microsoft 365, and there is a connector for it.
   - Nothing here needs code, so you can undo it from the same screen you set it up in.
   setup:
-  - text: Open Cowork in the sidebar
-    note: support.claude.com, getting started with Cowork
-    href: https://support.claude.com/en/articles/13345190-getting-started-with-cowork
+  - text: Describe the task in the message box (pick Cowork if you see it)
+    note: support.claude.com, Cowork and chat are one Claude
+    href: https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude
   - text: Connect Microsoft 365
     note: Settings, Connectors, Microsoft 365
     href: https://claude.com/connectors
@@ -905,9 +904,9 @@ usecases:
   - Calendar and mail already sit behind the same connector.
   - You can turn it off from the same task list you set it up in.
   setup:
-  - text: Open Cowork in the sidebar
-    note: support.claude.com, getting started with Cowork
-    href: https://support.claude.com/en/articles/13345190-getting-started-with-cowork
+  - text: Describe the task in the message box (pick Cowork if you see it)
+    note: support.claude.com, Cowork and chat are one Claude
+    href: https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude
   - text: Connect your calendar
     note: Settings, Connectors, Google Calendar or Microsoft 365
     href: https://claude.com/connectors
@@ -969,9 +968,9 @@ usecases:
   - Calendar and sent mail are usually enough evidence for a status update.
   - You can edit the draft rather than starting from a blank page.
   setup:
-  - text: Open Cowork in the sidebar
-    note: support.claude.com, getting started with Cowork
-    href: https://support.claude.com/en/articles/13345190-getting-started-with-cowork
+  - text: Describe the task in the message box (pick Cowork if you see it)
+    note: support.claude.com, Cowork and chat are one Claude
+    href: https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude
   - text: Connect your calendar and mail
     note: Settings, Connectors
     href: https://claude.com/connectors
@@ -1030,9 +1029,9 @@ usecases:
   - The output is a real spreadsheet you can open straight away.
   - You keep the source receipts exactly where they already are.
   setup:
-  - text: Open Cowork in the sidebar
-    note: support.claude.com, getting started with Cowork
-    href: https://support.claude.com/en/articles/13345190-getting-started-with-cowork
+  - text: Describe the task in the message box (pick Cowork if you see it)
+    note: support.claude.com, Cowork and chat are one Claude
+    href: https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude
   - text: Point it at your receipts folder
     note: a local folder or a connected drive both work
   - text: Ask for a spreadsheet, not a summary
@@ -1089,9 +1088,9 @@ usecases:
   - Seeing the plan first means nothing moves without your say so.
   - A one off tidy up does not need a repeating task.
   setup:
-  - text: Open Cowork in the sidebar
-    note: support.claude.com, getting started with Cowork
-    href: https://support.claude.com/en/articles/13345190-getting-started-with-cowork
+  - text: Describe the task in the message box (pick Cowork if you see it)
+    note: support.claude.com, Cowork and chat are one Claude
+    href: https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude
   - text: Turn on computer use
     note: support.claude.com, computer use in Cowork
     href: https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork
@@ -1325,9 +1324,9 @@ usecases:
   - Cowork can hold a list of pages and compare them week over week.
   - The output is a short note, not a page by page diff you have to read yourself.
   setup:
-  - text: Open Cowork in the sidebar
-    note: support.claude.com, getting started with Cowork
-    href: https://support.claude.com/en/articles/13345190-getting-started-with-cowork
+  - text: Describe the task in the message box (pick Cowork if you see it)
+    note: support.claude.com, Cowork and chat are one Claude
+    href: https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude
   - text: Give it the list of pages to watch
     note: a handful of URLs is enough to start
   - text: Save the prompt as a task for Monday mornings
@@ -1917,7 +1916,7 @@ usecases:
   - A prototype in Design has a straight path to code afterwards.
   - You can iterate on layout and copy in the same place.
   setup:
-  - text: Open Claude Design
+  - text: Ask for a design in the message box, or pick a Design template in Artifacts
     note: support.claude.com, get started with Claude Design
     href: https://support.claude.com/en/articles/14604416-get-started-with-claude-design
   - text: Describe the sections you want
@@ -1976,7 +1975,7 @@ usecases:
   - Named, tokenised output means the fix is a diff, not a rewrite.
   - Running this regularly keeps the two from drifting apart again.
   setup:
-  - text: Open Claude Design
+  - text: Ask for a design in the message box, or pick a Design template in Artifacts
     note: support.claude.com, get started with Claude Design
     href: https://support.claude.com/en/articles/14604416-get-started-with-claude-design
   - text: Connect Figma
@@ -2037,7 +2036,7 @@ usecases:
   - A checkout flow has well known states worth prototyping up front.
   - You can hand this straight to an engineer as a working reference.
   setup:
-  - text: Open Claude Design
+  - text: Ask for a design in the message box, or pick a Design template in Artifacts
     note: support.claude.com, get started with Claude Design
     href: https://support.claude.com/en/articles/14604416-get-started-with-claude-design
   - text: Describe the states you need
@@ -2095,7 +2094,7 @@ usecases:
   - Every slide stays an editable file, not a flattened image.
   - It exports to PowerPoint in one step once the deck looks right.
   setup:
-  - text: Open Claude Design
+  - text: Ask for a design in the message box, or pick a Design template in Artifacts
     note: support.claude.com, get started with Claude Design
     href: https://support.claude.com/en/articles/14604416-get-started-with-claude-design
   - text: Connect or import your Figma file
@@ -2624,9 +2623,9 @@ usecases:
   - The pdf skill handles mixed text and scanned pages more reliably than a plain read.
   - You get a combined view across documents, not just separate summaries.
   setup:
-  - text: Open Cowork in the sidebar
-    note: support.claude.com, getting started with Cowork
-    href: https://support.claude.com/en/articles/13345190-getting-started-with-cowork
+  - text: Describe the task in the message box (pick Cowork if you see it)
+    note: support.claude.com, Cowork and chat are one Claude
+    href: https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude
   - text: Point it at the folder of PDFs
     note: a local folder or a connected drive both work
   - text: Ask for individual and combined summaries
@@ -3086,9 +3085,9 @@ usecases:
   - Drafting replies in your own tone saves the slowest part of support, the blank reply box.
   - Cowork holds the connector, so nothing needs re-connecting each day.
   setup:
-  - text: Open Cowork in the sidebar
-    note: support.claude.com, getting started with Cowork
-    href: https://support.claude.com/en/articles/13345190-getting-started-with-cowork
+  - text: Describe the task in the message box (pick Cowork if you see it)
+    note: support.claude.com, Cowork and chat are one Claude
+    href: https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude
   - text: Connect your support inbox
     note: Settings, Connectors
     href: https://claude.com/connectors
@@ -3620,7 +3619,7 @@ usecases:
   - The mobile app needs nothing more than a phone to get a real job started.
   - A nudge when the result lands means you do not have to keep checking.
   setup:
-  - text: Install the Cowork mobile app
+  - text: Install the Claude mobile app
     note: support.claude.com, Cowork on web, desktop and mobile
     href: https://support.claude.com/en/articles/15520349
   - text: Sign in with the same account as your desktop
@@ -7264,26 +7263,29 @@ features:
   name: Projects
   surface:
   - chat
-  plainWords: Organise related chats and documents into dedicated workspaces.
-  whatItIs: A feature that allows you to group related conversations and files together, enabling Claude
-    to maintain context across multiple threads within a single project.
-  whoItIsFor: For people who want to manage complex tasks or long-term workflows in organised spaces.
+  - cowork
+  - code
+  plainWords: Give Claude a set of related jobs in one conversation and it splits them into threads that run at the same time.
+  whatItIs: The new Projects. Claude breaks related work into separate threads, runs them in parallel, and tells
+    you which ones need your input. Instructions you set for the project apply to every thread.
+  whoItIsFor: For Team and Enterprise members juggling several related pieces of work at once.
   forChips:
-  - organisation
-  - collaboration
-  - workflow
+  - Team and Enterprise
+  - Parallel threads
+  - Beta
   bullets:
-  - Keep related chats and files in one place
-  - Maintain context across multiple threads
-  - Streamline complex, multi-step projects
+  - Set the project instructions once and every thread starts with them.
+  - Works on web, desktop and mobile, and your existing projects stay.
+  - An owner turns it on in Organization settings, and it runs on Claude Code cloud sessions.
   shippedOn: '2026-11-30'
-  verifiedOn: '2026-12-21'
+  verifiedOn: '2026-12-22'
   plans: []
   officialUrl: https://claude.com/changelog/claude-projects-beta-team-enterprise
-  tryPrompt: I am starting a new project to plan a marketing campaign. I will upload our brand guidelines
-    and target audience data. Please help me draft a content calendar based on these files.
+  tryPrompt: Here are three things for the product launch, research competitors, draft the announcement and
+    build the pricing table. Work on them in parallel and tell me what you need from me.
   pitfalls:
-  - Requires careful file management to keep context relevant
+  - It needs Chat and Cowork unified and Claude Code cloud sessions turned on for your organisation.
+  - Not available to some organisations, such as those using zero data retention or a third-party cloud.
   status: published
   introduces:
   - projects
