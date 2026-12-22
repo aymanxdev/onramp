@@ -32,7 +32,7 @@ export const how = {
       eyebrow: '05 WHAT ONRAMP STORES TODAY',
       items: [
         'No personal data. Your goal text is never written to disk.',
-        'No analytics cookies. None, not even the polite kind.',
+        'No analytics cookies. Page views are counted by Cloudflare Web Analytics, which sets none.',
         'Daily hashed counters only, so we know the rate limit is working.',
       ] as const,
     },
