@@ -7,8 +7,8 @@ export const privacy = {
   eyebrow: 'PRIVACY',
   h1: 'Privacy',
   /** The plain statement, DEVELOPER_BRIEF section 11. */
-  statement: 'No personal data. Hashed daily IP counters only, no analytics cookies.',
-  intro: 'Aggregate daily counters only. No cookies, no IP storage, no user text, no third-party analytics scripts.',
+  statement: 'No personal data. Hashed daily IP counters and cookieless page view counts only, no analytics cookies.',
+  intro: 'Aggregate daily counters only. No cookies, no IP storage, no user text. The only third-party script is Cloudflare Web Analytics, which counts page views and referrers without cookies or personal data.',
   tableHeading: 'What Onramp collects',
   abuseControls:
     'Abuse controls keep a per-day counter against a salted hash of the IP that expires within 24 hours. The salt rotates daily and is never stored with the counter.',

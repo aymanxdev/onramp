@@ -227,7 +227,7 @@ Ship a `matcher.test.ts` with at least 60 golden queries ("automate my inbox", "
 | `/route/:id` | Route screen. `:id` is a base64url-encoded compact intake so routes are shareable with no database. Copy button, "Make it mine" inline inputs, setup checklist persisted in `sessionStorage`. Sticky action bar under 768px. |
 | `/map` | Graph on desktop, card stack on mobile. Node drawer with "Route me here". Search and filters in URL params. |
 | `/card/:id` | Prompt card: export-ready 1080 x 1350 layout, `@media print` stylesheet, "Download PNG" via `html-to-image`. |
-| `/about`, `/privacy` | Static. Privacy page says plainly: no personal data, hashed daily IP counters only, no analytics cookies. |
+| `/about`, `/privacy` | Static. Privacy page says plainly: no personal data, hashed daily IP counters and cookieless Cloudflare Web Analytics page views only, no analytics cookies. |
 | `/how-it-works` | The credibility page. See designer brief section 6 for the seven blocks. Engineering requirements below. |
 | `404` | Waving mascot, footer. |
 

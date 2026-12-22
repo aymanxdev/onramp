@@ -1,6 +1,6 @@
 # What Onramp collects
 
-Aggregate daily counters only. No cookies, no IP storage, no user text, no third-party analytics scripts.
+Aggregate daily counters only. No cookies, no IP storage, no user text. The only third-party script is Cloudflare Web Analytics, which counts page views and referrers without cookies or personal data.
 
 | Counter | Keyed by | Never stored |
 |---|---|---|
