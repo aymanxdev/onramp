@@ -1,7 +1,7 @@
 # privacy-promises Specification
 
 ## Purpose
-TBD - created by archiving change cookieless-visitor-analytics. Update Purpose after archive.
+Keeps Onramp's privacy promises honest: what the site may collect, which analytics may run, and that DATA.md and the privacy page always say the same thing.
 
 ## Requirements
 
