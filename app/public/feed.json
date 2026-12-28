@@ -3,6 +3,13 @@
   "home_page_url": "https://onramp.example/new",
   "items": [
     {
+      "content_text": "You can now allow different Claude projects to communicate with one another.",
+      "date_published": "2026-12-22T00:00:00Z",
+      "id": "inter-project-messaging",
+      "title": "Inter-project messaging",
+      "url": "https://claude.com/changelog/projects-can-message-each-other"
+    },
+    {
       "content_text": "Claude Sonnet 5.6 now uses internal reasoning by default for every response.",
       "date_published": "2026-12-21T00:00:00Z",
       "id": "always-on-thinking-in-claude-sonnet-5-6",
@@ -281,6 +288,13 @@
       "id": "claude-library",
       "title": "Claude Library",
       "url": "https://claude.com/changelog/your-library"
+    },
+    {
+      "content_text": "Test and refine your code review rules by checking them against your previous bugs.",
+      "date_published": "2026-12-14T00:00:00Z",
+      "id": "eval-builder-for-code-review",
+      "title": "/eval-builder for code review",
+      "url": "https://claude.com/changelog/eval-builder-for-code-review-beta"
     },
     {
       "content_text": "Ask Claude questions about your VS Code terminal output directly.",

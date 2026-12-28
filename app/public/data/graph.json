@@ -1128,6 +1128,11 @@
       "type": "introduces"
     },
     {
+      "source": "feature:inter-project-messaging",
+      "target": "capability:projects",
+      "type": "introduces"
+    },
+    {
       "source": "feature:intuit-quickbooks-integration",
       "target": "capability:plugins",
       "type": "introduces"
@@ -2299,6 +2304,14 @@
       "type": "feature"
     },
     {
+      "id": "feature:console-api-keys-can-now-only-view-and",
+      "name": "Console API keys can now only view and test telemetry...",
+      "officialUrl": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
+      "ref": "console-api-keys-can-now-only-view-and",
+      "shippedOn": "2026-12-16",
+      "type": "feature"
+    },
+    {
       "id": "feature:cowork-in-every-conversation",
       "name": "Cowork in every conversation",
       "officialUrl": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
@@ -2428,6 +2441,16 @@
       "shippedOn": "2026-12-07",
       "surface": "chat",
       "tint": "chat",
+      "type": "feature"
+    },
+    {
+      "id": "feature:eval-builder-for-code-review",
+      "name": "/eval-builder for code review",
+      "officialUrl": "https://claude.com/changelog/eval-builder-for-code-review-beta",
+      "ref": "eval-builder-for-code-review",
+      "shippedOn": "2026-12-14",
+      "surface": "code",
+      "tint": "code",
       "type": "feature"
     },
     {
@@ -2576,6 +2599,16 @@
       "shippedOn": "2026-12-01",
       "surface": "design",
       "tint": "design",
+      "type": "feature"
+    },
+    {
+      "id": "feature:inter-project-messaging",
+      "name": "Inter-project messaging",
+      "officialUrl": "https://claude.com/changelog/projects-can-message-each-other",
+      "ref": "inter-project-messaging",
+      "shippedOn": "2026-12-22",
+      "surface": "chat",
+      "tint": "chat",
       "type": "feature"
     },
     {
@@ -3106,6 +3139,14 @@
       "shippedOn": "2026-12-03",
       "surface": "api",
       "tint": "neutral",
+      "type": "feature"
+    },
+    {
+      "id": "feature:the-experimental-advisor-in-claude-code",
+      "name": "The experimental advisor in Claude Code turns off in January",
+      "officialUrl": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+      "ref": "the-experimental-advisor-in-claude-code",
+      "shippedOn": "2026-12-21",
       "type": "feature"
     },
     {

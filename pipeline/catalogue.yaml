@@ -7666,6 +7666,116 @@ features:
   status: published
   introduces: []
   weight: 5
+# OWNER: confirm availability on the official page
+- id: inter-project-messaging
+  name: Inter-project messaging
+  surface:
+  - chat
+  plainWords: You can now allow different Claude projects to communicate with one another.
+  whatItIs: A new capability that enables information and messages to be passed between separate Claude
+    projects, allowing for better coordination across different workflows.
+  whoItIsFor: For people who manage multiple complex projects that share related data or goals.
+  # OWNER: add a third chip
+  forChips:
+  - workflow automation
+  - project management
+  - New
+  # OWNER: add a third bullet
+  bullets:
+  - Connects separate project environments
+  - Streamlines data sharing between tasks
+  - See the official page for the details.
+  shippedOn: '2026-12-22'
+  verifiedOn: '2026-12-28'
+  plans: []
+  officialUrl: https://claude.com/changelog/projects-can-message-each-other
+  tryPrompt: Send a summary of the current progress in this project to my Research project so it can update
+    its findings.
+  pitfalls:
+  - Requires careful management to avoid circular messaging loops
+  status: published
+  introduces:
+  - projects
+  weight: 5
+# OWNER: stub with no drafted wording. Write it from the official page, then set status to published
+# OWNER: confirm availability on the official page
+- id: the-experimental-advisor-in-claude-code
+  name: The experimental advisor in Claude Code turns off in January
+  # OWNER: choose surface
+  surface: []
+  plainWords: The experimental advisor in Claude Code turns off in January
+  whatItIs: To be written from the official page.
+  whoItIsFor: For people who want to know what is new.
+  forChips:
+  - New
+  - Update
+  - Claude
+  bullets:
+  - To be written.
+  - To be written.
+  - To be written.
+  shippedOn: '2026-12-21'
+  verifiedOn: '2026-12-28'
+  plans: []
+  officialUrl: https://claude.com/changelog/claude-code-advisor-turns-off-by-default
+  tryPrompt: To be written.
+  pitfalls: []
+  status: draft
+  introduces: []
+  weight: 5
+# OWNER: stub with no drafted wording. Write it from the official page, then set status to published
+# OWNER: confirm availability on the official page
+- id: console-api-keys-can-now-only-view-and
+  name: Console API keys can now only view and test telemetry...
+  # OWNER: choose surface
+  surface: []
+  plainWords: Console API keys can now only view and test telemetry destinations
+  whatItIs: To be written from the official page.
+  whoItIsFor: For people who want to know what is new.
+  forChips:
+  - New
+  - Update
+  - Claude
+  bullets:
+  - To be written.
+  - To be written.
+  - To be written.
+  shippedOn: '2026-12-16'
+  verifiedOn: '2026-12-28'
+  plans: []
+  officialUrl: https://claude.com/changelog/api-keys-view-telemetry-destinations
+  tryPrompt: To be written.
+  pitfalls: []
+  status: draft
+  introduces: []
+  weight: 5
+# OWNER: confirm availability on the official page
+- id: eval-builder-for-code-review
+  name: /eval-builder for code review
+  surface:
+  - code
+  plainWords: Test and refine your code review rules by checking them against your previous bugs.
+  whatItIs: A tool within Claude Code that identifies which past errors would have been detected by your
+    current code review instructions, allowing you to improve your rules.
+  whoItIsFor: For people who want to improve the accuracy of automated code reviews.
+  forChips:
+  - code review
+  - debugging
+  - developer tools
+  bullets:
+  - Identify gaps in your current review rules
+  - Refine instructions based on real past mistakes
+  - Strengthen automated code quality checks
+  shippedOn: '2026-12-14'
+  verifiedOn: '2026-12-28'
+  plans: []
+  officialUrl: https://claude.com/changelog/eval-builder-for-code-review-beta
+  tryPrompt: /eval-builder
+  pitfalls:
+  - Requires existing history of bugs to be effective
+  status: published
+  introduces: []
+  weight: 5
 changelog:
 - date: '2026-08-15'
   text: Cowork adds scheduled tasks
@@ -8159,6 +8269,24 @@ changelog:
 - date: '2026-12-21'
   text: Updating Claude’s constitution
   url: https://www.anthropic.com/news/updating-claudes-constitution
+- date: '2026-12-22'
+  text: Projects can now message each other
+  url: https://claude.com/changelog/projects-can-message-each-other
+- date: '2026-12-21'
+  text: The experimental advisor in Claude Code turns off in January
+  url: https://claude.com/changelog/claude-code-advisor-turns-off-by-default
+- date: '2026-12-16'
+  text: Console API keys can now only view and test telemetry destinations
+  url: https://claude.com/changelog/api-keys-view-telemetry-destinations
+- date: '2026-12-14'
+  text: Tune code review with /eval-builder
+  url: https://claude.com/changelog/eval-builder-for-code-review-beta
+- date: '2026-12-21'
+  text: Piloting a speed limit on AI self-improvement
+  url: https://www.anthropic.com/news/piloting-a-speed-limit
+- date: '2026-12-24'
+  text: Claude Code 2.1.354 to 2.1.358
+  url: https://code.claude.com/docs/en/changelog#2-1-358
 scoreWeights:
   memory: 5
   projects: 4

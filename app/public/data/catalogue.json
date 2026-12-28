@@ -1145,6 +1145,36 @@
       "date": "2026-12-21",
       "text": "Updating Claude’s constitution",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Projects can now message each other",
+      "url": "https://claude.com/changelog/projects-can-message-each-other"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "The experimental advisor in Claude Code turns off in January",
+      "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Console API keys can now only view and test telemetry destinations",
+      "url": "https://claude.com/changelog/api-keys-view-telemetry-destinations"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Tune code review with /eval-builder",
+      "url": "https://claude.com/changelog/eval-builder-for-code-review-beta"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Claude Code 2.1.354 to 2.1.358",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-358"
     }
   ],
   "connectors": [
@@ -5655,6 +5685,124 @@
       "weight": 5,
       "whatItIs": "The Admin API has been updated to provide visibility into Claude Academy enrollments, including current status and completion dates for relevant courses within an organisation.",
       "whoItIsFor": "For people who manage Claude Enterprise organisations and want to monitor employee training."
+    },
+    {
+      "bullets": [
+        "Connects separate project environments",
+        "Streamlines data sharing between tasks",
+        "See the official page for the details."
+      ],
+      "forChips": [
+        "workflow automation",
+        "project management",
+        "New"
+      ],
+      "id": "inter-project-messaging",
+      "introduces": [
+        "projects"
+      ],
+      "name": "Inter-project messaging",
+      "officialUrl": "https://claude.com/changelog/projects-can-message-each-other",
+      "pitfalls": [
+        "Requires careful management to avoid circular messaging loops"
+      ],
+      "plainWords": "You can now allow different Claude projects to communicate with one another.",
+      "plans": [],
+      "shippedOn": "2026-12-22",
+      "status": "published",
+      "surface": [
+        "chat"
+      ],
+      "tryPrompt": "Send a summary of the current progress in this project to my Research project so it can update its findings.",
+      "verifiedOn": "2026-12-28",
+      "weight": 5,
+      "whatItIs": "A new capability that enables information and messages to be passed between separate Claude projects, allowing for better coordination across different workflows.",
+      "whoItIsFor": "For people who manage multiple complex projects that share related data or goals."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "the-experimental-advisor-in-claude-code",
+      "introduces": [],
+      "name": "The experimental advisor in Claude Code turns off in January",
+      "officialUrl": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+      "pitfalls": [],
+      "plainWords": "The experimental advisor in Claude Code turns off in January",
+      "plans": [],
+      "shippedOn": "2026-12-21",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-28",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "To be written.",
+        "To be written.",
+        "To be written."
+      ],
+      "forChips": [
+        "New",
+        "Update",
+        "Claude"
+      ],
+      "id": "console-api-keys-can-now-only-view-and",
+      "introduces": [],
+      "name": "Console API keys can now only view and test telemetry...",
+      "officialUrl": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
+      "pitfalls": [],
+      "plainWords": "Console API keys can now only view and test telemetry destinations",
+      "plans": [],
+      "shippedOn": "2026-12-16",
+      "status": "draft",
+      "surface": [],
+      "tryPrompt": "To be written.",
+      "verifiedOn": "2026-12-28",
+      "weight": 5,
+      "whatItIs": "To be written from the official page.",
+      "whoItIsFor": "For people who want to know what is new."
+    },
+    {
+      "bullets": [
+        "Identify gaps in your current review rules",
+        "Refine instructions based on real past mistakes",
+        "Strengthen automated code quality checks"
+      ],
+      "forChips": [
+        "code review",
+        "debugging",
+        "developer tools"
+      ],
+      "id": "eval-builder-for-code-review",
+      "introduces": [],
+      "name": "/eval-builder for code review",
+      "officialUrl": "https://claude.com/changelog/eval-builder-for-code-review-beta",
+      "pitfalls": [
+        "Requires existing history of bugs to be effective"
+      ],
+      "plainWords": "Test and refine your code review rules by checking them against your previous bugs.",
+      "plans": [],
+      "shippedOn": "2026-12-14",
+      "status": "published",
+      "surface": [
+        "code"
+      ],
+      "tryPrompt": "/eval-builder",
+      "verifiedOn": "2026-12-28",
+      "weight": 5,
+      "whatItIs": "A tool within Claude Code that identifies which past errors would have been detected by your current code review instructions, allowing you to improve your rules.",
+      "whoItIsFor": "For people who want to improve the accuracy of automated code reviews."
     }
   ],
   "lighthouse": {

@@ -2,6 +2,11 @@
  "source": "support-release-notes",
  "items": [
   {
+   "key": "https://claude.com/changelog/projects-can-message-each-other",
+   "date": "2026-12-22",
+   "title": "Projects can now message each other"
+  },
+  {
    "key": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
    "date": "2026-12-21",
    "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6"
@@ -24,12 +29,17 @@
   {
    "key": "https://claude.com/changelog/claude-opus-5-6-data-retention",
    "date": "2026-12-21",
-   "title": "Claude Opus 5.6 requires data retention by default"
+   "title": "Claude Opus 5.6 and data retention"
   },
   {
    "key": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
    "date": "2026-12-21",
    "title": "Claude Opus 5.6 and Claude Sonnet 5.6"
+  },
+  {
+   "key": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+   "date": "2026-12-21",
+   "title": "The experimental advisor in Claude Code turns off in January"
   },
   {
    "key": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
@@ -202,6 +212,11 @@
    "title": "Claude for PowerPoint now builds slides in parallel"
   },
   {
+   "key": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
+   "date": "2026-12-16",
+   "title": "Console API keys can now only view and test telemetry destinations"
+  },
+  {
    "key": "https://claude.com/changelog/voice-conversations-in-claude-code",
    "date": "2026-12-15",
    "title": "Voice conversations in Claude Code"
@@ -260,6 +275,11 @@
    "key": "https://claude.com/changelog/home-in-organization-settings",
    "date": "2026-12-14",
    "title": "Home is now available in Organization settings"
+  },
+  {
+   "key": "https://claude.com/changelog/eval-builder-for-code-review-beta",
+   "date": "2026-12-14",
+   "title": "Tune code review with /eval-builder"
   },
   {
    "key": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
