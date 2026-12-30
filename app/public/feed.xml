@@ -5,6 +5,13 @@
     <link>https://onramp.example/new</link>
     <description>Everything Claude shipped, in plain words, newest first.</description>
     <item>
+      <title>Inter-project messaging</title>
+      <link>https://claude.com/changelog/projects-can-message-each-other</link>
+      <guid isPermaLink="false">inter-project-messaging</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now allow different Claude projects to communicate with one another.</description>
+    </item>
+    <item>
       <title>Always-on thinking in Claude Sonnet 5.6</title>
       <link>https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on</link>
       <guid isPermaLink="false">always-on-thinking-in-claude-sonnet-5-6</guid>
@@ -283,6 +290,13 @@
       <guid isPermaLink="false">claude-library</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <description>A central place to find and manage your previous chats and artifacts.</description>
+    </item>
+    <item>
+      <title>/eval-builder for code review</title>
+      <link>https://claude.com/changelog/eval-builder-for-code-review-beta</link>
+      <guid isPermaLink="false">eval-builder-for-code-review</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Test and refine your code review rules by checking them against your previous bugs.</description>
     </item>
     <item>
       <title>VS Code terminal integration</title>
