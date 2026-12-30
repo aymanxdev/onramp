@@ -114,9 +114,11 @@ describe('assembleRoute: tidy my inbox every morning', () => {
     expect(byKey.sender?.label).toBe('my manager')
   })
 
-  it('attaches the Dispatch feature when now is 2026-09-08', () => {
-    expect(route?.feature).not.toBeNull()
-    expect(route?.feature?.surface).toContain('cowork')
+  it('attaches a fresh Cowork feature when one shipped in the last 30 days', () => {
+    const laterNow = new Date('2026-09-20T12:00:00Z')
+    const laterRoute = assembleRoute(catalogue, matchIntake(catalogue, intake, laterNow), intake, laterNow)
+    expect(laterRoute?.feature).not.toBeNull()
+    expect(laterRoute?.feature?.surface).toContain('cowork')
   })
 
   it('has an ISO date verifiedOn', () => {
