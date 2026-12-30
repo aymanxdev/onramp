@@ -663,13 +663,6 @@
       <description>Enterprise admins get a report on how their team uses Claude, what it costs and where it gets stuck.</description>
     </item>
     <item>
-      <title>Dispatch</title>
-      <link>https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude</link>
-      <guid isPermaLink="false">dispatch</guid>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Send Claude a job from your phone and pick up the result later.</description>
-    </item>
-    <item>
       <title>Design to slides</title>
       <link>https://support.claude.com/en/articles/14604416-get-started-with-claude-design</link>
       <guid isPermaLink="false">design-to-slides</guid>

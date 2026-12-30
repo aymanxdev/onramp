@@ -152,18 +152,18 @@
       "type": "available_on"
     },
     {
-      "source": "capability:custom-visuals",
-      "target": "surface:chat",
-      "type": "available_on"
-    },
-    {
-      "source": "capability:dispatch",
+      "source": "capability:cowork-cloud",
       "target": "surface:cowork",
       "type": "available_on"
     },
     {
-      "source": "capability:dispatch",
+      "source": "capability:cowork-cloud",
       "target": "surface:mobile",
+      "type": "available_on"
+    },
+    {
+      "source": "capability:custom-visuals",
+      "target": "surface:chat",
       "type": "available_on"
     },
     {
@@ -1073,11 +1073,6 @@
       "type": "introduces"
     },
     {
-      "source": "feature:dispatch",
-      "target": "capability:dispatch",
-      "type": "introduces"
-    },
-    {
       "source": "feature:enterprise-plugins-page",
       "target": "capability:plugins",
       "type": "introduces"
@@ -1155,11 +1150,6 @@
     {
       "source": "feature:mcp-server-skills",
       "target": "capability:skills",
-      "type": "introduces"
-    },
-    {
-      "source": "feature:mcp-tasks-for-managed-agents",
-      "target": "capability:dispatch",
       "type": "introduces"
     },
     {
@@ -1285,16 +1275,6 @@
     {
       "source": "capability:computer-use",
       "target": "surface:cowork",
-      "type": "requires"
-    },
-    {
-      "source": "capability:dispatch",
-      "target": "surface:cowork",
-      "type": "requires"
-    },
-    {
-      "source": "capability:dispatch",
-      "target": "surface:mobile",
       "type": "requires"
     },
     {
@@ -1651,22 +1631,22 @@
       "type": "capability"
     },
     {
+      "id": "capability:cowork-cloud",
+      "name": "Cowork in the cloud",
+      "officialUrl": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile",
+      "ref": "cowork-cloud",
+      "shippedOn": "2026-12-11",
+      "surface": "cowork",
+      "tint": "cowork",
+      "type": "capability"
+    },
+    {
       "id": "capability:custom-visuals",
       "name": "Custom visuals",
       "officialUrl": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat",
       "ref": "custom-visuals",
       "surface": "chat",
       "tint": "chat",
-      "type": "capability"
-    },
-    {
-      "id": "capability:dispatch",
-      "name": "Dispatch",
-      "officialUrl": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
-      "ref": "dispatch",
-      "shippedOn": "2026-09-02",
-      "surface": "cowork",
-      "tint": "cowork",
       "type": "capability"
     },
     {
@@ -3863,5 +3843,5 @@
       "type": "usecase"
     }
   ],
-  "version": "2026.10.1"
+  "version": "2026.12.1"
 }

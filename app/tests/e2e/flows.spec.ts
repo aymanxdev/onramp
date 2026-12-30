@@ -172,7 +172,7 @@ test.describe('map', () => {
 test.describe('radar', () => {
   test('/new lists features newest first and the depth control changes visible content', async ({ page }) => {
     await goto(page, '/new')
-    const expectedOrder = ['Dispatch', 'Design to slides', 'Skill packs', 'Chrome reads PDFs', 'Component export']
+    const expectedOrder = ['Design to slides', 'Skill packs', 'Chrome reads PDFs', 'Component export']
     const headings = await page.locator('h3').allTextContents()
     const presentInOrder = headings.filter((h) => expectedOrder.includes(h))
     expect(presentInOrder, `feature headings found: ${headings.join(', ')}`).toEqual(expectedOrder)

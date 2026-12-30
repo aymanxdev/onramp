@@ -143,23 +143,23 @@
       "weight": 7
     },
     {
-      "asOf": "2026-10-18",
+      "asOf": "2026-12-30",
       "availableOn": [
         "cowork",
         "mobile"
       ],
-      "id": "dispatch",
-      "name": "Dispatch",
-      "needs": "Cowork, and only if you already used Dispatch",
-      "officialUrl": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+      "id": "cowork-cloud",
+      "name": "Cowork in the cloud",
+      "needs": "A paid plan; on Enterprise an owner turns it on",
+      "officialUrl": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile",
       "plans": [
         "pro",
         "max",
         "team",
         "enterprise"
       ],
-      "shippedOn": "2026-09-02",
-      "summary": "Send Claude a job and walk away. It keeps working after you close the tab or the app.",
+      "shippedOn": "2026-12-11",
+      "summary": "Start a Cowork task from web, desktop or your phone. It runs in the cloud, so it keeps going after you close the app.",
       "unlocks": "Long jobs started from a phone and picked up later",
       "weight": 9
     },
@@ -1352,9 +1352,7 @@
         "No waiting"
       ],
       "id": "dispatch",
-      "introduces": [
-        "dispatch"
-      ],
+      "introduces": [],
       "name": "Dispatch",
       "officialUrl": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
       "pitfalls": [
@@ -1369,7 +1367,7 @@
         "enterprise"
       ],
       "shippedOn": "2026-09-02",
-      "status": "published",
+      "status": "draft",
       "surface": [
         "cowork"
       ],
@@ -4292,9 +4290,7 @@
         "agents"
       ],
       "id": "mcp-tasks-for-managed-agents",
-      "introduces": [
-        "dispatch"
-      ],
+      "introduces": [],
       "name": "MCP Tasks for Managed Agents",
       "officialUrl": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
       "pitfalls": [
@@ -5849,8 +5845,8 @@
     "chat-search": 4,
     "computer-use": 7,
     "connectors": 9,
+    "cowork-cloud": 9,
     "custom-visuals": 4,
-    "dispatch": 9,
     "file-creation": 6,
     "interactive-apps": 5,
     "mcp-local": 5,
@@ -10189,10 +10185,10 @@
         "text": "Start the same job from Cowork on desktop if you are already at your computer."
       },
       "capabilities": [
-        "dispatch"
+        "cowork-cloud"
       ],
       "connectors": [],
-      "extra": "+ dispatch",
+      "extra": "+ cowork in the cloud",
       "followUps": [
         "Send me a short progress note halfway through.",
         "When it is done, ask if I want a follow up job started straight away."
@@ -10211,8 +10207,8 @@
       ],
       "persona": "solo founder",
       "pitfalls": [
-        "Dispatch is only for people who already used it. New users do not get it, so start the job from Cowork on desktop instead.",
-        "Dispatch queues the job. Expect minutes, not seconds, especially for longer work.",
+        "Dispatch was retired on 11 December 2026. Cowork in the cloud replaces it.",
+        "Long jobs take minutes, not seconds.",
         "Very complex jobs still benefit from a proper review once you are back at a desk."
       ],
       "placeholders": [
@@ -10222,7 +10218,7 @@
           "label": "the job"
         }
       ],
-      "planNote": "Dispatch sits on the paid personal plans as of 7 September 2026",
+      "planNote": "Cowork on mobile sits on the paid plans as of 7 September 2026",
       "promptTemplate": "From my phone, start this job now and let me know when it is done: {{job}}. I will check the result later.",
       "routes": [
         {
@@ -10258,11 +10254,11 @@
       ],
       "title": "Start a long job from my phone and pick it up later",
       "why": [
-        "Dispatch is built for exactly this: send it, walk away, come back to a result.",
+        "Cowork runs in the cloud, so the job keeps going after you close the app: send it, walk away, come back to a result.",
         "The mobile app needs nothing more than a phone to get a real job started.",
         "A nudge when the result lands means you do not have to keep checking."
       ]
     }
   ],
-  "version": "2026.10.1"
+  "version": "2026.12.1"
 }
